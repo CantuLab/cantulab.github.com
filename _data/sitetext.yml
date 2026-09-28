@@ -232,30 +232,6 @@ en: &DEFAULT_EN
             icon: fa-brands fa-google-scholar
           - url: https://orcid.org/0000-0001-6881-1203
             icon: fa-brands fa-orcid
-      - name: "Jerry Lin"
-        role: "PhD Candidate"
-        image: assets/img/team/jerry.png
-        social:
-          - url: https://scholar.google.com/citations?user=MuqeBwoAAAAJ
-            icon: fa-brands fa-google-scholar
-          - url: https://orcid.org/0000-0002-1130-9092
-            icon: fa-brands fa-orcid
-      - name: "Jadran García Navarrete"
-        role: "Postdoc"
-        image: assets/img/team/jadran.png
-        social:
-          - url: https://scholar.google.com/citations?user=Tbdz3NcAAAAJ&hl=en
-            icon: fa-brands fa-google-scholar
-          - url: https://orcid.org/0000-0002-5883-4820
-            icon: fa-brands fa-orcid
-      - name: "Mirella Zaccheo"
-        role: "PhD Candidate"
-        image: assets/img/team/mirella.png
-        social:
-          - url: https://scholar.google.com/citations?user=4NqOFqwAAAAJ&hl=en&oi=ao
-            icon: fa-brands fa-google-scholar
-          - url: https://orcid.org/0000-0003-4939-9764
-            icon: fa-brands fa-orcid
       - name: "Maria Sole Bonarota"
         role: "Postdoc"
         image: assets/img/team/sole.png
@@ -265,10 +241,14 @@ en: &DEFAULT_EN
         - url: https://orcid.org/0009-0008-3798-5997
           icon: fa-brands fa-orcid
 
-    # Former members, shown as one line under the team. Uncomment and fill in.
-    # alumni:
-    #   - name: "First Last"
-    #     role: "Postdoc, 2019-2023"
+    # Former members, shown as one line under the team
+    alumni:
+      - name: "Jerry Lin"
+        role: "PhD"
+      - name: "Jadran García Navarrete"
+        role: "Postdoc"
+      - name: "Mirella Zaccheo"
+        role: "PhD"
 
   logo:
     section: logo
