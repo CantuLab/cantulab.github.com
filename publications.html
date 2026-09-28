@@ -6,10 +6,12 @@ background: grey
 
 
 <!-- <section class="page-section"> -->
-  
+
   <h3>Recent publications</h3>
 
-  <div id="target"></div> <!-- The target div element -->
+  <div id="target" class="publications">
+    <p class="text-muted" id="pub-status">Loading publications…</p>
+  </div> <!-- The target div element -->
 
 <script>
 // Fetch the JSON data from the URL
@@ -17,27 +19,49 @@ fetch('https://web.bftv.ucdavis.edu/googlescholar/scholar.php?user=p50Pg0gAAAAJ&
   .then(response => response.json())
   .then(data => {
     const publications = data.publications;
+    const targetElement = document.getElementById('target');
+    targetElement.innerHTML = '';
 
-    const ul = document.createElement('ul'); // Create unordered list element
+    let currentYear = null;
+    let ul = null;
 
     publications.forEach(publication => {
-      const li = document.createElement('li'); // Create list item element
+      // Start a new list under a year heading whenever the year changes
+      const year = publication.year || 'Other';
+      if (year !== currentYear) {
+        currentYear = year;
+        const h4 = document.createElement('h4');
+        h4.className = 'pub-year';
+        h4.textContent = year;
+        targetElement.appendChild(h4);
+        ul = document.createElement('ul');
+        ul.className = 'pub-list';
+        targetElement.appendChild(ul);
+      }
 
-      // Set the text content of the list item with the publication details
-      li.innerHTML = `
-        <a href="${publication.link}">${publication.title}</a><br>
-        ${publication.authors}<br>
-        ${publication.venue}
-      `;
+      const li = document.createElement('li');
 
-      ul.appendChild(li); // Append the list item to the unordered list
+      const a = document.createElement('a');
+      a.className = 'pub-title';
+      a.href = publication.link;
+      a.textContent = publication.title;
+
+      const authors = document.createElement('div');
+      authors.className = 'pub-authors text-muted';
+      authors.textContent = publication.authors;
+
+      const venue = document.createElement('div');
+      venue.className = 'pub-venue';
+      venue.textContent = publication.venue;
+
+      li.append(a, authors, venue);
+      ul.appendChild(li);
     });
-
-    const targetElement = document.getElementById('target'); // Replace 'target' with the ID of the HTML element where you want the list to be displayed
-    targetElement.appendChild(ul); // Append the unordered list to the target element
   })
   .catch(error => {
     console.error('Error fetching publications data:', error);
+    document.getElementById('pub-status').innerHTML =
+      'Publications could not be loaded. See the full list on <a href="https://scholar.google.com/citations?user=p50Pg0gAAAAJ&hl=en&view_op=list_works&sortby=pubdate">Google Scholar</a>.';
   });
 </script>
 

@@ -1,0 +1,28 @@
+// Styling for the publications page
+.publications {
+  padding-bottom: 60px;
+  .pub-year {
+    margin-top: 40px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid $primary;
+  }
+  .pub-list {
+    padding: 0;
+    list-style: none;
+    li {
+      padding: 16px 0;
+      border-bottom: 1px solid $gray-300;
+    }
+  }
+  .pub-title {
+    font-weight: 600;
+    font-size: 1.05rem;
+  }
+  .pub-authors {
+    margin-top: 4px;
+  }
+  .pub-venue {
+    @include serif-font;
+    font-style: italic;
+  }
+}

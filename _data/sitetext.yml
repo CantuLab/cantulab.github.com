@@ -33,7 +33,7 @@ en: &DEFAULT_EN
         desc: "We also study many traits of agronomical interest such as sex determination, wine aromas and microbiome associations."
         icon: fas fa-wine-glass
       - title: "Community"
-        desc: "We provide data and ressources to the community. We host a website for grape genomes including blast and genome browser tools. Find out more on [grapegenomics.com](https://grapegenomics.com)."
+        desc: "We provide data and resources to the community. We host a website for grape genomes including blast and genome browser tools. Find out more on [grapegenomics.com](https://grapegenomics.com)."
         icon: fas fa-users
 
   # portfolio:
@@ -48,7 +48,14 @@ en: &DEFAULT_EN
     section: timeline
     # left is the default
     #start_align: "left"
+    # number of entries shown before the "Show earlier work" button
+    visible: 10
     events:
+      - title: "From structural pangenomes to functional panomics | Pangenomics review"
+        year: "April 2026"
+        desc: "This review traces plant pangenomes from gene-focused sets to haplotype-resolved graphs, and discusses emerging applications in pantranscriptomics and panepigenomics [...] Read [the article](https://doi.org/10.1093/molbev/msag087)."
+        image: assets/img/timeline/Apr2026.png
+        alt:
       - title: "Phased epigenomics and methylation inheritance | Graph-based panepigenomics and pantranscriptomics"
         year: "November 2025"
         desc: "We leverage the parent-progeny sequence graph to highlight allele-specific methylation and conserved transcriptomic patterns for genes and small RNA [...] Read [the article](https://doi.org/10.1186/s13059-025-03858-2)."
@@ -257,6 +264,11 @@ en: &DEFAULT_EN
           icon: fa-brands fa-google-scholar
         - url: https://orcid.org/0009-0008-3798-5997
           icon: fa-brands fa-orcid
+
+    # Former members, shown as one line under the team. Uncomment and fill in.
+    # alumni:
+    #   - name: "First Last"
+    #     role: "Postdoc, 2019-2023"
 
   logo:
     section: logo

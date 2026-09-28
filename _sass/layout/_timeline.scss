@@ -176,3 +176,11 @@
     }
   }
 }
+
+// Older entries are hidden until "Show earlier work" is clicked
+.timeline > li.timeline-older {
+  display: none;
+}
+.timeline-toggle {
+  margin-top: 10px;
+}

@@ -17,9 +17,9 @@ url    : "https://cantulab.github.io/" # the base hostname & protocol for your s
 baseurl: "" # the subpath of your site, e.g. /blog
 
 title      : CANTU LAB
-email      : your-email@example.com #this is also the email contact forms will go to
+email      : dacantu@ucdavis.edu #this is also the email contact forms will go to
 description: "The Cantu Lab at UC Davis bring together many disciplines including population genetics, haplotype-aware graph-based pangenomics, but also (a)biotic stressors screenings and wine aromas profiling."
-author     : Your Name
+author     : Cantu Lab, UC Davis
 # logo:     #optional, defaults to site title
   # path: assets\img\clients\creative-market.jpg
   # height: 60 #height in px, defaults to 52px
