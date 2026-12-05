@@ -183,22 +183,26 @@ a:focus-visible, button:focus-visible, input:focus-visible {
    Hidden when JavaScript is off (data-theme is then never set). */
 .theme-toggle {
   display: none;
+  position: relative;
   align-items: center;
   justify-content: center;
-  width: 44px;
-  height: 44px;
-  margin-left: -16px;
+  width: 32px;
+  height: 32px;
+  margin-left: -12px;
   padding: 0;
-  border: 0;
+  border: 1px solid var(--line-strong);
   border-radius: 50%;
   background: transparent;
-  color: var(--text);
+  color: var(--muted);
   cursor: pointer;
 }
+/* Keeps a 44px touch target around the smaller visible circle */
+.theme-toggle::after { content: ""; position: absolute; inset: -7px; }
+.theme-toggle svg { width: 15px; height: 15px; }
 [data-theme] .theme-toggle { display: inline-flex; }
 .theme-toggle .icon-sun, [data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 [data-theme="dark"] .theme-toggle .icon-sun { display: block; }
-@media (hover: hover) { .theme-toggle:hover { color: var(--plum); } }
+@media (hover: hover) { .theme-toggle:hover { color: var(--plum); border-color: var(--plum); } }
 
 /* ---------- Buttons and small text ---------- */
 .btn, .btn-outline {
@@ -578,7 +582,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 /* ---------- Tablet (iPad portrait and smaller) ---------- */
 @media (max-width: 900px) {
   /* Switch stays top right next to the lab name; links take the second row. */
-  .theme-toggle { order: 1; margin-left: auto; margin-right: -10px; }
+  .theme-toggle { order: 1; margin-left: auto; }
   .nav-links { order: 2; flex-basis: 100%; margin-left: 0; }
   .hero-img { height: 480px; }
   .hero-card-wrap { margin-top: -160px; }
