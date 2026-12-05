@@ -1,10 +1,28 @@
 {
-  "_note": "Hand corrections for the Publications page. Titles: capitalization and punctuation don't matter. \"titles\": paper title -> topics from genomes, pathogens, traits, singlecell, reviews; listed papers use exactly these topics instead of the automatic keyword rules. \"exclude\": titles to leave off the page (e.g. talks that Google Scholar lists).",
+  "_note": "Hand corrections for the Publications page. Titles: capitalization and punctuation don't matter. \"titles\": paper title -> topics from genomes, pathogens, traits, singlecell, reviews, books; listed papers use exactly these topics instead of the automatic keyword rules. \"reviews\": titles to tag as reviews (on top of their other topics), for reviews that Europe PMC doesn't mark as such. \"exclude\": titles to leave off the page (e.g. talks that Google Scholar lists).",
   "titles": {
-    "From structural pangenomes to functional panomics in plants": ["reviews", "genomes"],
-    "Advances in grape and pathogen genomics toward durable grapevine disease resistance": ["reviews", "pathogens"],
-    "The wild side of grape genomics": ["reviews", "genomes"]
+    "From structural pangenomes to functional panomics in plants": [
+      "reviews",
+      "genomes"
+    ],
+    "Advances in grape and pathogen genomics toward durable grapevine disease resistance": [
+      "reviews",
+      "pathogens"
+    ],
+    "The wild side of grape genomics": [
+      "reviews",
+      "genomes"
+    ]
   },
+  "reviews": [
+    "The hidden world within plants: metatranscriptomics unveils the complexity of wood microbiomes",
+    "Xylella fastidiosa: An examination of a re‐emerging plant pathogen",
+    "How Single Molecule Real-Time Sequencing and Haplotype Phasing Have Enabled Reference-Grade Diploid Genome Assembly of Wine Grapes",
+    "Systems biology of vintage and terroir: adding some flavor to the wine grape transcriptome",
+    "Durable resistance to the wheat rusts: Integrating systems biology and traditional phenotype-based research methods to guide the deployment of resistance genes",
+    "Cell Wall Metabolism: the Yin and Yang of Fruit Postharvest Biology",
+    "Genetic determinants of textural modifications in fruits and role of cell wall polysaccharides and defense proteins in the protection against pathogens"
+  ],
   "exclude": [
     "Session 7: Big Data Keynote lecture Genomes as research tools: from loci to candidate genes"
   ]

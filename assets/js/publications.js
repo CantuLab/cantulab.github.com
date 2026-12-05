@@ -29,12 +29,18 @@
       li.hidden = !ok;
     });
 
+    // If nothing in the recent years matches (e.g. Books), show the earlier years too
+    var recentMatches = years.some(function (s) {
+      return !s.hasAttribute('data-older') && s.querySelector('.pub:not([hidden])');
+    });
+    var openOlder = showOlder || !recentMatches;
+
     var shown = 0;
     var olderCount = 0;
     var olderYears = [];
     years.forEach(function (section) {
       var matches = section.querySelectorAll('.pub:not([hidden])').length;
-      if (section.hasAttribute('data-older') && !showOlder) {
+      if (section.hasAttribute('data-older') && !openOlder) {
         section.hidden = true;
         olderCount += matches;
         var y = section.getAttribute('data-year');
@@ -48,7 +54,6 @@
     // Total counts every year, including the earlier years still closed
     count.textContent = shown + (shown === 1 ? ' publication' : ' publications') + ' shown (' + (shown + olderCount) + ' total)';
     empty.hidden = shown !== 0;
-    empty.textContent = olderCount ? 'No recent publications match these filters.' : 'No publications match these filters.';
 
     olderButton.hidden = olderCount === 0;
     if (olderCount) {

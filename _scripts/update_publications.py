@@ -18,6 +18,12 @@ Scholar feed that the lab site already used. It runs weekly on GitHub
 - Species, genus and locus names are put in italics.
 - Scholar shortens long author lists; the full list comes from Crossref (by
   DOI) and is used for the page's search.
+- Reviews are recognized from Europe PMC (PubMed) publication types and
+  review-only journals (Trends in..., Current Opinion...); add others under
+  "reviews" in _data/publication_topics.json.
+- Books and book chapters are recognized from Crossref's record type; set
+  "type" on a "manual" entry in _data/publication_links.json when Crossref
+  doesn't say.
 - If the feed fails or returns too few papers, the existing file is kept.
 
 Standard library only, so the GitHub job needs no installs.
@@ -59,7 +65,14 @@ TOPIC_LABELS = {
     "traits": "Traits and domestication",
     "singlecell": "Single-cell and spatial",
     "reviews": "Reviews",
+    "books": "Books and chapters",
 }
+# Crossref record types counted as books and as book chapters
+BOOK_TYPES = {"book", "edited-book", "monograph", "reference-book"}
+CHAPTER_TYPES = {"book-chapter", "book-part", "book-section"}
+# Journals that publish only reviews
+REVIEW_JOURNALS = ("trends in", "current opinion", "annual review")
+MAX_REVIEW_LOOKUPS = 200  # per run; Europe PMC answers are cached between runs
 
 # A paper gets every topic whose keywords appear in its title (lower case).
 TOPIC_RULES = {
@@ -158,8 +171,9 @@ def crossref_venue(doi: str) -> str:
     return html.unescape((msg.get("container-title") or [""])[0])
 
 
-def crossref_authors(doi: str) -> str:
-    """Full author list in Scholar's style ("JF Garcia, D Cantu"); "" if Crossref has none."""
+def crossref_work(doi: str) -> tuple[str, str]:
+    """Full author list in Scholar's style ("JF Garcia, D Cantu"; "" if Crossref
+    has none) and the record type (e.g. "journal-article", "book-chapter")."""
     msg = get_json("https://api.crossref.org/works/" + urllib.parse.quote(doi))["message"]
     names = []
     for a in msg.get("author") or []:
@@ -168,12 +182,13 @@ def crossref_authors(doi: str) -> str:
             names.append(f"{initials} {a['family']}".strip())
         elif a.get("name"):  # consortium
             names.append(a["name"])
-    return html.unescape(", ".join(names))
+    return html.unescape(", ".join(names)), msg.get("type", "")
 
 
-def fill_full_authors(pubs: list[dict], links: dict) -> int:
+def fill_crossref_details(pubs: list[dict], links: dict) -> int:
     """Scholar cuts long author lists ("A, B, C, ..."); add the full list from
-    Crossref as "authors_all" so search finds every author. Returns lookups made."""
+    Crossref as "authors_all" so search finds every author, and note each
+    record's type to find books and chapters. Returns lookups made."""
     cache: dict = links.setdefault("cache", {})
     lookups = 0
     for p in pubs:
@@ -181,17 +196,64 @@ def fill_full_authors(pubs: list[dict], links: dict) -> int:
         doi = p["link"].split("doi.org/", 1)[1] if "doi.org/" in p["link"] else ""
         if not doi:
             continue
-        key = "authors:" + doi
-        if key not in cache and lookups < MAX_AUTHOR_LOOKUPS:
+        a_key, t_key = "authors:" + doi, "type:" + doi
+        if (a_key not in cache or t_key not in cache) and lookups < MAX_AUTHOR_LOOKUPS:
             lookups += 1
             try:
-                cache[key] = crossref_authors(doi)
+                cache[a_key], cache[t_key] = crossref_work(doi)
             except (urllib.error.URLError, KeyError, TimeoutError):
                 pass
             time.sleep(0.2)  # be gentle with the public API
-        if cache.get(key):
-            p["authors_all"] = cache[key]
+        if cache.get(a_key):
+            p["authors_all"] = cache[a_key]
+        p.setdefault("record_type", cache.get(t_key, ""))  # a type set by hand wins
     return lookups
+
+
+def europepmc_is_review(doi: str) -> bool:
+    """True if Europe PMC (which includes PubMed) lists the paper as a review."""
+    query = urllib.parse.urlencode({"query": f'DOI:"{doi}"', "format": "json", "resultType": "core"})
+    results = get_json(f"https://www.ebi.ac.uk/europepmc/webservices/rest/search?{query}")["resultList"]["result"]
+    types = ((results[0].get("pubTypeList") or {}).get("pubType") or []) if results else []
+    return any("review" in t.lower() for t in types)
+
+
+def mark_reviews(pubs: list[dict], links: dict, overrides: dict[str, list[str]], listed: set[str]) -> None:
+    """Add the "reviews" topic to papers Europe PMC lists as reviews, to papers
+    in review-only journals, and to the "reviews" titles in
+    publication_topics.json. Titles under "titles" there keep exactly the
+    topics given."""
+    cache: dict = links.setdefault("cache", {})
+    lookups = 0
+    for p in pubs:
+        if norm(p["title"]) in overrides or "reviews" in p["topics"]:
+            continue
+        review = norm(p["title"]) in listed or p["venue"].lower().startswith(REVIEW_JOURNALS)
+        doi = p["link"].split("doi.org/", 1)[1] if "doi.org/" in p["link"] else ""
+        if doi and not review and not p["preprint"]:
+            key = "review:" + doi
+            if key not in cache and lookups < MAX_REVIEW_LOOKUPS:
+                lookups += 1
+                try:
+                    cache[key] = europepmc_is_review(doi)
+                except (urllib.error.URLError, KeyError, IndexError, TimeoutError):
+                    pass
+                time.sleep(0.2)  # be gentle with the public API
+            review = bool(cache.get(key))
+        if review:
+            p["topics"].append("reviews")
+
+
+def mark_books(pubs: list[dict]) -> None:
+    """Add the "books" topic, with a "Book" or "Book chapter" tag, and refresh
+    every paper's tag labels."""
+    for p in pubs:
+        rtype = p.pop("record_type", "")
+        kind = "Book" if rtype in BOOK_TYPES else "Book chapter" if rtype in CHAPTER_TYPES else ""
+        if kind and "books" not in p["topics"]:
+            p["topics"].append("books")
+        p["topic_labels"] = [(kind or TOPIC_LABELS["books"]) if t == "books" else TOPIC_LABELS[t]
+                             for t in p["topics"]]
 
 
 def load_links() -> dict:
@@ -217,6 +279,8 @@ def resolve_links(pubs: list[dict], orcid: dict[str, list[dict]], links: dict) -
                 p["venue"] = entry["venue"]
             if "preprint" in entry:
                 p["preprint"] = bool(entry["preprint"])
+            if "type" in entry:  # e.g. "book-chapter" when Crossref doesn't say
+                p["record_type"] = entry["type"]
             counts["manual"] += 1
             continue
         match = orcid.get(key)
@@ -277,11 +341,12 @@ def load_overrides() -> dict[str, list[str]]:
     return {norm(title): topics for title, topics in data.get("titles", {}).items()}
 
 
-def load_excluded() -> set[str]:
+def load_title_list(name: str) -> set[str]:
+    """A list of titles in publication_topics.json ("exclude" or "reviews")."""
     if not OVERRIDES.exists():
         return set()
     data = json.loads(OVERRIDES.read_text(encoding="utf-8"))
-    return {norm(title) for title in data.get("exclude", [])}
+    return {norm(title) for title in data.get(name, [])}
 
 
 def topics_for(title: str, overrides: dict[str, list[str]]) -> list[str]:
@@ -350,7 +415,8 @@ def main() -> int:
         print(f"Feed returned only {len(raw)} papers; keeping the existing list.", file=sys.stderr)
         return 1
 
-    pubs = build(raw, load_overrides(), load_excluded())
+    overrides = load_overrides()
+    pubs = build(raw, overrides, load_title_list("exclude"))
 
     links = load_links()
     try:
@@ -359,7 +425,9 @@ def main() -> int:
         print(f"Could not read ORCID ({err}); using cached and manual links only.", file=sys.stderr)
         orcid = {}
     counts = resolve_links(pubs, orcid, links)
-    fill_full_authors(pubs, links)
+    fill_crossref_details(pubs, links)
+    mark_reviews(pubs, links, overrides, load_title_list("reviews"))
+    mark_books(pubs)
     for p in pubs:
         # Scholar and ORCID spell this journal several ways ("G3: Genes", "G3 Genes, ...").
         if re.match(r"g3\b", p["venue"].lower()):

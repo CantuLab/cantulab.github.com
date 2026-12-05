@@ -1209,11 +1209,13 @@
    "preprint": false,
    "topics": [
     "pathogens",
-    "genomes"
+    "genomes",
+    "reviews"
    ],
    "topic_labels": [
     "Pathogens, pests and microbiomes",
-    "Genomes and evolution"
+    "Genomes and evolution",
+    "Reviews"
    ],
    "citations": 70,
    "link": "https://doi.org/10.1093/jxb/erac032",
@@ -1320,10 +1322,12 @@
    "year": 2021,
    "preprint": false,
    "topics": [
-    "genomes"
+    "genomes",
+    "reviews"
    ],
    "topic_labels": [
-    "Genomes and evolution"
+    "Genomes and evolution",
+    "Reviews"
    ],
    "citations": 143,
    "link": "https://doi.org/10.3389/fmicb.2021.673810",
@@ -1596,10 +1600,12 @@
    "year": 2019,
    "preprint": false,
    "topics": [
-    "genomes"
+    "genomes",
+    "books"
    ],
    "topic_labels": [
-    "Genomes and evolution"
+    "Genomes and evolution",
+    "Book chapter"
    ],
    "citations": 6,
    "link": "https://doi.org/10.1007/978-3-030-18601-2_5",
@@ -1614,10 +1620,12 @@
    "year": 2019,
    "preprint": false,
    "topics": [
-    "genomes"
+    "genomes",
+    "books"
    ],
    "topic_labels": [
-    "Genomes and evolution"
+    "Genomes and evolution",
+    "Book chapter"
    ],
    "citations": 2,
    "link": "https://doi.org/10.1007/978-3-030-18601-2_13",
@@ -1628,17 +1636,19 @@
    "title_html": "The Grape Genome",
    "authors": "D Cantu, MA Walker",
    "first_author": "Cantu",
-   "venue": "Springer Nature",
+   "venue": "Springer",
    "year": 2019,
    "preprint": false,
    "topics": [
-    "genomes"
+    "genomes",
+    "books"
    ],
    "topic_labels": [
-    "Genomes and evolution"
+    "Genomes and evolution",
+    "Book"
    ],
    "citations": 47,
-   "link": "",
+   "link": "https://doi.org/10.1007/978-3-030-18601-2",
    "authors_all": "D Cantu, MA Walker"
   },
   {
@@ -1650,10 +1660,12 @@
    "year": 2019,
    "preprint": false,
    "topics": [
-    "traits"
+    "traits",
+    "reviews"
    ],
    "topic_labels": [
-    "Traits and domestication"
+    "Traits and domestication",
+    "Reviews"
    ],
    "citations": 226,
    "link": "https://doi.org/10.1038/s41438-019-0163-1",
@@ -1876,10 +1888,12 @@
    "year": 2017,
    "preprint": false,
    "topics": [
-    "pathogens"
+    "pathogens",
+    "reviews"
    ],
    "topic_labels": [
-    "Pathogens, pests and microbiomes"
+    "Pathogens, pests and microbiomes",
+    "Reviews"
    ],
    "citations": 241,
    "link": "https://doi.org/10.1111/mpp.12585",
@@ -1912,10 +1926,12 @@
    "year": 2017,
    "preprint": false,
    "topics": [
-    "genomes"
+    "genomes",
+    "reviews"
    ],
    "topic_labels": [
-    "Genomes and evolution"
+    "Genomes and evolution",
+    "Reviews"
    ],
    "citations": 62,
    "link": "https://doi.org/10.3389/fpls.2017.00826",
@@ -2005,8 +2021,12 @@
    "venue": "Horticulture Research",
    "year": 2016,
    "preprint": false,
-   "topics": [],
-   "topic_labels": [],
+   "topics": [
+    "reviews"
+   ],
+   "topic_labels": [
+    "Reviews"
+   ],
    "citations": 60,
    "link": "https://doi.org/10.1038/hortres.2016.56",
    "authors_all": "AF Adam-Blondon, M Alaux, C Pommier, D Cantu, ZM Cheng, G Cramer, C Davies, S Delrot, L Deluc, G Di Gaspero, J Grimplet, A Fennell, J Londo, P Kersey, F Mattivi, S Naithani, P Neveu, M Nikolski, M Pezzotti, B Reisch, R Töpfer, M Vivier, D Ware, H Quesneville"
@@ -2074,10 +2094,12 @@
    "year": 2016,
    "preprint": false,
    "topics": [
-    "pathogens"
+    "pathogens",
+    "books"
    ],
    "topic_labels": [
-    "Pathogens, pests and microbiomes"
+    "Pathogens, pests and microbiomes",
+    "Book chapter"
    ],
    "citations": 5,
    "link": "https://doi.org/10.1002/9781118867716.ch10",
@@ -2093,11 +2115,13 @@
    "preprint": false,
    "topics": [
     "pathogens",
-    "traits"
+    "traits",
+    "books"
    ],
    "topic_labels": [
     "Pathogens, pests and microbiomes",
-    "Traits and domestication"
+    "Traits and domestication",
+    "Book chapter"
    ],
    "citations": 40,
    "link": "https://doi.org/10.1007/978-3-319-23371-0_19",
@@ -2112,10 +2136,12 @@
    "year": 2015,
    "preprint": false,
    "topics": [
-    "pathogens"
+    "pathogens",
+    "books"
    ],
    "topic_labels": [
-    "Pathogens, pests and microbiomes"
+    "Pathogens, pests and microbiomes",
+    "Book chapter"
    ],
    "citations": 40,
    "link": "https://doi.org/10.1007/978-3-319-23371-0_18",
@@ -2222,10 +2248,12 @@
    "year": 2015,
    "preprint": false,
    "topics": [
-    "traits"
+    "traits",
+    "reviews"
    ],
    "topic_labels": [
-    "Traits and domestication"
+    "Traits and domestication",
+    "Reviews"
    ],
    "citations": 4,
    "link": "https://doi.org/10.17660/actahortic.2015.1079.1",
@@ -2413,11 +2441,13 @@
    "preprint": false,
    "topics": [
     "traits",
-    "genomes"
+    "genomes",
+    "reviews"
    ],
    "topic_labels": [
     "Traits and domestication",
-    "Genomes and evolution"
+    "Genomes and evolution",
+    "Reviews"
    ],
    "citations": 2,
    "link": "https://doi.org/10.1186/2044-7248-2-20",
@@ -2626,10 +2656,12 @@
    "year": 2011,
    "preprint": false,
    "topics": [
-    "pathogens"
+    "pathogens",
+    "reviews"
    ],
    "topic_labels": [
-    "Pathogens, pests and microbiomes"
+    "Pathogens, pests and microbiomes",
+    "Reviews"
    ],
    "citations": 128,
    "link": "https://doi.org/10.1007/s10681-010-0311-z",
@@ -2700,10 +2732,12 @@
    "year": 2008,
    "preprint": false,
    "topics": [
-    "pathogens"
+    "pathogens",
+    "reviews"
    ],
    "topic_labels": [
-    "Pathogens, pests and microbiomes"
+    "Pathogens, pests and microbiomes",
+    "Reviews"
    ],
    "citations": 325,
    "link": "https://doi.org/10.1016/j.tplants.2008.09.002",
@@ -2759,11 +2793,13 @@
    "preprint": false,
    "topics": [
     "pathogens",
-    "traits"
+    "traits",
+    "reviews"
    ],
    "topic_labels": [
     "Pathogens, pests and microbiomes",
-    "Traits and domestication"
+    "Traits and domestication",
+    "Reviews"
    ],
    "citations": 9,
    "link": "",

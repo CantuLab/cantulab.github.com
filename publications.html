@@ -8,12 +8,13 @@ scripts:
 <section class="page-head">
   <div class="container">
     <h1>Publications</h1>
-    <p class="lead">Articles, reviews and preprints from the lab, updated weekly from Google Scholar.</p>
+    <p class="lead">Articles, reviews, books and preprints from the lab, updated weekly from Google Scholar.</p>
     <div class="chips" role="group" aria-label="Filter by topic">
       <button type="button" class="chip" data-topic="all" aria-pressed="true">All topics</button>
       {% for a in site.data.research.areas %}{% if a.topic %}<button type="button" class="chip" data-topic="{{ a.topic }}" aria-pressed="false">{{ a.title }}</button>
       {% endif %}{% endfor %}
       <button type="button" class="chip" data-topic="reviews" aria-pressed="false">Reviews</button>
+      <button type="button" class="chip" data-topic="books" aria-pressed="false">Books and chapters</button>
     </div>
     <div class="filters">
       <label>Search <input type="search" id="pub-search" placeholder="Title, author or journal" autocomplete="off"></label>
