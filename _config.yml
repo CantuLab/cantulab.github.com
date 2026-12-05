@@ -34,6 +34,21 @@ collections:
 
 markdown: kramdown
 
+# Repository files that are not part of the website. GitHub Pages would
+# otherwise publish README.md as a page. Setting this list replaces Jekyll's
+# defaults, so those (Gemfile, vendor, ...) are repeated here.
+exclude:
+  - README.md
+  - LICENSE.txt
+  - jekyll-agency.gemspec
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+
 # Uncomment following line to use Formspree form ID based URL instead of email based URL
 # Details: https://help.formspree.io/hc/en-us/articles/360017735154-How-to-prevent-spam
 # formspree_form_path: "f/a_form_id"
