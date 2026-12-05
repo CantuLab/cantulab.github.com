@@ -12,14 +12,20 @@
   var topic = 'all';
   var showOlder = false;
 
+  // Search ignores case and accents, so "cantu" finds "Cantù" and "garcia" finds "García"
+  function fold(text) {
+    return (text || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  }
+  var searchText = items.map(function (li) { return fold(li.getAttribute('data-search')); });
+
   function apply() {
-    var q = (search.value || '').trim().toLowerCase();
+    var q = fold(search.value.trim());
     var showPre = preprints.checked;
-    items.forEach(function (li) {
+    items.forEach(function (li, i) {
       var topics = (li.getAttribute('data-topics') || '').split(' ');
       var ok = (topic === 'all' || topics.indexOf(topic) !== -1) &&
         (showPre || li.getAttribute('data-preprint') !== 'true') &&
-        (!q || (li.getAttribute('data-search') || '').indexOf(q) !== -1);
+        (!q || searchText[i].indexOf(q) !== -1);
       li.hidden = !ok;
     });
 

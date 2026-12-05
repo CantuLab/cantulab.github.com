@@ -16,6 +16,8 @@ Scholar feed that the lab site already used. It runs weekly on GitHub
   to _data/publication_topics.json. To leave an item off the page (e.g. a
   talk), add its title under "exclude" in the same file.
 - Species, genus and locus names are put in italics.
+- Scholar shortens long author lists; the full list comes from Crossref (by
+  DOI) and is used for the page's search.
 - If the feed fails or returns too few papers, the existing file is kept.
 
 Standard library only, so the GitHub job needs no installs.
@@ -41,6 +43,7 @@ PAGE_SIZE = 100
 MAX_PAGES = 10
 MIN_EXPECTED = 50  # refuse to overwrite the site with a suspiciously short list
 MAX_CROSSREF_LOOKUPS = 80  # per run; results are cached between runs
+MAX_AUTHOR_LOOKUPS = 200  # per run; full author lists, cached between runs
 TITLE_MATCH = 0.93  # how similar two titles must be to count as the same paper
 PREPRINT_DOI_PREFIXES = ("10.1101/", "10.64898/", "10.21203/", "10.20944/")
 USER_AGENT = "cantulab-website/1.0"
@@ -153,6 +156,42 @@ def crossref_search(title: str, author: str) -> dict | None:
 def crossref_venue(doi: str) -> str:
     msg = get_json("https://api.crossref.org/works/" + urllib.parse.quote(doi))["message"]
     return html.unescape((msg.get("container-title") or [""])[0])
+
+
+def crossref_authors(doi: str) -> str:
+    """Full author list in Scholar's style ("JF Garcia, D Cantu"); "" if Crossref has none."""
+    msg = get_json("https://api.crossref.org/works/" + urllib.parse.quote(doi))["message"]
+    names = []
+    for a in msg.get("author") or []:
+        if a.get("family"):
+            initials = "".join(part[0].upper() for part in re.split(r"[\s.\-]+", a.get("given") or "") if part)
+            names.append(f"{initials} {a['family']}".strip())
+        elif a.get("name"):  # consortium
+            names.append(a["name"])
+    return html.unescape(", ".join(names))
+
+
+def fill_full_authors(pubs: list[dict], links: dict) -> int:
+    """Scholar cuts long author lists ("A, B, C, ..."); add the full list from
+    Crossref as "authors_all" so search finds every author. Returns lookups made."""
+    cache: dict = links.setdefault("cache", {})
+    lookups = 0
+    for p in pubs:
+        p["authors_all"] = p["authors"]
+        doi = p["link"].split("doi.org/", 1)[1] if "doi.org/" in p["link"] else ""
+        if not doi:
+            continue
+        key = "authors:" + doi
+        if key not in cache and lookups < MAX_AUTHOR_LOOKUPS:
+            lookups += 1
+            try:
+                cache[key] = crossref_authors(doi)
+            except (urllib.error.URLError, KeyError, TimeoutError):
+                pass
+            time.sleep(0.2)  # be gentle with the public API
+        if cache.get(key):
+            p["authors_all"] = cache[key]
+    return lookups
 
 
 def load_links() -> dict:
@@ -320,6 +359,11 @@ def main() -> int:
         print(f"Could not read ORCID ({err}); using cached and manual links only.", file=sys.stderr)
         orcid = {}
     counts = resolve_links(pubs, orcid, links)
+    fill_full_authors(pubs, links)
+    for p in pubs:
+        # Scholar and ORCID spell this journal several ways ("G3: Genes", "G3 Genes, ...").
+        if re.match(r"g3\b", p["venue"].lower()):
+            p["venue"] = "G3: Genes, Genomes, Genetics"
     LINKS.write_text(json.dumps(links, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     payload = {

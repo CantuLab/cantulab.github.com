@@ -31,7 +31,7 @@ scripts:
     <h2>{{ g.name | default: "Undated" }}</h2>
     <ol class="pub-list">
       {% for p in g.items %}
-      <li class="pub" data-topics="{{ p.topics | join: ' ' }}" data-preprint="{{ p.preprint }}" data-search="{{ p.title | append: ' ' | append: p.authors | append: ' ' | append: p.venue | downcase | escape }}">
+      <li class="pub" data-topics="{{ p.topics | join: ' ' }}" data-preprint="{{ p.preprint }}" data-search="{{ p.title | append: ' ' | append: p.authors_all | append: ' ' | append: p.venue | downcase | escape }}">
         <div class="pub-main">
           {% if p.link != "" %}<a class="pub-title" href="{{ p.link }}">{{ p.title_html }}</a>{% else %}<span class="pub-title">{{ p.title_html }}</span>{% endif %}
           <p class="pub-meta">{{ p.authors | escape }}{% if p.venue != "" %} · {{ p.venue | escape }}{% endif %}</p>
