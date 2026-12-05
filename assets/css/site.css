@@ -513,6 +513,8 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .tag { padding: 3px 10px; border-radius: 999px; background: var(--tint); color: var(--plum-dark); font-size: 12px; font-weight: 600; line-height: 18px; white-space: nowrap; }
 .tag-preprint { background: var(--preprint-bg); color: var(--preprint-text); font-weight: 700; }
 .pub-empty, .pub-source { margin: 40px 0 0; font-size: 15px; color: var(--muted); }
+.pub-more { margin: 40px 0 0; }
+.pub-year h2:focus { outline: none; }
 
 /* People page */
 .people-grid {

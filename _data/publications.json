@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-04",
  "source": "Google Scholar (via the UC Davis Scholar feed)",
- "count": 149,
+ "count": 148,
  "publications": [
   {
    "title": "Organ context dominates cell identity across a multi-organ single-cell atlas of grapevine",
@@ -312,7 +312,7 @@
     "Genomes and evolution"
    ],
    "citations": 1,
-   "link": ""
+   "link": "https://doi.org/10.3389/fpls.2026.1771381"
   },
   {
    "title": "Grapevines Pretreated with Biocontrol Bacteria Have an Altered Transcriptional Response to Xylella fastidiosa and a Reduction in Pierce's Disease Severity",
@@ -602,7 +602,7 @@
     "Traits and domestication"
    ],
    "citations": 17,
-   "link": ""
+   "link": "https://doi.org/10.1094/phyto-03-24-0081-r"
   },
   {
    "title": "Comparative genomics of Rpv3, a multiallelic downy mildew resistance locus in grapevine (Vitis sp.)",
@@ -1170,7 +1170,7 @@
     "Genomes and evolution"
    ],
    "citations": 28,
-   "link": ""
+   "link": "https://doi.org/10.1186/s12864-022-08389-9"
   },
   {
    "title": "Direct regulation of shikimate, early phenylpropanoid and stilbenoid pathways by Subgroup 2 R2R3‐MYBs in grapevine",
@@ -2110,7 +2110,7 @@
     "Traits and domestication"
    ],
    "citations": 4,
-   "link": ""
+   "link": "https://doi.org/10.17660/actahortic.2015.1079.1"
   },
   {
    "title": "Discovery of Core Biotic Stress Responsive Genes in Arabidopsis by Weighted Gene Co-Expression Network Analysis",
@@ -2638,23 +2638,6 @@
    ],
    "citations": 7,
    "link": "https://doi.org/10.1016/j.phytochem.2005.10.003"
-  },
-  {
-   "title": "Session 7: Big Data Keynote lecture Genomes as research tools: from loci to candidate genes",
-   "title_html": "Session 7: Big Data Keynote lecture Genomes as research tools: from loci to candidate genes",
-   "authors": "D Cantu",
-   "first_author": "Cantu",
-   "venue": "",
-   "year": null,
-   "preprint": false,
-   "topics": [
-    "genomes"
-   ],
-   "topic_labels": [
-    "Genomes and evolution"
-   ],
-   "citations": 0,
-   "link": ""
   }
  ]
 }

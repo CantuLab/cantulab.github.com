@@ -62,6 +62,22 @@
   "pgr phenotypic and genomic diversity of north american vitis": null,
   "disease resistance in cereals mediated by host induced gene silencing": null,
   "genetic determinants of textural modifications in fruits and role of cell wall polysaccharides and defense proteins in the protection against pathogens": null,
-  "session 7 big data keynote lecture genomes as research tools from loci to candidate genes": null
+  "session 7 big data keynote lecture genomes as research tools from loci to candidate genes": null,
+  "an advanced genotyping tool to inspect grapevine variability the axiom vitis22k snp array": {
+   "doi": "10.3389/fpls.2026.1771381",
+   "venue": "Frontiers in Plant Science"
+  },
+  "rhizopus stolonifer exhibits necrotrophic behavior when causing soft rot in ripe fruit": {
+   "doi": "10.1094/phyto-03-24-0081-r",
+   "venue": "Phytopathology®"
+  },
+  "nebbiolo genome assembly allows surveying the occurrence and functional implications of genomic structural variations in grapevines vitis vinifera l": {
+   "doi": "10.1186/s12864-022-08389-9",
+   "venue": "BMC Genomics"
+  },
+  "cell wall metabolism the yin and yang of fruit postharvest biology": {
+   "doi": "10.17660/actahortic.2015.1079.1",
+   "venue": "Acta Horticulturae"
+  }
  }
 }

@@ -26,7 +26,8 @@ scripts:
 <div class="container pubs">
   {% assign groups = pubdata.publications | group_by: "year" %}
   {% for g in groups %}
-  <section class="pub-year">
+  {% comment %}The three most recent years show first; older years open with the button below.{% endcomment %}
+  <section class="pub-year" data-year="{{ g.name }}"{% if forloop.index > 3 %} data-older{% endif %}>
     <h2>{{ g.name | default: "Undated" }}</h2>
     <ol class="pub-list">
       {% for p in g.items %}
@@ -42,5 +43,6 @@ scripts:
   </section>
   {% endfor %}
   <p class="pub-empty" id="pub-empty" hidden>No publications match these filters.</p>
+  <p class="pub-more"><button type="button" class="btn-outline" id="pub-older" hidden>Show earlier publications</button></p>
   <p class="pub-source">List from Google Scholar, links to the journals. Updated {{ pubdata.updated | date: "%B %-d, %Y" }}.</p>
 </div>

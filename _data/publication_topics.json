@@ -1,8 +1,11 @@
 {
-  "_note": "Topic corrections for the Publications page. Key: paper title (capitalization and punctuation don't matter). Value: topics from genomes, pathogens, traits, singlecell, reviews. Listed papers use exactly these topics instead of the automatic keyword rules.",
+  "_note": "Hand corrections for the Publications page. Titles: capitalization and punctuation don't matter. \"titles\": paper title -> topics from genomes, pathogens, traits, singlecell, reviews; listed papers use exactly these topics instead of the automatic keyword rules. \"exclude\": titles to leave off the page (e.g. talks that Google Scholar lists).",
   "titles": {
     "From structural pangenomes to functional panomics in plants": ["reviews", "genomes"],
     "Advances in grape and pathogen genomics toward durable grapevine disease resistance": ["reviews", "pathogens"],
     "The wild side of grape genomics": ["reviews", "genomes"]
-  }
+  },
+  "exclude": [
+    "Session 7: Big Data Keynote lecture Genomes as research tools: from loci to candidate genes"
+  ]
 }

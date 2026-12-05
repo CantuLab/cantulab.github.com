@@ -13,7 +13,8 @@ Scholar feed that the lab site already used. It runs weekly on GitHub
   shown. Links found are cached, and can be set by hand, in
   _data/publication_links.json.
 - Topics come from the keyword rules below. To correct a paper, add its title
-  to _data/publication_topics.json.
+  to _data/publication_topics.json. To leave an item off the page (e.g. a
+  talk), add its title under "exclude" in the same file.
 - Species, genus and locus names are put in italics.
 - If the feed fails or returns too few papers, the existing file is kept.
 
@@ -237,6 +238,13 @@ def load_overrides() -> dict[str, list[str]]:
     return {norm(title): topics for title, topics in data.get("titles", {}).items()}
 
 
+def load_excluded() -> set[str]:
+    if not OVERRIDES.exists():
+        return set()
+    data = json.loads(OVERRIDES.read_text(encoding="utf-8"))
+    return {norm(title) for title in data.get("exclude", [])}
+
+
 def topics_for(title: str, overrides: dict[str, list[str]]) -> list[str]:
     key = norm(title)
     if key in overrides:
@@ -263,12 +271,12 @@ def first_author(authors: str) -> str:
     return words[-1] if words else ""
 
 
-def build(raw: list[dict], overrides: dict[str, list[str]]) -> list[dict]:
+def build(raw: list[dict], overrides: dict[str, list[str]], excluded: set[str]) -> list[dict]:
     out = []
     for p in raw:
         # The feed escapes some characters (e.g. "&#8209;"); decode them first.
         title = html.unescape(p.get("title") or "").strip()
-        if not title:
+        if not title or norm(title) in excluded:
             continue
         venue = html.unescape(p.get("venue") or "")
         authors = html.unescape(p.get("authors") or "").strip()
@@ -303,7 +311,7 @@ def main() -> int:
         print(f"Feed returned only {len(raw)} papers; keeping the existing list.", file=sys.stderr)
         return 1
 
-    pubs = build(raw, load_overrides())
+    pubs = build(raw, load_overrides(), load_excluded())
 
     links = load_links()
     try:

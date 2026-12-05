@@ -1,31 +1,54 @@
 // Publications page: filter by topic, search, and show or hide preprints.
+// The three most recent years show first; a button opens the earlier years.
 (function () {
   var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-topic]'));
   var search = document.getElementById('pub-search');
   var preprints = document.getElementById('pub-preprints');
   var count = document.getElementById('pub-count');
   var empty = document.getElementById('pub-empty');
+  var olderButton = document.getElementById('pub-older');
   var items = Array.prototype.slice.call(document.querySelectorAll('.pub'));
   var years = Array.prototype.slice.call(document.querySelectorAll('.pub-year'));
   var topic = 'all';
+  var showOlder = false;
 
   function apply() {
     var q = (search.value || '').trim().toLowerCase();
     var showPre = preprints.checked;
-    var shown = 0;
     items.forEach(function (li) {
       var topics = (li.getAttribute('data-topics') || '').split(' ');
       var ok = (topic === 'all' || topics.indexOf(topic) !== -1) &&
         (showPre || li.getAttribute('data-preprint') !== 'true') &&
         (!q || (li.getAttribute('data-search') || '').indexOf(q) !== -1);
       li.hidden = !ok;
-      if (ok) shown += 1;
     });
+
+    var shown = 0;
+    var olderCount = 0;
+    var olderYears = [];
     years.forEach(function (section) {
-      section.hidden = !section.querySelector('.pub:not([hidden])');
+      var matches = section.querySelectorAll('.pub:not([hidden])').length;
+      if (section.hasAttribute('data-older') && !showOlder) {
+        section.hidden = true;
+        olderCount += matches;
+        var y = section.getAttribute('data-year');
+        if (matches && /^\d{4}$/.test(y)) olderYears.push(y);
+      } else {
+        section.hidden = matches === 0;
+        shown += matches;
+      }
     });
-    empty.hidden = shown !== 0;
+
     count.textContent = shown + (shown === 1 ? ' publication' : ' publications') + ' shown';
+    empty.hidden = shown !== 0;
+    empty.textContent = olderCount ? 'No recent publications match these filters.' : 'No publications match these filters.';
+
+    olderButton.hidden = olderCount === 0;
+    if (olderCount) {
+      var range = olderYears.length > 1 ? olderYears[olderYears.length - 1] + '–' + olderYears[0] : (olderYears[0] || '');
+      olderButton.textContent = 'Show ' + olderCount + ' earlier ' +
+        (olderCount === 1 ? 'publication' : 'publications') + (range ? ' (' + range + ')' : '');
+    }
   }
 
   chips.forEach(function (chip) {
@@ -37,5 +60,16 @@
   });
   search.addEventListener('input', apply);
   preprints.addEventListener('change', apply);
+  olderButton.addEventListener('click', function () {
+    showOlder = true;
+    apply();
+    // Move focus to the first year that just opened, where the button was
+    var first = years.filter(function (s) { return s.hasAttribute('data-older') && !s.hidden; })[0];
+    if (first) {
+      var heading = first.querySelector('h2');
+      heading.setAttribute('tabindex', '-1');
+      heading.focus();
+    }
+  });
   apply();
 })();
