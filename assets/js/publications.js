@@ -39,7 +39,8 @@
       }
     });
 
-    count.textContent = shown + (shown === 1 ? ' publication' : ' publications') + ' shown';
+    // Total counts every year, including the earlier years still closed
+    count.textContent = shown + (shown === 1 ? ' publication' : ' publications') + ' shown (' + (shown + olderCount) + ' total)';
     empty.hidden = shown !== 0;
     empty.textContent = olderCount ? 'No recent publications match these filters.' : 'No publications match these filters.';
 
