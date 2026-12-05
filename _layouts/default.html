@@ -34,7 +34,7 @@
     label();
   })();
 </script>
-{% for script in page.scripts %}<script src="{{ script | relative_url }}" defer></script>
+{% for script in page.scripts %}<script src="{{ script | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 {% endfor %}
 </body>
 </html>
