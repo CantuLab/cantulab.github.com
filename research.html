@@ -26,7 +26,11 @@ title: Research
     <div class="area-papers">
       <p class="list-label">{{ a.list_label | default: "Recent papers" }}</p>
       {% for p in a.papers %}
+      {% if p.links %}
+      <div class="paper-link paper-multi"><a class="paper-title" href="{{ p.url }}">{{ p.title }}</a><span class="paper-meta">{{ p.meta }}</span><span class="paper-extra">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</span></div>
+      {% else %}
       <a class="paper-link" href="{{ p.url }}"><span class="paper-title">{{ p.title }}</span><span class="paper-meta">{{ p.meta }}</span></a>
+      {% endif %}
       {% endfor %}
     </div>
   </section>

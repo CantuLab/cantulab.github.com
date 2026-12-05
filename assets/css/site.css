@@ -371,6 +371,9 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .paper-title { font-size: 17px; line-height: 1.47; font-weight: 600; }
 .paper-meta { font-size: 14px; line-height: 1.43; color: var(--muted); }
 @media (hover: hover) { .paper-link:hover .paper-title { color: var(--plum); text-decoration: underline; } }
+.paper-multi .paper-title { color: var(--ink); text-decoration: none; align-self: flex-start; }
+.paper-extra { display: flex; flex-wrap: wrap; gap: 0 20px; font-size: 14px; font-weight: 700; }
+.paper-extra a { display: inline-flex; align-items: center; min-height: 44px; }
 
 /* Publications page */
 .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
