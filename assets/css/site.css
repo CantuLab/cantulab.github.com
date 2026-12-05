@@ -19,8 +19,54 @@
   --footer-label: #E0B4D0;
   --footer-muted: #D9C2D1;
   --footer-line: #6A3A5C;
+  --surface: #fff;
+  --strong: #16141A;
+  --accent-fill: #702050;
+  --accent-fill-hover: #521439;
+  --icon-bg: #F7F1F5;
+  --input-line: #CDBEB6;
+  --preprint-bg: #FFF1DD;
+  --preprint-text: #7A3E00;
+  --marker-resources: #2F6B47;
+  --marker-lab: #B5651D;
+  --logo-leaf: #3E6B3A;
+  --logo-berry: #702050;
+  --shadow: rgba(22, 20, 26, 0.18);
+  color-scheme: light;
   --display: "Archivo", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Dark theme. data-theme is set in <head> from the visitor's choice or,
+   by default, the device setting. Contrast checked with scripts/check_contrast.py. */
+:root[data-theme="dark"] {
+  --plum: #E28CBE;
+  --plum-dark: #F4BCDB;
+  --tint: #45283C;
+  --stone: #1B1318;
+  --sand: #231A1F;
+  --lilac: #3B2636;
+  --line: #3B2E35;
+  --line-strong: #4D3D45;
+  --ink: #F3EAEE;
+  --text: #D2C5CB;
+  --muted: #AD9EA5;
+  --footer: #2C0F22;
+  --footer-line: #4E2B43;
+  --surface: #31242C;
+  --strong: #F7F0F3;
+  --accent-fill: #9A3A72;
+  --accent-fill-hover: #B04A86;
+  --icon-bg: #2A1A25;
+  --input-line: #8A7680;
+  --preprint-bg: #3E2B14;
+  --preprint-text: #F2C27E;
+  --marker-resources: #5BAA7B;
+  --marker-lab: #D98B47;
+  --logo-leaf: #7BAE6F;
+  --logo-berry: #C2609A;
+  --shadow: rgba(0, 0, 0, 0.45);
+  color-scheme: dark;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -64,13 +110,13 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 }
 
 .skip-link { position: absolute; left: -9999px; top: 0; }
-.skip-link:focus { left: 16px; top: 16px; z-index: 10; background: #fff; padding: 10px 14px; border-radius: 6px; }
+.skip-link:focus { left: 16px; top: 16px; z-index: 10; background: var(--surface); padding: 10px 14px; border-radius: 6px; }
 
 /* Shown only on preview builds (site.preview: true) */
 .preview-banner { margin: 0; padding: 8px 16px; background: var(--footer); color: #fff; font-size: 13px; font-weight: 600; text-align: center; }
 
 /* ---------- Header ---------- */
-.site-header { background: #fff; border-bottom: 1px solid var(--line); }
+.site-header { background: var(--surface); border-bottom: 1px solid var(--line); }
 
 .nav {
   display: flex;
@@ -87,7 +133,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   align-items: center;
   gap: 10px;
   min-height: 44px;
-  color: #16141A;
+  color: var(--strong);
   text-decoration: none;
   font-family: var(--display);
   font-size: 24px;
@@ -113,7 +159,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  color: #16141A;
+  color: var(--strong);
   text-decoration: none;
   border-bottom: 2px solid transparent;
 }
@@ -123,10 +169,36 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   padding: 0 20px;
   border-radius: 999px;
   border-bottom: 0;
-  background: var(--plum);
+  background: var(--accent-fill);
   color: #fff;
 }
-@media (hover: hover) { .nav-links a.nav-contact:hover { background: var(--plum-dark); color: #fff; } }
+@media (hover: hover) { .nav-links a.nav-contact:hover { background: var(--accent-fill-hover); color: #fff; } }
+.nav-links { margin-left: auto; }
+
+.brand .logo-stem { stroke: var(--logo-leaf); }
+.brand .logo-leaf { fill: var(--logo-leaf); }
+.brand .logo-berries { fill: var(--logo-berry); }
+
+/* Light/dark switch: shows a moon in light mode and a sun in dark mode.
+   Hidden when JavaScript is off (data-theme is then never set). */
+.theme-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-left: -16px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+[data-theme] .theme-toggle { display: inline-flex; }
+.theme-toggle .icon-sun, [data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+@media (hover: hover) { .theme-toggle:hover { color: var(--plum); } }
 
 /* ---------- Buttons and small text ---------- */
 .btn, .btn-outline {
@@ -143,10 +215,10 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   text-decoration: none;
   text-align: center;
 }
-.btn { background: var(--plum); color: #fff; }
+.btn { background: var(--accent-fill); color: #fff; }
 .btn-outline { border: 1.5px solid var(--plum); color: var(--plum); background: transparent; }
 @media (hover: hover) {
-  .btn:hover { background: var(--plum-dark); color: #fff; }
+  .btn:hover { background: var(--accent-fill-hover); color: #fff; }
   .btn-outline:hover { background: var(--tint); color: var(--plum-dark); }
 }
 .btn-lg { min-height: 52px; padding: 0 28px; font-size: 15px; letter-spacing: 0.06em; }
@@ -199,9 +271,9 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .hero-card-wrap { position: relative; margin-top: -240px; }
 .hero-card {
   max-width: 700px;
-  background: #fff;
+  background: var(--surface);
   border-radius: 6px;
-  box-shadow: 0 16px 40px rgba(22, 20, 26, 0.18);
+  box-shadow: 0 16px 40px var(--shadow);
   padding: 44px;
   display: flex;
   flex-direction: column;
@@ -226,7 +298,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .card {
   flex: 1 1 300px;
   min-width: 0;
-  background: #fff;
+  background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 6px;
   padding: 32px;
@@ -274,7 +346,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   width: 88px;
   height: 88px;
   border-radius: 50%;
-  background: #F7F1F5;
+  background: var(--icon-bg);
   color: var(--plum);
   display: flex;
   align-items: center;
@@ -289,7 +361,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .work {
   flex: 1 1 300px;
   min-width: 0;
-  background: #fff;
+  background: var(--surface);
   border-radius: 6px;
   padding: 32px;
   display: flex;
@@ -334,7 +406,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   min-height: 44px;
   padding: 0 16px;
   border-radius: 999px;
-  background: #fff;
+  background: var(--surface);
   border: 1px solid var(--line-strong);
   color: var(--ink);
   font-size: 14px;
@@ -384,12 +456,12 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   padding: 0 18px;
   border-radius: 999px;
   border: 1.5px solid var(--line-strong);
-  background: #fff;
-  color: #16141A;
+  background: var(--surface);
+  color: var(--strong);
   font: 600 14px/1 var(--body);
   cursor: pointer;
 }
-.chip[aria-pressed="true"] { background: var(--plum); border-color: var(--plum); color: #fff; }
+.chip[aria-pressed="true"] { background: var(--accent-fill); border-color: var(--accent-fill); color: #fff; }
 @media (hover: hover) { .chip:hover { border-color: var(--plum); } }
 
 .filters {
@@ -409,9 +481,9 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   max-width: 100%;
   min-height: 44px;
   padding: 0 14px;
-  border: 1px solid #CDBEB6;
+  border: 1px solid var(--input-line);
   border-radius: 8px;
-  background: #fff;
+  background: var(--surface);
   color: var(--ink);
   font: 16px var(--body); /* 16px stops iOS zooming in on focus */
 }
@@ -435,7 +507,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .pub-meta { margin: 0; font-size: 14px; line-height: 1.43; color: var(--muted); overflow-wrap: anywhere; }
 .pub-tags { flex: 0 1 340px; display: flex; flex-wrap: wrap; justify-content: flex-end; align-content: flex-start; gap: 6px; margin: 0; }
 .tag { padding: 3px 10px; border-radius: 999px; background: var(--tint); color: var(--plum-dark); font-size: 12px; font-weight: 600; line-height: 18px; white-space: nowrap; }
-.tag-preprint { background: #FFF1DD; color: #7A3E00; font-weight: 700; }
+.tag-preprint { background: var(--preprint-bg); color: var(--preprint-text); font-weight: 700; }
 .pub-empty, .pub-source { margin: 40px 0 0; font-size: 15px; color: var(--muted); }
 
 /* People page */
@@ -477,9 +549,9 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 }
 .marker { width: 12px; height: 12px; border-radius: 3px; display: inline-block; flex-shrink: 0; }
 .marker-papers { background: var(--plum); }
-.marker-resources { background: #2F6B47; }
-.marker-lab { background: #B5651D; }
-.news-card { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 24px 26px; display: flex; flex-direction: column; gap: 8px; }
+.marker-resources { background: var(--marker-resources); }
+.marker-lab { background: var(--marker-lab); }
+.news-card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 24px 26px; display: flex; flex-direction: column; gap: 8px; }
 .news-card p, .news-card h3 { margin: 0; }
 .news-date { font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .news-card h3 { font-size: 18px; line-height: 1.44; }
@@ -505,6 +577,9 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 
 /* ---------- Tablet (iPad portrait and smaller) ---------- */
 @media (max-width: 900px) {
+  /* Switch stays top right next to the lab name; links take the second row. */
+  .theme-toggle { order: 1; margin-left: auto; margin-right: -10px; }
+  .nav-links { order: 2; flex-basis: 100%; margin-left: 0; }
   .hero-img { height: 480px; }
   .hero-card-wrap { margin-top: -160px; }
   .band { padding: 64px 0; }

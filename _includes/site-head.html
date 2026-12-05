@@ -11,6 +11,17 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // Theme before first paint: the visitor's saved choice, else the device setting
+    (function () {
+      var t;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
   <meta name="format-detection" content="telephone=no">
   <meta name="theme-color" content="#4A1838">
   {% if site.preview %}<meta name="robots" content="noindex, nofollow">{% endif %}

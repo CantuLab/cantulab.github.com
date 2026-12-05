@@ -15,6 +15,24 @@
       link.setAttribute('rel', 'noopener noreferrer');
     }
   });
+
+  // Light/dark switch; the choice is remembered on this device
+  (function () {
+    var root = document.documentElement;
+    var button = document.querySelector('.theme-toggle');
+    function label() {
+      var text = root.getAttribute('data-theme') === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+      button.setAttribute('aria-label', text);
+      button.title = text;
+    }
+    button.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      label();
+    });
+    label();
+  })();
 </script>
 {% for script in page.scripts %}<script src="{{ script | relative_url }}" defer></script>
 {% endfor %}
