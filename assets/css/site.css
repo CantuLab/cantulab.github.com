@@ -66,6 +66,9 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .skip-link { position: absolute; left: -9999px; top: 0; }
 .skip-link:focus { left: 16px; top: 16px; z-index: 10; background: #fff; padding: 10px 14px; border-radius: 6px; }
 
+/* Shown only on preview builds (site.preview: true) */
+.preview-banner { margin: 0; padding: 8px 16px; background: var(--footer); color: #fff; font-size: 13px; font-weight: 600; text-align: center; }
+
 /* ---------- Header ---------- */
 .site-header { background: #fff; border-bottom: 1px solid var(--line); }
 

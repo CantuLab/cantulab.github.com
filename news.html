@@ -20,7 +20,7 @@ title: News
       {% if p.link != "" %}<a class="text-link" href="{{ p.link }}">Read the paper</a>{% endif %}
     </article>
     {% endfor %}
-    <a class="btn-outline" href="/publications.html">All publications</a>
+    <a class="btn-outline" href="{{ '/publications.html' | relative_url }}">All publications</a>
   </section>
 
   <section class="news-col" aria-labelledby="news-resources">

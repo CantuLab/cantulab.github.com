@@ -10,7 +10,7 @@ layout: default
       <h1>{{ h.hero.title }}</h1>
       <p class="hero-aim">{{ h.hero.aim }}</p>
       <p class="hero-methods">{{ h.hero.methods }}</p>
-      <a class="btn btn-lg" href="{{ h.hero.button.url }}">{{ h.hero.button.label }}</a>
+      <a class="btn btn-lg" href="{% if h.hero.button.url contains '://' %}{{ h.hero.button.url }}{% else %}{{ h.hero.button.url | relative_url }}{% endif %}">{{ h.hero.button.label }}</a>
     </div>
   </div>
 </div>
@@ -21,7 +21,7 @@ layout: default
     <p class="eyebrow">{{ c.label }}</p>
     <h2 class="card-title">{{ c.title }}</h2>
     <p>{{ c.text }}</p>
-    <a class="btn-outline" href="{{ c.button.url }}">{{ c.button.label }}</a>
+    <a class="btn-outline" href="{% if c.button.url contains '://' %}{{ c.button.url }}{% else %}{{ c.button.url | relative_url }}{% endif %}">{{ c.button.label }}</a>
   </article>
   {% endfor %}
 </section>
@@ -31,7 +31,7 @@ layout: default
     <h2 id="areas-heading" class="section-title center">Research areas</h2>
     <div class="areas">
       {% for a in site.data.research.areas %}
-      <a class="area" href="/research.html#{{ a.id }}">
+      <a class="area" href="{{ '/research.html' | relative_url }}#{{ a.id }}">
         <span class="icon-circle">{% include icon.html name=a.icon size=40 %}</span>
         <span class="area-title">{{ a.title }}</span>
         <span class="area-short">{{ a.short }}</span>
@@ -45,7 +45,7 @@ layout: default
   <div class="container">
     <div class="section-head">
       <h2 id="work-heading" class="section-title">Recent work</h2>
-      <a class="btn-outline" href="/publications.html">All publications</a>
+      <a class="btn-outline" href="{{ '/publications.html' | relative_url }}">All publications</a>
     </div>
     <div class="work-grid">
       {% for w in h.recent_work %}
