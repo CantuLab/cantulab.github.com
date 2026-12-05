@@ -1,12 +1,63 @@
 ---
 layout: default
 ---
-{% include navheader.html %}
+{% assign h = site.data.home %}
+<div class="hero">
+  <img class="hero-img" src="{{ h.hero.image | relative_url }}" alt="{{ h.hero.image_alt }}" width="1920" height="1280">
+  <div class="container hero-card-wrap">
+    <div class="hero-card">
+      <p class="eyebrow"><a href="https://www.ucdavis.edu">UC Davis</a> · <a href="https://wineserver.ucdavis.edu">Viticulture &amp; Enology</a></p>
+      <h1>{{ h.hero.title }}</h1>
+      <p class="hero-aim">{{ h.hero.aim }}</p>
+      <p class="hero-methods">{{ h.hero.methods }}</p>
+      <a class="btn btn-lg" href="{{ h.hero.button.url }}">{{ h.hero.button.label }}</a>
+    </div>
+  </div>
+</div>
 
-{% include research.html %}
-{% include timeline.html %}
-{% include team.html %}
-{% include logo.html %}
-{% include join.html %}
-{% include contact.html %}
-{% include clients.html %}
+<section class="container cards" aria-label="Resources and publications">
+  {% for c in h.cards %}
+  <article class="card">
+    <p class="eyebrow">{{ c.label }}</p>
+    <h2 class="card-title">{{ c.title }}</h2>
+    <p>{{ c.text }}</p>
+    <a class="btn-outline" href="{{ c.button.url }}">{{ c.button.label }}</a>
+  </article>
+  {% endfor %}
+</section>
+
+<section class="band band-lilac" aria-labelledby="areas-heading">
+  <div class="container">
+    <h2 id="areas-heading" class="section-title center">Research areas</h2>
+    <div class="areas">
+      {% for a in site.data.research.areas %}
+      <a class="area" href="/research.html#{{ a.id }}">
+        <span class="icon-circle">{% include icon.html name=a.icon size=40 %}</span>
+        <span class="area-title">{{ a.title }}</span>
+        <span class="area-short">{{ a.short }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band band-sand" aria-labelledby="work-heading">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="work-heading" class="section-title">Recent work</h2>
+      <a class="btn-outline" href="/publications.html">All publications</a>
+    </div>
+    <div class="work-grid">
+      {% for w in h.recent_work %}
+      <article class="work">
+        <span class="icon-square">{% include icon.html name=w.icon size=28 %}</span>
+        <p class="eyebrow">{{ w.area }}</p>
+        <h3>{{ w.title }}</h3>
+        <p class="work-summary">{{ w.summary }}</p>
+        <p class="work-cite">{{ w.citations | join: '<br>' }}</p>
+        <p class="work-links">{% for l in w.links %}<a class="text-link" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

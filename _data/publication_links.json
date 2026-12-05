@@ -1,0 +1,67 @@
+{
+ "_note": "Journal links for the Publications page. Add a paper under \"manual\" (key: its title as on Google Scholar) to set its link by hand, e.g. \"Some title\": {\"url\": \"https://doi.org/10.xxxx/yyyy\"}; optional \"venue\" and \"preprint\": false override what Scholar says. \"cache\" is filled in automatically; don't edit it.",
+ "manual": {},
+ "cache": {
+  "harnessing vitis germplasm diversity to dissect and predict adventitious rooting traits in grapevine": {
+   "doi": "10.64898/2026.08.24.746882",
+   "venue": ""
+  },
+  "global patterns of genetic variation and population structure in grapevine powdery mildew erysiphe necator": {
+   "doi": "10.1094/phyto-02-26-0034-r",
+   "venue": "Phytopathology®"
+  },
+  "the genome of vitis vinifera cv mgaloblishvili reveals resistance and susceptibility factors to downy mildew in the rpv29 and rpv31 loci": {
+   "doi": "10.1093/hr/uhaf055",
+   "venue": "Horticulture Research"
+  },
+  "genome analysis of the esca associated basidiomycetes fomitiporia mediterranea fomitiporia polymorpha inonotus vitis and tropicoporus texanus reveals virulence factor": null,
+  "identification and pathogenicity of fusarium species associated with young vine decline in california": {
+   "doi": "10.1094/pdis-07-23-1362-re",
+   "venue": "Plant Disease"
+  },
+  "first report of binucleate rhizoctonia ag g causing grapevine vitis vinifera trunk diseases in california nurseries": {
+   "doi": "10.1094/pdis-09-23-1726-pdn",
+   "venue": "Plant Disease"
+  },
+  "myb24 orchestrates terpene and flavonol metabolism as light responses to anthocyanin depletion in variegated grape berries": {
+   "doi": "10.1093/plcell/koad228",
+   "venue": "The Plant Cell"
+  },
+  "whole genome sequencing and analysis of multiple isolates of ceratocystis destructans the causal agent of ceratocystis canker of almond in california": {
+   "doi": "10.1038/s41598-023-41746-6",
+   "venue": "Scientific Reports"
+  },
+  "pathogens of concern in california grapevine nurseries": null,
+  "identification of grapevine clones via high throughput amplicon sequencing a proof of concept study": {
+   "doi": "10.1093/g3journal/jkad145",
+   "venue": "G3: Genes, Genomes, Genetics"
+  },
+  "recent advances on grapevine microbe interactions from signal perception to resistance response volume ii": {
+   "doi": "10.3389/fpls.2022.1069886",
+   "venue": "Frontiers in Plant Science"
+  },
+  "glutathione s transferase a candidate gene for berry color in muscadine grapes vitis rotundifolia": {
+   "doi": "10.1101/2020.07.14.202903",
+   "venue": ""
+  },
+  "direct regulation of shikimate early phenylpropanoid and stilbenoid pathways by subgroup 2 r2r3 mybs in grapevine": {
+   "doi": "10.1111/tpj.15686",
+   "venue": "The Plant Journal"
+  },
+  "independent whole genome duplications define the architecture of the genomes of the devastating west african cacao black pod pathogen phytophthora megakarya and": null,
+  "strategies for sequencing and assembling grapevine genomes": {
+   "doi": "10.1007/978-3-030-18601-2_5",
+   "venue": "Compendium of Plant Genomes"
+  },
+  "grape transcriptomics and viticulture": {
+   "doi": "10.1007/978-3-030-18601-2_13",
+   "venue": "Compendium of Plant Genomes"
+  },
+  "the grape genome": null,
+  "whole genome resequencing and pan transcriptome reconstruction highlight the impact of genomic structural variation on secondary metabolite gene clusters in the grapevine esca": null,
+  "pgr phenotypic and genomic diversity of north american vitis": null,
+  "disease resistance in cereals mediated by host induced gene silencing": null,
+  "genetic determinants of textural modifications in fruits and role of cell wall polysaccharides and defense proteins in the protection against pathogens": null,
+  "session 7 big data keynote lecture genomes as research tools from loci to candidate genes": null
+ }
+}

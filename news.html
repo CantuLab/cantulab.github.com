@@ -1,0 +1,49 @@
+---
+layout: default
+title: News
+---
+<section class="page-head">
+  <div class="container">
+    <h1>News</h1>
+    <p class="lead">Recent papers, resources and lab news.</p>
+  </div>
+</section>
+
+<div class="container news-grid">
+  <section class="news-col wide" aria-labelledby="news-papers">
+    <h2 id="news-papers"><span class="marker marker-papers" aria-hidden="true"></span>Papers</h2>
+    {% for p in site.data.publications.publications limit: 5 %}
+    <article class="news-card">
+      <p class="news-date">{{ p.year }}{% if p.preprint %} · Preprint{% endif %}</p>
+      <h3>{{ p.title_html }}</h3>
+      <p class="news-text">{{ p.first_author }} et al.{% if p.venue != "" %} · {{ p.venue | escape }}{% endif %}</p>
+      {% if p.link != "" %}<a class="text-link" href="{{ p.link }}">Read the paper</a>{% endif %}
+    </article>
+    {% endfor %}
+    <a class="btn-outline" href="/publications.html">All publications</a>
+  </section>
+
+  <section class="news-col" aria-labelledby="news-resources">
+    <h2 id="news-resources"><span class="marker marker-resources" aria-hidden="true"></span>Resources</h2>
+    {% for n in site.data.news.resources %}
+    <article class="news-card">
+      <p class="news-date">{{ n.date }}</p>
+      <h3>{{ n.title }}</h3>
+      <p class="news-text">{{ n.text }}</p>
+      {% if n.link %}<a class="text-link" href="{{ n.link.url }}">{{ n.link.label }}</a>{% endif %}
+    </article>
+    {% endfor %}
+  </section>
+
+  <section class="news-col" aria-labelledby="news-lab">
+    <h2 id="news-lab"><span class="marker marker-lab" aria-hidden="true"></span>Lab news</h2>
+    {% for n in site.data.news.lab_news %}
+    <article class="news-card">
+      <p class="news-date">{{ n.date }}</p>
+      <h3>{{ n.title }}</h3>
+      <p class="news-text">{{ n.text }}</p>
+      {% if n.link %}<a class="text-link" href="{{ n.link.url }}">{{ n.link.label }}</a>{% endif %}
+    </article>
+    {% endfor %}
+  </section>
+</div>

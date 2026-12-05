@@ -1,0 +1,43 @@
+# News page.
+# Papers are added automatically from Google Scholar (_data/publications.json,
+# refreshed weekly). Add resources and lab news here by hand, newest first.
+
+resources:
+  - date: "December 2026"
+    title: "Grapevine single-cell transcriptomic atlas released"
+    text: "An interactive browser for the multi-organ single-nucleus RNA-seq atlas is now available on grapegenomics.com."
+    link:
+      label: "Open the atlas browser"
+      url: "https://www.grapegenomics.com/pages/VvPixie/Pixie_snRNAseq/atlas_snrnaseq.php"
+  - date: "August 2026"
+    title: "Four new cultivar genomes"
+    text: "Albariño, Fiano, Gewürztraminer and Viognier genomes are now available on grapegenomics.com."
+    link:
+      label: "grapegenomics.com"
+      url: "https://www.grapegenomics.com"
+  - date: "June 2026"
+    title: "Four new genome assemblies"
+    text: "Assemblies for 07744-094, B42-26, B43-17 and B46-43 are now available on grapegenomics.com."
+    link:
+      label: "grapegenomics.com"
+      url: "https://www.grapegenomics.com"
+  - date: "April 2026"
+    title: "Carménère at chromosome scale"
+    text: "The Carménère FPS02 genome is now available at chromosome scale on grapegenomics.com."
+    link:
+      label: "grapegenomics.com"
+      url: "https://www.grapegenomics.com"
+
+lab_news:
+  - date: "2026"
+    title: "Congratulations to our PhD graduates"
+    text: "Jerry Lin and Mirella Zaccheo completed their PhDs in Horticulture and Agronomy."
+  - date: "March 2025"
+    title: "Dario Cantù named AAAS Fellow"
+    text: "Elected a Fellow of the American Association for the Advancement of Science, one of eight UC Davis faculty in the 2025 class."
+    link:
+      label: "UC Davis News"
+      url: "https://www.ucdavis.edu/news/aaas-fellows"
+  - date: "2025"
+    title: "Congratulations to Jadran García Navarrete"
+    text: "Jadran García Navarrete completed a PhD in Horticulture and Agronomy."

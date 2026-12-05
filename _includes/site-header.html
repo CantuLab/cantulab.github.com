@@ -1,0 +1,16 @@
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="container nav" aria-label="Main">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <svg aria-hidden="true" width="29" height="34" viewBox="0 0 29 34"><path d="M14.5 8 C14.5 5 15.5 3 18 1.5" fill="none" stroke="#3E6B3A" stroke-width="1.8" stroke-linecap="round"/><path d="M16.5 4.5 C18.5 1.5 23 1 25.5 3 C23.5 5.5 19.5 6.5 16.5 4.5 Z" fill="#3E6B3A"/><g fill="#702050"><circle cx="4" cy="11.5" r="3.5"/><circle cx="11" cy="11.5" r="3.5"/><circle cx="18" cy="11.5" r="3.5"/><circle cx="25" cy="11.5" r="3.5"/><circle cx="7.5" cy="17.5" r="3.5"/><circle cx="14.5" cy="17.5" r="3.5"/><circle cx="21.5" cy="17.5" r="3.5"/><circle cx="11" cy="23.5" r="3.5"/><circle cx="18" cy="23.5" r="3.5"/><circle cx="14.5" cy="29.5" r="3.5"/></g></svg>
+      <span>CANTU LAB</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="{{ '/research.html' | relative_url }}"{% if page.url == '/research.html' %} aria-current="page"{% endif %}>Research</a></li>
+      <li><a href="{{ '/news.html' | relative_url }}"{% if page.url == '/news.html' %} aria-current="page"{% endif %}>News</a></li>
+      <li><a href="{{ '/people.html' | relative_url }}"{% if page.url == '/people.html' %} aria-current="page"{% endif %}>People</a></li>
+      <li><a href="{{ '/publications.html' | relative_url }}"{% if page.url == '/publications.html' %} aria-current="page"{% endif %}>Publications</a></li>
+      <li><a class="nav-contact" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>

@@ -1,0 +1,67 @@
+# Home page content. Edit the words here; the layout is _layouts/home.html.
+# Research areas on the home page come from _data/research.yml.
+
+hero:
+  image: /assets/img/backgrounds/vines-closeup.jpg
+  image_alt: "Young grapevine shoots in a UC Davis vineyard, with the Robert Mondavi Institute behind"
+  title: "Biology of perennial crops"
+  aim: "Understanding the molecular basis of traits in perennial crops, to inform breeding, diagnostics and management."
+  methods: "Haplotype-resolved genomes, pangenomes, functional genomics, and single-cell and spatial transcriptomics of perennial crops, their wild relatives and the pathogens that infect them."
+  button:
+    label: "Our research"
+    url: "/research.html"
+
+cards:
+  - label: "Grapegenomics.com"
+    title: "A public repository of grape genomes"
+    text: "A web portal for grape research: genome browsers, expression atlas, BLAST and downloads for grapes, pathogens and pests."
+    button:
+      label: "Visit grapegenomics.com"
+      url: "https://www.grapegenomics.com"
+  - label: "Single-cell atlas"
+    title: "Grapevine single-cell transcriptomic atlas"
+    text: "Gene expression across grapevine organs at single-nucleus resolution, in an interactive browser."
+    button:
+      label: "Open the atlas browser"
+      url: "https://www.grapegenomics.com/pages/VvPixie/Pixie_snRNAseq/atlas_snrnaseq.php"
+  - label: "Publications"
+    title: "Articles, reviews and books"
+    text: "The complete list of publications from the lab, by year and by topic."
+    button:
+      label: "View publications"
+      url: "/publications.html"
+
+# Highlighted papers, in the order shown. Short titles, one plain sentence each.
+recent_work:
+  - area: "Single-cell and spatial"
+    icon: singlecell
+    title: "A multi-organ single-cell atlas of grapevine"
+    summary: "Across grapevine organs, cell identity in gene expression is shaped mainly by the organ the cell belongs to."
+    citations:
+      - "Bonarota et al. · The Plant Journal · 2026"
+    links:
+      - label: "Read the paper"
+        url: "https://doi.org/10.1111/tpj.71277"
+      - label: "Atlas browser"
+        url: "https://www.grapegenomics.com/pages/VvPixie/Pixie_snRNAseq/atlas_snrnaseq.php"
+  - area: "Traits and domestication"
+    icon: traits
+    title: "The genetic basis of linalool variation in Riesling"
+    summary: "Haplotype-specific expression of a terpene synthase underlies variation in linalool, a monoterpene that contributes to floral wine aroma. A companion study links allelic variation at a terpene synthase locus to wine monoterpene composition and aroma."
+    citations:
+      - "Lin et al. · Journal of Experimental Botany · 2026"
+      - "Lin et al. · Journal of Agricultural and Food Chemistry · 2026"
+    links:
+      - label: "J Exp Bot paper"
+        url: "https://doi.org/10.1093/jxb/erag448"
+      - label: "J Agric Food Chem paper"
+        url: "https://doi.org/10.1021/acs.jafc.6c06873"
+  - area: "Review"
+    icon: genomes
+    title: "From pangenomes to panomics"
+    summary: "How plant pangenomes moved from gene sets to haplotype-resolved graphs, and how they extend to transcriptomes and epigenomes."
+    citations:
+      - "Cochetel et al. · Molecular Biology and Evolution · 2026"
+    links:
+      - label: "Read the review"
+        url: "https://doi.org/10.1093/molbev/msag087"

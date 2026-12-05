@@ -1,0 +1,34 @@
+---
+layout: default
+title: Research
+---
+{% assign r = site.data.research %}
+<section class="page-head">
+  <div class="container">
+    <h1>Research</h1>
+    <p class="lead">{{ r.intro }}</p>
+    <nav class="jump" aria-label="Research areas">
+      {% for a in r.areas %}<a class="pill" href="#{{ a.id }}">{{ a.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</section>
+
+<div class="container">
+  {% for a in r.areas %}
+  <section id="{{ a.id }}" class="area-row" aria-labelledby="{{ a.id }}-title">
+    <div class="area-intro">
+      <span class="area-num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+      <h2 id="{{ a.id }}-title">{{ a.long_title | default: a.title }}</h2>
+      <p>{{ a.description }}</p>
+      {% if a.button %}<a class="btn" href="{{ a.button.url }}">{{ a.button.label }}</a>{% endif %}
+    </div>
+    <div class="area-papers">
+      <p class="list-label">{{ a.list_label | default: "Recent papers" }}</p>
+      {% for p in a.papers %}
+      <a class="paper-link" href="{{ p.url }}"><span class="paper-title">{{ p.title }}</span><span class="paper-meta">{{ p.meta }}</span></a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</div>

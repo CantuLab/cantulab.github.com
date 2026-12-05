@@ -1,68 +1,46 @@
 ---
-layout: page
-title: publications
-background: grey
+layout: default
+title: Publications
+scripts:
+  - /assets/js/publications.js
 ---
+{% assign pubdata = site.data.publications %}
+<section class="page-head">
+  <div class="container">
+    <h1>Publications</h1>
+    <p class="lead">Articles, reviews and preprints from the lab, updated weekly from Google Scholar.</p>
+    <div class="chips" role="group" aria-label="Filter by topic">
+      <button type="button" class="chip" data-topic="all" aria-pressed="true">All topics</button>
+      {% for a in site.data.research.areas %}{% if a.topic %}<button type="button" class="chip" data-topic="{{ a.topic }}" aria-pressed="false">{{ a.title }}</button>
+      {% endif %}{% endfor %}
+      <button type="button" class="chip" data-topic="reviews" aria-pressed="false">Reviews</button>
+    </div>
+    <div class="filters">
+      <label>Search <input type="search" id="pub-search" placeholder="Title, author or journal" autocomplete="off"></label>
+      <label><input type="checkbox" id="pub-preprints" checked> Include preprints</label>
+      <span id="pub-count" aria-live="polite"></span>
+    </div>
+  </div>
+</section>
 
-
-<!-- <section class="page-section"> -->
-
-  <h3>Recent publications</h3>
-
-  <div id="target" class="publications">
-    <p class="text-muted" id="pub-status">Loading publications…</p>
-  </div> <!-- The target div element -->
-
-<script>
-// Fetch the JSON data from the URL
-fetch('https://web.bftv.ucdavis.edu/googlescholar/scholar.php?user=p50Pg0gAAAAJ&cstart=0')
-  .then(response => response.json())
-  .then(data => {
-    const publications = data.publications;
-    const targetElement = document.getElementById('target');
-    targetElement.innerHTML = '';
-
-    let currentYear = null;
-    let ul = null;
-
-    publications.forEach(publication => {
-      // Start a new list under a year heading whenever the year changes
-      const year = publication.year || 'Other';
-      if (year !== currentYear) {
-        currentYear = year;
-        const h4 = document.createElement('h4');
-        h4.className = 'pub-year';
-        h4.textContent = year;
-        targetElement.appendChild(h4);
-        ul = document.createElement('ul');
-        ul.className = 'pub-list';
-        targetElement.appendChild(ul);
-      }
-
-      const li = document.createElement('li');
-
-      const a = document.createElement('a');
-      a.className = 'pub-title';
-      a.href = publication.link;
-      a.textContent = publication.title;
-
-      const authors = document.createElement('div');
-      authors.className = 'pub-authors text-muted';
-      authors.textContent = publication.authors;
-
-      const venue = document.createElement('div');
-      venue.className = 'pub-venue';
-      venue.textContent = publication.venue;
-
-      li.append(a, authors, venue);
-      ul.appendChild(li);
-    });
-  })
-  .catch(error => {
-    console.error('Error fetching publications data:', error);
-    document.getElementById('pub-status').innerHTML =
-      'Publications could not be loaded. See the full list on <a href="https://scholar.google.com/citations?user=p50Pg0gAAAAJ&hl=en&view_op=list_works&sortby=pubdate">Google Scholar</a>.';
-  });
-</script>
-
-<!-- </section> -->
+<div class="container pubs">
+  {% assign groups = pubdata.publications | group_by: "year" %}
+  {% for g in groups %}
+  <section class="pub-year">
+    <h2>{{ g.name | default: "Undated" }}</h2>
+    <ol class="pub-list">
+      {% for p in g.items %}
+      <li class="pub" data-topics="{{ p.topics | join: ' ' }}" data-preprint="{{ p.preprint }}" data-search="{{ p.title | append: ' ' | append: p.authors | append: ' ' | append: p.venue | downcase | escape }}">
+        <div class="pub-main">
+          {% if p.link != "" %}<a class="pub-title" href="{{ p.link }}">{{ p.title_html }}</a>{% else %}<span class="pub-title">{{ p.title_html }}</span>{% endif %}
+          <p class="pub-meta">{{ p.authors | escape }}{% if p.venue != "" %} · {{ p.venue | escape }}{% endif %}</p>
+        </div>
+        <p class="pub-tags">{% if p.preprint %}<span class="tag tag-preprint">Preprint</span>{% endif %}{% for t in p.topic_labels %}<span class="tag">{{ t }}</span>{% endfor %}</p>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% endfor %}
+  <p class="pub-empty" id="pub-empty" hidden>No publications match these filters.</p>
+  <p class="pub-source">List from Google Scholar, links to the journals. Updated {{ pubdata.updated | date: "%B %-d, %Y" }}.</p>
+</div>

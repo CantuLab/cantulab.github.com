@@ -186,7 +186,7 @@ en: &DEFAULT_EN
     people:
       - name: "Dario Cantù"
         role: "Professor of Systems Biology<br>Ray Rossi Endowed Chair in Viticulture<br>Executive Director, UC Davis Chile Life Sciences Innovation Center"
-        image: assets/img/team/dario.png
+        image: assets/img/team/dario.jpg
         social:
           - url: https://bsky.app/profile/cantulab.bsky.social
             icon: "fab fa-bluesky"
@@ -198,7 +198,7 @@ en: &DEFAULT_EN
             icon: fa-brands fa-orcid
       - name: "Rosa Figueroa-Balderas"
         role: "Specialist and Lab Manager"
-        image: assets/img/team/rosa.png
+        image: assets/img/team/rosa.jpg
         social:
           - url: https://scholar.google.com/citations?user=uLOAUp4AAAAJ&hl=en
             icon: fa-brands fa-google-scholar
@@ -206,7 +206,7 @@ en: &DEFAULT_EN
             icon: fa-brands fa-orcid
       - name: "Mélanie Massonnet"
         role: "Assistant Project Scientist"
-        image: assets/img/team/melanie.png
+        image: assets/img/team/melanie.jpg
         social:
           - url: https://scholar.google.com/citations?user=1OiOZYEAAAAJ&hl=en
             icon: fa-brands fa-google-scholar
@@ -214,7 +214,7 @@ en: &DEFAULT_EN
             icon: fa-brands fa-orcid
       - name: "Noé Cochetel"
         role: "Staff Research Associate"
-        image: assets/img/team/noe.png
+        image: assets/img/team/noe.jpg
         social:
           - url: https://bsky.app/profile/ncochetel.bsky.social
             icon: "fab fa-bluesky"
@@ -226,7 +226,7 @@ en: &DEFAULT_EN
             icon: fa-brands fa-orcid
       - name: "Manon Paineau"
         role: "Postdoc"
-        image: assets/img/team/manon.png
+        image: assets/img/team/manon.jpg
         social:
           - url: https://scholar.google.com/citations?user=lN2QF7gAAAAJ
             icon: fa-brands fa-google-scholar
@@ -234,7 +234,7 @@ en: &DEFAULT_EN
             icon: fa-brands fa-orcid
       - name: "Maria Sole Bonarota"
         role: "Postdoc"
-        image: assets/img/team/sole.png
+        image: assets/img/team/sole.jpg
         social:
         - url: https://scholar.google.com/citations?user=_sql6fIAAAAJ&hl=en
           icon: fa-brands fa-google-scholar

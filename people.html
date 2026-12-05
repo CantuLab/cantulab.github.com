@@ -1,0 +1,42 @@
+---
+layout: default
+title: People
+---
+{% assign t = site.data.sitetext[site.locale] | default: site.data.sitetext.en %}
+<section class="page-head">
+  <div class="container">
+    <h1>People</h1>
+    <p class="lead">Current members of the lab and alumni.</p>
+  </div>
+</section>
+
+<div class="container">
+  <div class="people-grid">
+    {% for person in t.team.people %}
+    <article class="person">
+      <img src="{{ person.image | prepend: '/' | relative_url }}" alt="{{ person.name }}" width="500" height="500" loading="lazy">
+      <h2>{{ person.name }}</h2>
+      <p class="person-role">{{ person.role }}</p>
+      {% if person.social %}
+      <p class="person-links">{% for s in person.social %}<a href="{{ s.url }}">{% if s.icon contains 'scholar' %}Google Scholar{% elsif s.icon contains 'orcid' %}ORCID{% elsif s.icon contains 'bluesky' %}Bluesky{% elsif s.icon contains 'twitter' %}X{% else %}Link{% endif %}</a>{% endfor %}</p>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+
+  <section class="alumni" aria-labelledby="alumni-heading">
+    <h2 id="alumni-heading" class="subhead">Alumni</h2>
+    <div class="alumni-grid">
+      {% for g in site.data.alumni.groups %}
+      <div class="alumni-group">
+        <h3>{{ g.title }}</h3>
+        <ul>
+          {% for a in g.people %}
+          <li><b>{{ a.name }}</b><br><span class="muted">{{ a.role }}</span>{% if a.now %}<br><span class="muted">Now: {{ a.now }}</span>{% endif %}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+</div>

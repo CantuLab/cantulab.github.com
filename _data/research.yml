@@ -1,0 +1,95 @@
+# Research areas: used on the home page (title + short) and the Research page.
+# "topic" links an area to the topic filter on the Publications page.
+# Titles may contain <i>...</i> for species and locus names.
+
+intro: "Understanding the molecular basis of traits in perennial crops, to inform breeding, diagnostics and management. Our projects combine population genetics, haplotype-aware graph-based pangenomics, single-cell and spatial transcriptomics, (a)biotic stress screens and wine aroma profiling."
+
+areas:
+  - id: genomes
+    topic: genomes
+    icon: genomes
+    title: "Genomes and evolution"
+    short: "Haplotype-resolved genomes and pangenomes of grapevine, its wild relatives and other perennial crops"
+    description: "Haplotype-resolved genome assemblies and pangenome graphs for grapevine, wild <i>Vitis</i> species and other perennial crops, used to study introgression, adaptation and the evolution of sex determination."
+    papers:
+      - title: "The dynamics of introgression and parallel adaptation across North American <i>Vitis</i> species"
+        meta: "Wang et al. · Proceedings of the National Academy of Sciences · 2026"
+        url: "https://doi.org/10.1073/pnas.2607754123"
+      - title: "From structural pangenomes to functional panomics in plants"
+        meta: "Cochetel et al. · Molecular Biology and Evolution · 2026 · Review"
+        url: "https://doi.org/10.1093/molbev/msag087"
+      - title: "Phased epigenomics and methylation inheritance in a historical <i>Vitis vinifera</i> hybrid"
+        meta: "Cochetel et al. · Genome Biology · 2025"
+        url: "https://doi.org/10.1186/s13059-025-03858-2"
+
+  - id: pathogens
+    topic: pathogens
+    icon: pathogens
+    title: "Pathogens, pests and microbiomes"
+    short: "Resistance loci, pathogen genomics and the microbial communities of vines"
+    description: "Genomics of grapevine pathogens and pests, haplotype-level dissection of resistance loci, and the microbial communities associated with vines."
+    papers:
+      - title: "Haplotype graph analysis of <i>PdR1</i> uncovers resistance diversity to Pierce’s disease in <i>Vitis arizonica</i> and its hybrids"
+        meta: "Massonnet et al. · G3: Genes, Genomes, Genetics · 2026"
+        url: "https://doi.org/10.1093/g3journal/jkag115"
+      - title: "Intraspecies sequence-graph analysis of the <i>Phytophthora theobromicola</i> genome reveals a dynamic structure and variable effector repertoires"
+        meta: "García et al. · G3: Genes, Genomes, Genetics · 2026"
+        url: "https://doi.org/10.1093/g3journal/jkaf256"
+      - title: "The genetic basis of microbiome recruitment in grapevine and its association with fermentative and pathogenic taxa"
+        meta: "Flörl et al. · New Phytologist · 2025"
+        url: "https://doi.org/10.1111/nph.70387"
+
+  - id: traits
+    topic: traits
+    icon: traits
+    title: "Traits and domestication"
+    short: "Wine aroma, sex determination, smoke response and grafting"
+    description: "Genetic and molecular basis of traits of agronomic and enological interest, including wine aroma, smoke response, ion exclusion and grafting."
+    papers:
+      - title: "Haplotype-specific expression of a terpene synthase underlies linalool variation in the grapevine cultivar Riesling"
+        meta: "Lin et al. · Journal of Experimental Botany · 2026"
+        url: "https://doi.org/10.1093/jxb/erag448"
+      - title: "Allelic variation at a terpene synthase locus shapes wine monoterpene composition and aroma"
+        meta: "Lin et al. · Journal of Agricultural and Food Chemistry · 2026"
+        url: "https://doi.org/10.1021/acs.jafc.6c06873"
+      - title: "Integrative genome and transcriptome analysis identifies smoke-responsive glycosyltransferases in grapevine berries"
+        meta: "Paineau et al. · Journal of Experimental Botany · 2025"
+        url: "https://doi.org/10.1093/jxb/eraf300"
+      - title: "Evolutionary conservation of the grape sex-determining region in angiosperms and emergence of dioecy in Vitaceae"
+        meta: "Massonnet et al. · Nature Communications · 2025"
+        url: "https://doi.org/10.1038/s41467-025-61387-9"
+
+  - id: singlecell
+    topic: singlecell
+    icon: singlecell
+    title: "Single-cell and spatial"
+    long_title: "Single-cell and spatial transcriptomics"
+    short: "Gene expression resolved by cell type, organ and infection stage"
+    description: "Single-nucleus and spatial transcriptomics across grapevine organs and during infection."
+    button:
+      label: "Atlas browser"
+      url: "https://www.grapegenomics.com/pages/VvPixie/Pixie_snRNAseq/atlas_snrnaseq.php"
+    papers:
+      - title: "Organ context dominates cell identity across a multi-organ single-cell atlas of grapevine"
+        meta: "Bonarota et al. · The Plant Journal · 2026"
+        url: "https://doi.org/10.1111/tpj.71277"
+      - title: "Dual single-nucleus gene expression atlas of grapevine and <i>Erysiphe necator</i> during early powdery mildew infection"
+        meta: "Bonarota et al. · Molecular Plant-Microbe Interactions · 2025"
+        url: "https://doi.org/10.1094/MPMI-08-25-0099-R"
+
+  - id: resources
+    icon: resources
+    title: "Resources"
+    short: "Genome browsers, expression atlases and BLAST on grapegenomics.com"
+    description: "Genome assemblies, annotations, atlases and tools made available to the research community."
+    list_label: "Resources"
+    papers:
+      - title: "grapegenomics.com"
+        meta: "A web portal for grape research: genome browsers, expression atlas, BLAST and downloads for grapes, pathogens and pests"
+        url: "https://www.grapegenomics.com"
+      - title: "Grapevine single-cell transcriptomic atlas"
+        meta: "Browser for the multi-organ single-cell atlas of grapevine"
+        url: "https://www.grapegenomics.com/pages/VvPixie/Pixie_snRNAseq/atlas_snrnaseq.php"
+      - title: "HaploSync"
+        meta: "Tools for complete diploid-phased chromosome assemblies · Minio et al. · G3: Genes, Genomes, Genetics · 2022"
+        url: "https://doi.org/10.1093/g3journal/jkac143"

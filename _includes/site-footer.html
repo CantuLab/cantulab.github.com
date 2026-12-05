@@ -1,0 +1,23 @@
+{% assign t = site.data.sitetext[site.locale] | default: site.data.sitetext.en %}
+<footer class="site-footer" id="contact">
+  <div class="container footer-inner">
+    <div class="footer-cols">
+      <div class="footer-col wide">
+        <span class="footer-brand">CANTU LAB</span>
+        <span><a href="https://wineserver.ucdavis.edu">Department of Viticulture &amp; Enology</a><br><a href="https://www.ucdavis.edu">University of California, Davis</a><br>595 Hilgard Lane, Davis, CA 95616</span>
+      </div>
+      <div class="footer-col">
+        <span class="footer-label">Contact</span>
+        <span>dacantu[at]ucdavis.edu</span>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=RMI+North%2C+595+Hilgard+Lane%2C+Davis%2C+CA+95616"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>View on Google Maps</a>
+      </div>
+      <div class="footer-col">
+        <span class="footer-label">Follow</span>
+        <span class="footer-social">
+          {% for s in t.footer.social %}<a href="{{ s.url }}">{% if s.icon contains 'bluesky' %}Bluesky{% elsif s.icon contains 'twitter' %}X{% elsif s.icon contains 'facebook' %}Facebook{% elsif s.icon contains 'github' %}GitHub{% elsif s.icon contains 'instagram' %}Instagram{% else %}Link{% endif %}</a>{% endfor %}
+        </span>
+      </div>
+    </div>
+    <p class="footer-bottom">© {{ site.time | date: '%Y' }} Cantu Lab, University of California, Davis · <a href="{{ '/legal.html' | relative_url }}">Privacy Policy</a></p>
+  </div>
+</footer>

@@ -1,0 +1,2660 @@
+{
+ "updated": "2026-12-04",
+ "source": "Google Scholar (via the UC Davis Scholar feed)",
+ "count": 149,
+ "publications": [
+  {
+   "title": "Organ context dominates cell identity across a multi-organ single-cell atlas of grapevine",
+   "title_html": "Organ context dominates cell identity across a multi-organ single-cell atlas of grapevine",
+   "authors": "MS Bonarota, R Figueroa-Balderas, N Cochetel, D Cantu",
+   "first_author": "Bonarota",
+   "venue": "The Plant Journal",
+   "year": 2026,
+   "preprint": false,
+   "topics": [
+    "singlecell"
+   ],
+   "topic_labels": [
+    "Single-cell and spatial"
+   ],
+   "citations": 0,
+   "link": "https://doi.org/10.1111/tpj.71277"
+  },
+  {
+   "title": "Allelic variation at a terpene synthase locus shapes wine monoterpene composition and aroma",
+   "title_html": "Allelic variation at a terpene synthase locus shapes wine monoterpene composition and aroma",
+   "authors": "J Lin, A Cantu, L Lerno, M Domenech Lopez, O Haley, H Heymann, ...",
+   "first_author": "Lin",
+   "venue": "Journal of Agriculture and Food Chemistry",
+   "year": 2026,
+   "preprint": false,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 1,
+   "link": "https://doi.org/10.1021/acs.jafc.6c06873"
+  },
+  {
+   "title": "Sixteen thousand grafts reveal limited scion genetic control of grapevine bench-grafting success",
+   "title_html": "Sixteen thousand grafts reveal limited scion genetic control of grapevine bench-grafting success",
+   "authors": "JR Munoz Jr, A Lovgren, D Cantu, L Diaz-Garcia",
+   "first_author": "Munoz",
+   "venue": "bioRxiv preprint",
+   "year": 2026,
+   "preprint": true,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 0,
+   "link": "https://doi.org/10.64898/2026.09.11.750947"
+  },
+  {
+   "title": "Haplotype-specific expression of a terpene synthase underlies linalool variation in the grapevine cultivar Riesling",
+   "title_html": "Haplotype-specific expression of a terpene synthase underlies linalool variation in the grapevine cultivar Riesling",
+   "authors": "J Lin, M Massonnet, N Cochetel, L Lerno, L Diaz-Garcia, ...",
+   "first_author": "Lin",
+   "venue": "Journal of Experimental Botany",
+   "year": 2026,
+   "preprint": false,
+   "topics": [
+    "traits",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Traits and domestication",
+    "Genomes and evolution"
+   ],
+   "citations": 3,
+   "link": "https://doi.org/10.1093/jxb/erag448"
+  },
+  {
+   "title": "Harnessing Vitis germplasm diversity to dissect and predict adventitious rooting traits in grapevine",
+   "title_html": "Harnessing <i>Vitis</i> germplasm diversity to dissect and predict adventitious rooting traits in grapevine",
+   "authors": "S Sharma, Y Lupo, J Munoz, N Cochetel, V Nunez, A Gaspar, ...",
+   "first_author": "Sharma",
+   "venue": "bioRxiv preprint",
+   "year": 2026,
+   "preprint": true,
+   "topics": [
+    "traits",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Traits and domestication",
+    "Genomes and evolution"
+   ],
+   "citations": 1,
+   "link": "https://doi.org/10.64898/2026.08.24.746882"
+  },
+  {
+   "title": "Genomic compartmentalization of pervasive sex-biased gene expression in the vine mealybug Planococcus ficus",
+   "title_html": "Genomic compartmentalization of pervasive sex-biased gene expression in the vine mealybug <i>Planococcus ficus</i>",
+   "authors": "D Cantu, R Figueroa-Balderas, M Sisterson, A Minio, N Cochetel, ...",
+   "first_author": "Cantu",
+   "venue": "G3 Genes, Genomes, Genetics",
+   "year": 2026,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "traits",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Traits and domestication",
+    "Genomes and evolution"
+   ],
+   "citations": 0,
+   "link": "https://doi.org/10.1093/g3journal/jkag235"
+  },
+  {
+   "title": "Genome-wide characterization of extant clonal diversity in Chilean Carmenere",
+   "title_html": "Genome-wide characterization of extant clonal diversity in Chilean Carmenere",
+   "authors": "J Garcia, N Cochetel, J Balic, S Barros, R Figueroa-Balderas, A Castro, ...",
+   "first_author": "Garcia",
+   "venue": "OENO One",
+   "year": 2026,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 0,
+   "link": "https://doi.org/10.64898/2026.04.03.716224"
+  },
+  {
+   "title": "The dynamics of introgression and parallel adaptation across North American Vitis species",
+   "title_html": "The dynamics of introgression and parallel adaptation across North American <i>Vitis</i> species",
+   "authors": "T Wang, CJ Fiscus, JB Landis, N Cochetel, A Morales-Cruz, D Cantu, ...",
+   "first_author": "Wang",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "year": 2026,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 1,
+   "link": "https://doi.org/10.1073/pnas.2607754123"
+  },
+  {
+   "title": "TPS Expression, Not Copy Number, Explains Aroma Diversity among Grapevine (Vitis vinifera L.) Cultivars",
+   "title_html": "<i>TPS</i> Expression, Not Copy Number, Explains Aroma Diversity among Grapevine (<i>Vitis vinifera</i> L.) Cultivars",
+   "authors": "M Petersen, M Paineau, A Minio, N Cochetel, R Figueroa-Balderas, ...",
+   "first_author": "Petersen",
+   "venue": "bioRxiv preprint",
+   "year": 2026,
+   "preprint": true,
+   "topics": [
+    "traits",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Traits and domestication",
+    "Genomes and evolution"
+   ],
+   "citations": 0,
+   "link": "https://doi.org/10.64898/2026.08.03.742548"
+  },
+  {
+   "title": "Botrytis cinerea infection reshapes the grape berry microbiome during noble rot",
+   "title_html": "<i>Botrytis cinerea</i> infection reshapes the grape berry microbiome during noble rot",
+   "authors": "D Cantu, B Blanco-Ulate, G Allen, R Figueroa-Balderas",
+   "first_author": "Cantu",
+   "venue": "bioRxiv preprint",
+   "year": 2026,
+   "preprint": true,
+   "topics": [
+    "pathogens",
+    "traits"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Traits and domestication"
+   ],
+   "citations": 0,
+   "link": "https://doi.org/10.64898/2026.05.29.728822"
+  },
+  {
+   "title": "Global Patterns of Genetic Variation and Population Structure in Grapevine Powdery Mildew (Erysiphe necator)",
+   "title_html": "Global Patterns of Genetic Variation and Population Structure in Grapevine Powdery Mildew (<i>Erysiphe necator</i>)",
+   "authors": "B Ordoñez, T Neill, W Mahaffee, L Cadle-Davidson, D Cantu, A Walker, ...",
+   "first_author": "Ordoñez",
+   "venue": "Phytopathology",
+   "year": 2026,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 2,
+   "link": "https://doi.org/10.1094/phyto-02-26-0034-r"
+  },
+  {
+   "title": "Fungal Pathogen Activity and Stress‐Dependent Responses of Grapevine Wood to Esca and Drought",
+   "title_html": "Fungal Pathogen Activity and Stress‐Dependent Responses of Grapevine Wood to Esca and Drought",
+   "authors": "M Chambard, D Cantù, G Bortolami, N Dell'Acqua, N Ferrer, GA Gambetta, ...",
+   "first_author": "Chambard",
+   "venue": "Physiologia Plantarum",
+   "year": 2026,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "traits"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Traits and domestication"
+   ],
+   "citations": 6,
+   "link": "https://doi.org/10.1111/ppl.70914"
+  },
+  {
+   "title": "Haplotype graph analysis of PdR1 uncovers resistance diversity to Pierce's Disease in Vitis arizonica and its hybrids",
+   "title_html": "Haplotype graph analysis of <i>PdR1</i> uncovers resistance diversity to Pierce's Disease in <i>Vitis arizonica</i> and its hybrids",
+   "authors": "M Massonnet, M Zaccheo, N Cochetel, R Figueroa-Balderas, S Riaz, ...",
+   "first_author": "Massonnet",
+   "venue": "G3: Genes",
+   "year": 2026,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 1,
+   "link": "https://doi.org/10.1093/g3journal/jkag115"
+  },
+  {
+   "title": "From structural pangenomes to functional panomics in plants",
+   "title_html": "From structural pangenomes to functional panomics in plants",
+   "authors": "N Cochetel, D Cantu",
+   "first_author": "Cochetel",
+   "venue": "Molecular Biology and Evolution",
+   "year": 2026,
+   "preprint": false,
+   "topics": [
+    "reviews",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Reviews",
+    "Genomes and evolution"
+   ],
+   "citations": 11,
+   "link": "https://doi.org/10.1093/molbev/msag087"
+  },
+  {
+   "title": "Irrigation Timing Affects Grape Berry Cell Death and Late-Season Dehydration",
+   "title_html": "Irrigation Timing Affects Grape Berry Cell Death and Late-Season Dehydration",
+   "authors": "A Ritter-Jenkins, AS Serrano, RI Corella Caballero, T Gao, T Knipfer, ...",
+   "first_author": "Ritter-Jenkins",
+   "venue": "American Journal of Enology and Viticulture",
+   "year": 2026,
+   "preprint": false,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 1,
+   "link": "https://doi.org/10.5344/ajev.2026.25048"
+  },
+  {
+   "title": "Parallel adaptation and admixture drive the evolution of virulence in the grapevine downy mildew pathogen",
+   "title_html": "Parallel adaptation and admixture drive the evolution of virulence in the grapevine downy mildew pathogen",
+   "authors": "E Dvorak, T Dumartinet, ID Mazet, A Chataigner, M Paineau, D CANTU, ...",
+   "first_author": "Dvorak",
+   "venue": "PLoS Pathogens",
+   "year": 2026,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 8,
+   "link": "https://doi.org/10.1101/2025.05.18.654733"
+  },
+  {
+   "title": "An advanced genotyping tool to inspect grapevine variability: the Axiom® Vitis22K SNP array",
+   "title_html": "An advanced genotyping tool to inspect grapevine variability: the Axiom® Vitis22K SNP array",
+   "authors": "L Costantini, D Micheletti, P Bettinelli, A Minio, L Spina, D Nicolini, ...",
+   "first_author": "Costantini",
+   "venue": "Frontiers in Plant Science",
+   "year": 2026,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 1,
+   "link": ""
+  },
+  {
+   "title": "Grapevines Pretreated with Biocontrol Bacteria Have an Altered Transcriptional Response to Xylella fastidiosa and a Reduction in Pierce's Disease Severity",
+   "title_html": "Grapevines Pretreated with Biocontrol Bacteria Have an Altered Transcriptional Response to <i>Xylella fastidiosa</i> and a Reduction in Pierce's Disease Severity",
+   "authors": "E Deyett, B DiSalvo, M Massonnet, V Ashworth, D Cantu, S Lindow, ...",
+   "first_author": "Deyett",
+   "venue": "Molecular Plant-Microbe Interactions",
+   "year": 2026,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 5,
+   "link": "https://doi.org/10.1094/mpmi-12-25-0166-r"
+  },
+  {
+   "title": "Thille, a chromosome-level type B avocado genome, and the structural and allelic variation at candidate flowering-type loci",
+   "title_html": "Thille, a chromosome-level type B avocado genome, and the structural and allelic variation at candidate flowering-type loci",
+   "authors": "E Solares, E Tang, B Sanchez, G Simmons, K Chen, Z Hom, N Mora, ...",
+   "first_author": "Solares",
+   "venue": "bioRxiv preprint",
+   "year": 2026,
+   "preprint": true,
+   "topics": [
+    "traits",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Traits and domestication",
+    "Genomes and evolution"
+   ],
+   "citations": 0,
+   "link": "https://doi.org/10.64898/2026.10.12.756161"
+  },
+  {
+   "title": "Genetic Mapping Reveals a Major Locus for Boron Exclusion in Wild Vitis",
+   "title_html": "Genetic Mapping Reveals a Major Locus for Boron Exclusion in Wild <i>Vitis</i>",
+   "authors": "Y Lupo, S Sharma, JR Munoz, V Nunez, A Gaspar, N Cochetel, D Cantu, ...",
+   "first_author": "Lupo",
+   "venue": "bioRxiv preprint",
+   "year": 2026,
+   "preprint": true,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 0,
+   "link": "https://doi.org/10.64898/2026.10.01.756076"
+  },
+  {
+   "title": "Leveraging foundation models to dissect the genetic basis of cluster compactness and yield in grapevine",
+   "title_html": "Leveraging foundation models to dissect the genetic basis of cluster compactness and yield in grapevine",
+   "authors": "S Sharma, J Munoz, E Torres-Lomas, J Lin, H Banayad, Y Lupo, V Nunez, ...",
+   "first_author": "Sharma",
+   "venue": "Scientific Reports",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 8,
+   "link": "https://doi.org/10.1101/2025.04.02.646891"
+  },
+  {
+   "title": "Phased epigenomics and methylation inheritance in a historical Vitis vinifera hybrid",
+   "title_html": "Phased epigenomics and methylation inheritance in a historical <i>Vitis vinifera</i> hybrid",
+   "authors": "N Cochetel, A Vondras, R Figueroa-Balderas, J Liou, P Peluso, D Cantu",
+   "first_author": "Cochetel",
+   "venue": "Genome Biology",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 13,
+   "link": "https://doi.org/10.1101/2025.05.27.656431"
+  },
+  {
+   "title": "Integrative genome and transcriptome analysis identifies smoke-responsive glycosyltransferases in grapevine berries",
+   "title_html": "Integrative genome and transcriptome analysis identifies smoke-responsive glycosyltransferases in grapevine berries",
+   "authors": "M Paineau, C Liang, N Cochetel, Shivani, R Figueroa-Balderas, ...",
+   "first_author": "Paineau",
+   "venue": "Journal of Experimental Botany",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "traits",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Traits and domestication",
+    "Genomes and evolution"
+   ],
+   "citations": 4,
+   "link": "https://doi.org/10.1093/jxb/eraf300"
+  },
+  {
+   "title": "Intraspecies sequence-graph analysis of the Phytophthora theobromicola genome reveals a dynamic structure and variable effector repertoires",
+   "title_html": "Intraspecies sequence-graph analysis of the <i>Phytophthora theobromicola</i> genome reveals a dynamic structure and variable effector repertoires",
+   "authors": "J Garcia, R Figueroa-Balderas, MEH Matson, SS Ali, BA Bailey, JP Marelli, ...",
+   "first_author": "Garcia",
+   "venue": "G3 Genes, Genomes, Genetics (in press)",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 2,
+   "link": "https://doi.org/10.1093/g3journal/jkaf256"
+  },
+  {
+   "title": "Dissection of the Ren6 and Ren7 powdery mildew resistance loci in Vitis piasezkii DVIT2027 using phased parental–progeny genomes and intraspecific locus graph reconstruction",
+   "title_html": "Dissection of the <i>Ren6</i> and <i>Ren7</i> powdery mildew resistance loci in <i>Vitis piasezkii</i> DVIT2027 using phased parental–progeny genomes and intraspecific locus graph reconstruction",
+   "authors": "M Massonnet, R Figueroa-Balderas, N Cochetel, S Riaz, D Pap, ...",
+   "first_author": "Massonnet",
+   "venue": "G3 Genes, Genomes, Genetics",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 4,
+   "link": "https://doi.org/10.1093/g3journal/jkaf250"
+  },
+  {
+   "title": "Dual single-nucleus gene expression atlas of grapevine and Erysiphe necator during early powdery mildew infection",
+   "title_html": "Dual single-nucleus gene expression atlas of grapevine and <i>Erysiphe necator</i> during early powdery mildew infection",
+   "authors": "MS Bonarota, J Garcia, M Massonnet, M Zaccheo, R Figueroa-Balderas, ...",
+   "first_author": "Bonarota",
+   "venue": "Molecular Plant-Microbe Interactions (MPMI)",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "singlecell",
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Single-cell and spatial",
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 6,
+   "link": "https://doi.org/10.1094/mpmi-08-25-0099-r"
+  },
+  {
+   "title": "Genomic insights into the virulence repertoire and hemibiotrophic lifestyle of the grapevine black rot pathogen Phyllosticta ampelicida",
+   "title_html": "Genomic insights into the virulence repertoire and hemibiotrophic lifestyle of the grapevine black rot pathogen <i>Phyllosticta ampelicida</i>",
+   "authors": "M Colombo, P Bettinelli, J García, G Maddalena, SL Toffolatti, ...",
+   "first_author": "Colombo",
+   "venue": "G3 Genes, Genomes, Genetics",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 1,
+   "link": "https://doi.org/10.1093/g3journal/jkaf186"
+  },
+  {
+   "title": "Fungal pathogen activity and stress-dependent responses of grapevine wood to esca and drought",
+   "title_html": "Fungal pathogen activity and stress-dependent responses of grapevine wood to esca and drought",
+   "authors": "M Chambard, D Cantù, G Bortolami, N Dell’Acqua, N Ferrer, GA Gambetta, ...",
+   "first_author": "Chambard",
+   "venue": "Physiologia Plantarum",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "traits"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Traits and domestication"
+   ],
+   "citations": 1,
+   "link": "https://doi.org/10.1111/ppl.70914"
+  },
+  {
+   "title": "The genetic basis of microbiome recruitment in grapevine and its association with fermentative and pathogenic taxa",
+   "title_html": "The genetic basis of microbiome recruitment in grapevine and its association with fermentative and pathogenic taxa",
+   "authors": "L Floerl, J Lin, RG Griggs, M Massonnet, N Cochetel, ...",
+   "first_author": "Floerl",
+   "venue": "New Phytologist",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 17,
+   "link": "https://doi.org/10.1111/nph.70387"
+  },
+  {
+   "title": "Evolutionary conservation of the grape sex-determining region in angiosperms and emergence of dioecy in Vitaceae",
+   "title_html": "Evolutionary conservation of the grape sex-determining region in angiosperms and emergence of dioecy in Vitaceae",
+   "authors": "M Massonnet, N Cochetel, V Ricciardi, A Minio, R Figueroa-Balderas, ...",
+   "first_author": "Massonnet",
+   "venue": "Nature Communications",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "traits",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Traits and domestication",
+    "Genomes and evolution"
+   ],
+   "citations": 9,
+   "link": "https://doi.org/10.1038/s41467-025-61387-9"
+  },
+  {
+   "title": "The Genetic Basis of Chloride Exclusion in Grapevines",
+   "title_html": "The Genetic Basis of Chloride Exclusion in Grapevines",
+   "authors": "S Sharma, N Cochetel, J Munoz, H Banayad, Y Lupo, V Nunez, A Gaspar, ...",
+   "first_author": "Sharma",
+   "venue": "G3 Genes, Genomes, Genetics",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 4,
+   "link": "https://doi.org/10.1101/2025.02.28.640828"
+  },
+  {
+   "title": "Nursery origin and propagation stage influence the endophytic fungal communities inhabiting grapevine planting stocks",
+   "title_html": "Nursery origin and propagation stage influence the endophytic fungal communities inhabiting grapevine planting stocks",
+   "authors": "JF Garcia, C Todd, PE Rolshausen, D Cantu",
+   "first_author": "Garcia",
+   "venue": "Phytobiomes Journal",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 16,
+   "link": "https://doi.org/10.1094/pbiomes-09-24-0090-r"
+  },
+  {
+   "title": "Rhizopus stolonifer Exhibits Necrotrophic Behavior when Causing Soft Rot in Ripe Fruit",
+   "title_html": "Rhizopus stolonifer Exhibits Necrotrophic Behavior when Causing Soft Rot in Ripe Fruit",
+   "authors": "SD Mesquida-Pesci, A Morales-Cruz, S Rodriguez-Pires, ...",
+   "first_author": "Mesquida-Pesci",
+   "venue": "Phytopathology®",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "traits"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Traits and domestication"
+   ],
+   "citations": 17,
+   "link": ""
+  },
+  {
+   "title": "Comparative genomics of Rpv3, a multiallelic downy mildew resistance locus in grapevine (Vitis sp.)",
+   "title_html": "Comparative genomics of <i>Rpv3</i>, a multiallelic downy mildew resistance locus in grapevine (<i>Vitis</i> sp.)",
+   "authors": "D Wilkerson, C Zou, Q Sun, Q Nigar, M Paineau, D Cantu, CF Hwang, ...",
+   "first_author": "Wilkerson",
+   "venue": "OENO One",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 7,
+   "link": "https://doi.org/10.20870/oeno-one.2025.59.1.8244"
+  },
+  {
+   "title": "The genome of Vitis vinifera cv. Mgaloblishvili reveals resistance and susceptibility factors to downy mildew in the Rpv29 and Rpv31 loci",
+   "title_html": "The genome of <i>Vitis vinifera</i> cv. Mgaloblishvili reveals resistance and susceptibility factors to downy mildew in the Rpv29 and Rpv31 loci",
+   "authors": "V Ricciardi, A Minio, M Massonnet, AHJ Wittenberg, R Figueroa-Balderas, ...",
+   "first_author": "Ricciardi",
+   "venue": "Horticulture Research",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 3,
+   "link": "https://doi.org/10.1093/hr/uhaf055"
+  },
+  {
+   "title": "The assembly and annotation of two teinturier grapevine varieties, Dakapo and Rubired",
+   "title_html": "The assembly and annotation of two teinturier grapevine varieties, Dakapo and Rubired",
+   "authors": "EJ Ritter, N Cochetel, A Minio, P Cousins, D Cantu, C Niederhuth",
+   "first_author": "Ritter",
+   "venue": "GIGAbyte Journal",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 2,
+   "link": "https://doi.org/10.46471/gigabyte.149"
+  },
+  {
+   "title": "De novo whole-genome assembly and annotation of Coffea arabica var. Geisha, a high-quality coffee variety from the primary origin of coffee",
+   "title_html": "De novo whole-genome assembly and annotation of <i>Coffea arabica</i> var. Geisha, a high-quality coffee variety from the primary origin of coffee",
+   "authors": "JF Medrano, D Cantu, A Minio, C Dreischer, T Gibbons, J Chin, S Chen, ...",
+   "first_author": "Medrano",
+   "venue": "G3: Genes",
+   "year": 2025,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 18,
+   "link": "https://doi.org/10.1093/g3journal/jkae262"
+  },
+  {
+   "title": "Advances in grape and pathogen genomics toward durable grapevine disease resistance",
+   "title_html": "Advances in grape and pathogen genomics toward durable grapevine disease resistance",
+   "authors": "M Paineau, M Zaccheo, M Massonnet, D Cantu",
+   "first_author": "Paineau",
+   "venue": "Journal of Experimental Botany",
+   "year": 2024,
+   "preprint": false,
+   "topics": [
+    "reviews",
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Reviews",
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 22,
+   "link": "https://doi.org/10.1093/jxb/erae450"
+  },
+  {
+   "title": "Multiple deletions of candidate effector genes lead to the breakdown of partial grapevine resistance to downy mildew",
+   "title_html": "Multiple deletions of candidate effector genes lead to the breakdown of partial grapevine resistance to downy mildew",
+   "authors": "M Paineau, A Minio, P Mestre, F Fabre, ID Mazet, C Couture, F Legeai, ...",
+   "first_author": "Paineau",
+   "venue": "New Phytologist",
+   "year": 2024,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 28,
+   "link": "https://doi.org/10.1111/nph.19861"
+  },
+  {
+   "title": "Genome analysis of the esca-associated Basidiomycetes Fomitiporia mediterranea, Fomitiporia polymorpha, Inonotus vitis, and Tropicoporus texanus reveals virulence factor …",
+   "title_html": "Genome analysis of the esca-associated Basidiomycetes Fomitiporia mediterranea, Fomitiporia polymorpha, Inonotus vitis, and Tropicoporus texanus reveals virulence factor …",
+   "authors": "JF Garcia, RF Balderas, G Comont, C Delmas, K Baumgartner, D Cantu",
+   "first_author": "Garcia",
+   "venue": "G3 Genes, Genomes, Genetics",
+   "year": 2024,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 14,
+   "link": ""
+  },
+  {
+   "title": "The wild side of grape genomics",
+   "title_html": "The wild side of grape genomics",
+   "authors": "D Cantu, M Massonnet, N Cochetel",
+   "first_author": "Cantu",
+   "venue": "Trends in Genetics",
+   "year": 2024,
+   "preprint": false,
+   "topics": [
+    "reviews",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Reviews",
+    "Genomes and evolution"
+   ],
+   "citations": 28,
+   "link": "https://doi.org/10.1016/j.tig.2024.04.014"
+  },
+  {
+   "title": "Grapevine pruning strategy affects trunk disease symptoms, wood pathobiome and mycobiome.",
+   "title_html": "Grapevine pruning strategy affects trunk disease symptoms, wood pathobiome and mycobiome.",
+   "authors": "L Meza, E Deyett, J Vallance, L Gendre, JF Garcia, D Cantu, P Rey, ...",
+   "first_author": "Meza",
+   "venue": "Phytopathologia Mediterranea",
+   "year": 2024,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 16,
+   "link": "https://doi.org/10.36253/phyto-14778"
+  },
+  {
+   "title": "Identification and Pathogenicity of Fusarium Species Associated with Young Vine Decline in California",
+   "title_html": "Identification and Pathogenicity of Fusarium Species Associated with Young Vine Decline in California",
+   "authors": "MI Bustamante, C Todd, K Elfar, MI Hamid, JF Garcia, D Cantu, ...",
+   "first_author": "Bustamante",
+   "venue": "Plant Disease",
+   "year": 2024,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 28,
+   "link": "https://doi.org/10.1094/pdis-07-23-1362-re"
+  },
+  {
+   "title": "First Report of Binucleate Rhizoctonia AG-G Causing Grapevine (Vitis vinifera) Trunk Diseases in California Nurseries",
+   "title_html": "First Report of Binucleate Rhizoctonia AG-G Causing Grapevine (<i>Vitis vinifera</i>) Trunk Diseases in California Nurseries",
+   "authors": "C Todd, MI Hamid, VETM Ashworth, JF Garcia, D Cantu, PE Rolshausen",
+   "first_author": "Todd",
+   "venue": "Plant Disease",
+   "year": 2024,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 7,
+   "link": "https://doi.org/10.1094/pdis-09-23-1726-pdn"
+  },
+  {
+   "title": "A super-pangenome of the North American wild grape species",
+   "title_html": "A super-pangenome of the North American wild grape species",
+   "authors": "N Cochetel, A Minio, A Guarracino, JF Garcia, R Figueroa-Balderas, ...",
+   "first_author": "Cochetel",
+   "venue": "Genome Biology",
+   "year": 2023,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 133,
+   "link": "https://doi.org/10.1101/2023.06.27.545624"
+  },
+  {
+   "title": "MYB24 orchestrates terpene and flavonol metabolism as light responses to anthocyanin depletion in variegated grape berries",
+   "title_html": "MYB24 orchestrates terpene and flavonol metabolism as light responses to anthocyanin depletion in variegated grape berries",
+   "authors": "C Zhang, Z Dai, T Ferrier, L Orduña, A Santiago, A Peris, DCJ Wong, ...",
+   "first_author": "Zhang",
+   "venue": "The Plant Cell",
+   "year": 2023,
+   "preprint": false,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 69,
+   "link": "https://doi.org/10.1093/plcell/koad228"
+  },
+  {
+   "title": "Comparative pangenomic insights into the distinct evolution of virulence factors among grapevine trunk pathogens",
+   "title_html": "Comparative pangenomic insights into the distinct evolution of virulence factors among grapevine trunk pathogens",
+   "authors": "J Garcia, A Morales-Cruz, N Cochetel, A Minio, R Figueroa-Balderas, ...",
+   "first_author": "Garcia",
+   "venue": "Molecular Plant-Microbe Interactions",
+   "year": 2023,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 17,
+   "link": "https://doi.org/10.1094/mpmi-09-23-0129-r"
+  },
+  {
+   "title": "A multitiered haplotype strategy to enhance phased assembly and fine mapping of a disease resistance locus",
+   "title_html": "A multitiered haplotype strategy to enhance phased assembly and fine mapping of a disease resistance locus",
+   "authors": "C Zou, S Sapkota, R Figueroa-Balderas, J Glaubitz, D Cantu, BF Kingham, ...",
+   "first_author": "Zou",
+   "venue": "Plant Physiology",
+   "year": 2023,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 22,
+   "link": "https://doi.org/10.1093/plphys/kiad494"
+  },
+  {
+   "title": "Whole genome sequencing and analysis of multiple isolates of Ceratocystis destructans, the causal agent of Ceratocystis canker of almond in California",
+   "title_html": "Whole genome sequencing and analysis of multiple isolates of Ceratocystis destructans, the causal agent of Ceratocystis canker of almond in California",
+   "authors": "TE Maguvu, R Travadon, D Cantu, FP Trouillas",
+   "first_author": "Maguvu",
+   "venue": "Scientific Reports",
+   "year": 2023,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 11,
+   "link": "https://doi.org/10.1038/s41598-023-41746-6"
+  },
+  {
+   "title": "Pathogens of concern in California grapevine nurseries",
+   "title_html": "Pathogens of concern in California grapevine nurseries",
+   "authors": "C Todd, J Garcia, M Bustamante, MI Hamid, A Eskalen, D Cantu, ...",
+   "first_author": "Todd",
+   "venue": "PHYTOPATHOLOGY",
+   "year": 2023,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 0,
+   "link": ""
+  },
+  {
+   "title": "Identification of grapevine clones via high-throughput amplicon sequencing: a proof-of-concept study",
+   "title_html": "Identification of grapevine clones via high-throughput amplicon sequencing: a proof-of-concept study",
+   "authors": "C Urra, D Sanhueza, C Pavez, P Tapia, G Núñez-Lillo, A Minio, ...",
+   "first_author": "Urra",
+   "venue": "G3: Genes",
+   "year": 2023,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 24,
+   "link": "https://doi.org/10.1093/g3journal/jkad145"
+  },
+  {
+   "title": "Clonal reproduction of Moniliophthora roreri and the emergence of unique lineages with distinct genomes during range expansion",
+   "title_html": "Clonal reproduction of Moniliophthora roreri and the emergence of unique lineages with distinct genomes during range expansion",
+   "authors": "A Minio, R Figueroa-Balderas, SP Cohen, SS Ali, D Carriel, D Britto, ...",
+   "first_author": "Minio",
+   "venue": "G3: Genes",
+   "year": 2023,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 12,
+   "link": "https://doi.org/10.1093/g3journal/jkad125"
+  },
+  {
+   "title": "An effector deletion leads to the breakdown of partial grapevine resistance to downy mildew",
+   "title_html": "An effector deletion leads to the breakdown of partial grapevine resistance to downy mildew",
+   "authors": "M Paineau, A Minio, P Mestre, F Fabre, ID Mazet, C Couture, F Legeai, ...",
+   "first_author": "Paineau",
+   "venue": "bioRxiv preprint",
+   "year": 2023,
+   "preprint": true,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 4,
+   "link": "https://doi.org/10.1101/2023.08.17.553663"
+  },
+  {
+   "title": "Multigenic resistance to Xylella fastidiosa in wild grapes (Vitis sps.) and its implications within a changing climate",
+   "title_html": "Multigenic resistance to <i>Xylella fastidiosa</i> in wild grapes (<i>Vitis</i> sps.) and its implications within a changing climate",
+   "authors": "A Morales-Cruz, JA Aguirre-Liguori, M Massonet, M Zaccheo, A Minio, ...",
+   "first_author": "Morales-Cruz",
+   "venue": "Communications Biology",
+   "year": 2023,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 51,
+   "link": "https://doi.org/10.1038/s42003-023-04938-4"
+  },
+  {
+   "title": "Priming grapevine with lipopolysaccharide confers systemic resistance to Pierce's disease and identifies a peroxidase linked to defense priming",
+   "title_html": "Priming grapevine with lipopolysaccharide confers systemic resistance to Pierce's disease and identifies a peroxidase linked to defense priming",
+   "authors": "C Castro, M Massonnet, N Her, B DiSalvo, B Jablonska, DR Jeske, ...",
+   "first_author": "Castro",
+   "venue": "New Phytologist",
+   "year": 2023,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 31,
+   "link": "https://doi.org/10.1111/nph.18945"
+  },
+  {
+   "title": "Insights into the domestication of avocado and potential genetic contributors to heterodichogamy",
+   "title_html": "Insights into the domestication of avocado and potential genetic contributors to heterodichogamy",
+   "authors": "EA Solares, A Morales-Cruz, RF Balderas, E Focht, VETM Ashworth, ...",
+   "first_author": "Solares",
+   "venue": "G3 Genes, Genomes, Genetics",
+   "year": 2023,
+   "preprint": false,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 42,
+   "link": "https://doi.org/10.1093/g3journal/jkac323"
+  },
+  {
+   "title": "Botrytis cinerea infection accelerates ripening and cell wall disassembly to promote disease in tomato fruit",
+   "title_html": "<i>Botrytis cinerea</i> infection accelerates ripening and cell wall disassembly to promote disease in tomato fruit",
+   "authors": "C Silva, JA Adaskaveg, SD Mesquida-Pesci, I Ortega-Salazar, S Pattathil, ...",
+   "first_author": "Silva",
+   "venue": "Plant Physiology",
+   "year": 2023,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "traits",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Traits and domestication",
+    "Genomes and evolution"
+   ],
+   "citations": 83,
+   "link": "https://doi.org/10.1093/plphys/kiac408"
+  },
+  {
+   "title": "The grape powdery mildew resistance loci Ren2, Ren3, Ren4D, Ren4U, Run1, Run1. 2b, Run2. 1, and Run2. 2 activate different transcriptional responses to Erysiphe necator",
+   "title_html": "The grape powdery mildew resistance loci Ren2, Ren3, Ren4D, Ren4U, Run1, Run1. 2b, Run2. 1, and Run2. 2 activate different transcriptional responses to <i>Erysiphe necator</i>",
+   "authors": "M Massonnet, S Riaz, D Pap, R Figueroa-Balderas, MA Walker, D Cantu",
+   "first_author": "Massonnet",
+   "venue": "Frontiers in Plant Science",
+   "year": 2022,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 23,
+   "link": "https://doi.org/10.1101/2022.11.07.515491"
+  },
+  {
+   "title": "Recent Advances on Grapevine-Microbe Interactions: From Signal Perception to Resistance Response, Volume II",
+   "title_html": "Recent Advances on Grapevine-Microbe Interactions: From Signal Perception to Resistance Response, Volume II",
+   "authors": "M Perazzolli, A Aziz, D Gramaje, AM Fortes, D Cantu",
+   "first_author": "Perazzolli",
+   "venue": "Frontiers in Plant Science",
+   "year": 2022,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 0,
+   "link": "https://doi.org/10.3389/fpls.2022.1069886"
+  },
+  {
+   "title": "HiFi chromosome-scale diploid assemblies of the grape rootstocks 110R, Kober 5BB, and 101-14 Mgt",
+   "title_html": "HiFi chromosome-scale diploid assemblies of the grape rootstocks 110R, Kober 5BB, and 101-14 Mgt",
+   "authors": "A Minio, N Cochetel, M Massonnet, R Figueroa-Balderas, D Cantu",
+   "first_author": "Minio",
+   "venue": "Scientific Data",
+   "year": 2022,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 31,
+   "link": "https://doi.org/10.1038/s41597-022-01753-0"
+  },
+  {
+   "title": "Assembly of complete diploid phased chromosomes from draft genome sequences",
+   "title_html": "Assembly of complete diploid phased chromosomes from draft genome sequences",
+   "authors": "A Minio, N Cochetel, AM Vondras, M Massonnet, D Cantu",
+   "first_author": "Minio",
+   "venue": "G3 Genes, Genomes, Genetics",
+   "year": 2022,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 51,
+   "link": "https://doi.org/10.1093/g3journal/jkac143"
+  },
+  {
+   "title": "Haplotype-resolved powdery mildew resistance loci reveal the impact of heterozygous structural variation on NLR genes in Muscadinia rotundifolia",
+   "title_html": "Haplotype-resolved powdery mildew resistance loci reveal the impact of heterozygous structural variation on NLR genes in Muscadinia rotundifolia",
+   "authors": "M Massonnet, AM Vondras, N Cochetel, S Riaz, D Pap, A Minio, ...",
+   "first_author": "Massonnet",
+   "venue": "G3 Genes, Genomes, Genetics",
+   "year": 2022,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 16,
+   "link": "https://doi.org/10.1093/g3journal/jkac148"
+  },
+  {
+   "title": "Glutathione S-transferase: a candidate gene for berry color in muscadine grapes (Vitis rotundifolia)",
+   "title_html": "Glutathione S-transferase: a candidate gene for berry color in muscadine grapes (<i>Vitis</i> rotundifolia)",
+   "authors": "A Varanasi, M Worthington, L Nelson, A Brown, TM Chizk, R Threlfall, ...",
+   "first_author": "Varanasi",
+   "venue": "G3",
+   "year": 2022,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "traits"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Traits and domestication"
+   ],
+   "citations": 7,
+   "link": "https://doi.org/10.1101/2020.07.14.202903"
+  },
+  {
+   "title": "The hidden world within plants: metatranscriptomics unveils the complexity of wood microbiomes",
+   "title_html": "The hidden world within plants: metatranscriptomics unveils the complexity of wood microbiomes",
+   "authors": "L Nerva, JF Garcia, F Favaretto, G Giudice, L Moffa, M Sandrini, D Cantu, ...",
+   "first_author": "Nerva",
+   "venue": "Journal of Experimental Botany",
+   "year": 2022,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 70,
+   "link": "https://doi.org/10.1093/jxb/erac032"
+  },
+  {
+   "title": "‘Nebbiolo’genome assembly allows surveying the occurrence and functional implications of genomic structural variations in grapevines (Vitis vinifera L.)",
+   "title_html": "‘Nebbiolo’genome assembly allows surveying the occurrence and functional implications of genomic structural variations in grapevines (<i>Vitis vinifera</i> L.)",
+   "authors": "S Maestri, G Gambino, G Lopatriello, A Minio, I Perrone, E Cosentino, ...",
+   "first_author": "Maestri",
+   "venue": "BMC Genomics",
+   "year": 2022,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 28,
+   "link": ""
+  },
+  {
+   "title": "Direct regulation of shikimate, early phenylpropanoid and stilbenoid pathways by Subgroup 2 R2R3‐MYBs in grapevine",
+   "title_html": "Direct regulation of shikimate, early phenylpropanoid and stilbenoid pathways by Subgroup 2 R2R3‐MYBs in grapevine",
+   "authors": "L Orduña, M Li, D Navarro‐Payá, C Zhang, A Santiago, P Romero, ...",
+   "first_author": "Orduña",
+   "venue": "The Plant Journal",
+   "year": 2022,
+   "preprint": false,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 66,
+   "link": "https://doi.org/10.1111/tpj.15686"
+  },
+  {
+   "title": "Introgression among North American wild grapes (Vitis) fuels biotic and abiotic adaptation",
+   "title_html": "Introgression among North American wild grapes (<i>Vitis</i>) fuels biotic and abiotic adaptation",
+   "authors": "A Morales-Cruz, JA Aguirre-Liguori, Y Zhou, A Minio, S Riaz, AM Walker, ...",
+   "first_author": "Morales-Cruz",
+   "venue": "Genome Biology",
+   "year": 2021,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 83,
+   "link": "https://doi.org/10.1186/s13059-021-02467-z"
+  },
+  {
+   "title": "Rootstock influences the effect of grapevine leafroll‐associated viruses on berry development and metabolism via abscisic acid signalling",
+   "title_html": "Rootstock influences the effect of grapevine leafroll‐associated viruses on berry development and metabolism via abscisic acid signalling",
+   "authors": "AM Vondras, L Lerno, M Massonnet, A Minio, A Rowhani, D Liang, ...",
+   "first_author": "Vondras",
+   "venue": "Molecular plant pathology",
+   "year": 2021,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "traits"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Traits and domestication"
+   ],
+   "citations": 26,
+   "link": "https://doi.org/10.1111/mpp.13077"
+  },
+  {
+   "title": "Transcriptomics provides a genetic signature of vineyard site and offers insight into vintage-independent inoculated fermentation outcomes",
+   "title_html": "Transcriptomics provides a genetic signature of vineyard site and offers insight into vintage-independent inoculated fermentation outcomes",
+   "authors": "T Reiter, R Montpetit, S Byer, I Frias, E Leon, R Viano, M Mcloughlin, ...",
+   "first_author": "Reiter",
+   "venue": "Msystems",
+   "year": 2021,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 15,
+   "link": "https://doi.org/10.1128/msystems.00033-21"
+  },
+  {
+   "title": "Sources and Assembly of Microbial Communities in Vineyards as a Functional Component of Winegrowing",
+   "title_html": "Sources and Assembly of Microbial Communities in Vineyards as a Functional Component of Winegrowing",
+   "authors": "RG Griggs, KL Steenwerth, DA Mills, D Cantu, NA Bokulich",
+   "first_author": "Griggs",
+   "venue": "Frontiers in Microbiology",
+   "year": 2021,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 143,
+   "link": "https://doi.org/10.3389/fmicb.2021.673810"
+  },
+  {
+   "title": "Multiple independent recombinations led to hermaphroditism in grapevine",
+   "title_html": "Multiple independent recombinations led to hermaphroditism in grapevine",
+   "authors": "C Zou, M Massonnet, A Minio, S Patel, V Llaca, A Karn, F Gouker, ...",
+   "first_author": "Zou",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "year": 2021,
+   "preprint": false,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 68,
+   "link": "https://doi.org/10.1073/pnas.2023548118"
+  },
+  {
+   "title": "Phylogenomics of plant-associated Botryosphaeriaceae species",
+   "title_html": "Phylogenomics of plant-associated Botryosphaeriaceae species",
+   "authors": "J Garcia, DP Laurence, A Morales-Cruz, R Travadon, A Minio, ...",
+   "first_author": "Garcia",
+   "venue": "Frontiers in Microbiology",
+   "year": 2021,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 101,
+   "link": "https://doi.org/10.3389/fmicb.2021.652802"
+  },
+  {
+   "title": "Fungal and bacterial communities of ‘Pinot noir’must: effects of vintage, growing region, climate, and basic must chemistry",
+   "title_html": "Fungal and bacterial communities of ‘Pinot noir’must: effects of vintage, growing region, climate, and basic must chemistry",
+   "authors": "KL Steenwerth, I Morelan, R Stahel, R Figueroa-Balderas, D Cantu, J Lee, ...",
+   "first_author": "Steenwerth",
+   "venue": "PeerJ",
+   "year": 2021,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 27,
+   "link": "https://doi.org/10.7717/peerj.10836"
+  },
+  {
+   "title": "Xylella fastidiosa causes transcriptional shifts that precede tylose formation and starch depletion in xylem",
+   "title_html": "<i>Xylella fastidiosa</i> causes transcriptional shifts that precede tylose formation and starch depletion in xylem",
+   "authors": "B Ingel, C Reyes, M Massonnet, B Boudreau, Y Sun, Q Sun, AJ McElrone, ...",
+   "first_author": "Ingel",
+   "venue": "Molecular Plant Pathology",
+   "year": 2021,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 50,
+   "link": "https://doi.org/10.1111/mpp.13016"
+  },
+  {
+   "title": "Diploid chromosome-scale assembly of the Muscadinia rotundifolia genome supports chromosome fusion and disease resistance gene expansion during Vitis and Muscadinia divergence",
+   "title_html": "Diploid chromosome-scale assembly of the Muscadinia rotundifolia genome supports chromosome fusion and disease resistance gene expansion during <i>Vitis</i> and Muscadinia divergence",
+   "authors": "N Cochetel, A Minio, A Vondras, R Figueroa-Balderas, D Cantu",
+   "first_author": "Cochetel",
+   "venue": "G3: Genes",
+   "year": 2021,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 73,
+   "link": "https://doi.org/10.1093/g3journal/jkab033"
+  },
+  {
+   "title": "Biocontrol Potential of Grapevine Endophytic and Rhizospheric Fungi Against Trunk Pathogens",
+   "title_html": "Biocontrol Potential of Grapevine Endophytic and Rhizospheric Fungi Against Trunk Pathogens",
+   "authors": "I Silva-Valderrama, D Toapanta, MA Miccono, M Lolas, G Diaz, D Cantu, ...",
+   "first_author": "Silva-Valderrama",
+   "venue": "Frontiers in Microbiology",
+   "year": 2021,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 105,
+   "link": "https://doi.org/10.3389/fmicb.2020.614620"
+  },
+  {
+   "title": "Molecular memory of Flavescence dorée phytoplasma in recovering grapevines",
+   "title_html": "Molecular memory of Flavescence dorée phytoplasma in recovering grapevines",
+   "authors": "C Pagliarani, G Gambino, A Ferrandino, W Chitarra, U Vrhovsek, D Cantu, ...",
+   "first_author": "Pagliarani",
+   "venue": "Horticulture research",
+   "year": 2020,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 37,
+   "link": "https://doi.org/10.1038/s41438-020-00348-3"
+  },
+  {
+   "title": "Genomic structural variation in Nebbiolo grapevines at the individual, clonal and cultivar levels",
+   "title_html": "Genomic structural variation in Nebbiolo grapevines at the individual, clonal and cultivar levels",
+   "authors": "S Maestri, G Gambino, A Minio, I Perrone, E Cosentino, B Giovannone, ...",
+   "first_author": "Maestri",
+   "venue": "bioRxiv preprint",
+   "year": 2020,
+   "preprint": true,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 1,
+   "link": "https://doi.org/10.1101/2020.10.27.357046"
+  },
+  {
+   "title": "Sensory, physicochemical and volatile compound analysis of short and long shelf-life melon (Cucumis melo L.) genotypes at harvest and after postharvest storage",
+   "title_html": "Sensory, physicochemical and volatile compound analysis of short and long shelf-life melon (Cucumis melo L.) genotypes at harvest and after postharvest storage",
+   "authors": "M Farcuh, B Copes, G Le-Navenec, J Marroquin, D Cantu, KJ Bradford, ...",
+   "first_author": "Farcuh",
+   "venue": "Food Chemistry: X",
+   "year": 2020,
+   "preprint": false,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 78,
+   "link": "https://doi.org/10.1016/j.fochx.2020.100107"
+  },
+  {
+   "title": "Recent Advances on Grapevine-Microbe Interactions: From Signal Perception to Resistance Response",
+   "title_html": "Recent Advances on Grapevine-Microbe Interactions: From Signal Perception to Resistance Response",
+   "authors": "A Aziz, M Perazzolli, D Gramaje, EM Zyprian, D Cantu",
+   "first_author": "Aziz",
+   "venue": "Frontiers in Plant Science",
+   "year": 2020,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 8,
+   "link": "https://doi.org/10.3389/fpls.2020.01164"
+  },
+  {
+   "title": "Independent Whole-Genome Duplications Define the Architecture of the Genomes of the Devastating West African Cacao Black Pod Pathogen Phytophthora megakarya and …",
+   "title_html": "Independent Whole-Genome Duplications Define the Architecture of the Genomes of the Devastating West African Cacao Black Pod Pathogen Phytophthora megakarya and …",
+   "authors": "A Morales-Cruz, SS Ali, A Minio, R Figueroa-Balderas, JF García, ...",
+   "first_author": "Morales-Cruz",
+   "venue": "G3: Genes",
+   "year": 2020,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 33,
+   "link": ""
+  },
+  {
+   "title": "The genetic basis of sex determination in grapes",
+   "title_html": "The genetic basis of sex determination in grapes",
+   "authors": "M Massonnet, N Cochetel, A Minio, AM Vondras, J Lin, A Muyle, JF Garcia, ...",
+   "first_author": "Massonnet",
+   "venue": "Nature Communications",
+   "year": 2020,
+   "preprint": false,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 229,
+   "link": "https://doi.org/10.1038/s41467-020-16700-z"
+  },
+  {
+   "title": "Texture diversity in melon (Cucumis melo L.): Sensory and physical assessments",
+   "title_html": "Texture diversity in melon (Cucumis melo L.): Sensory and physical assessments",
+   "authors": "M Farcuh, B Copes, G Le-Navenec, J Marroquin, T Jaunet, C Chi-Ham, ...",
+   "first_author": "Farcuh",
+   "venue": "Postharvest Biology and Technology",
+   "year": 2020,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 92,
+   "link": "https://doi.org/10.1016/j.postharvbio.2019.111024"
+  },
+  {
+   "title": "The genomic diversification of grapevine clones",
+   "title_html": "The genomic diversification of grapevine clones",
+   "authors": "AM Vondras, A Minio, B Blanco-Ulate, R Figueroa-Balderas, MA Penn, ...",
+   "first_author": "Vondras",
+   "venue": "BMC genomics",
+   "year": 2019,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 124,
+   "link": "https://doi.org/10.1186/s12864-019-6211-2"
+  },
+  {
+   "title": "Strategies for Sequencing and Assembling Grapevine Genomes",
+   "title_html": "Strategies for Sequencing and Assembling Grapevine Genomes",
+   "authors": "R Figueroa-Balderas, A Minio, A Morales-Cruz, AM Vondras, D Cantu",
+   "first_author": "Figueroa-Balderas",
+   "venue": "The Grape Genome",
+   "year": 2019,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 6,
+   "link": "https://doi.org/10.1007/978-3-030-18601-2_5"
+  },
+  {
+   "title": "Grape Transcriptomics and Viticulture",
+   "title_html": "Grape Transcriptomics and Viticulture",
+   "authors": "M Massonnet, M Fasoli, AM Vondras, S Zenoni, S Dal Santo, A Vannozzi, ...",
+   "first_author": "Massonnet",
+   "venue": "The Grape Genome",
+   "year": 2019,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 2,
+   "link": "https://doi.org/10.1007/978-3-030-18601-2_13"
+  },
+  {
+   "title": "The Grape Genome",
+   "title_html": "The Grape Genome",
+   "authors": "D Cantu, MA Walker",
+   "first_author": "Cantu",
+   "venue": "Springer Nature",
+   "year": 2019,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 47,
+   "link": ""
+  },
+  {
+   "title": "The genetic basis of grape and wine aroma",
+   "title_html": "The genetic basis of grape and wine aroma",
+   "authors": "J Lin, M Massonnet, D Cantu",
+   "first_author": "Lin",
+   "venue": "Horticulture Research",
+   "year": 2019,
+   "preprint": false,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 226,
+   "link": "https://doi.org/10.1038/s41438-019-0163-1"
+  },
+  {
+   "title": "The population genetics of structural variants in grapevine domestication",
+   "title_html": "The population genetics of structural variants in grapevine domestication",
+   "authors": "Y Zhou, A Minio, M Massonnet, E Solares, Y Lv, T Beridze, D Cantu, ...",
+   "first_author": "Zhou",
+   "venue": "Nature Plants",
+   "year": 2019,
+   "preprint": false,
+   "topics": [
+    "traits",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Traits and domestication",
+    "Genomes and evolution"
+   ],
+   "citations": 354,
+   "link": "https://doi.org/10.1038/s41477-019-0507-8"
+  },
+  {
+   "title": "Diploid Genome Assembly of the Wine Grape Carménère",
+   "title_html": "Diploid Genome Assembly of the Wine Grape Carménère",
+   "authors": "A Minio, M Massonnet, R Figueroa-Balderas, A Castro, D Cantu",
+   "first_author": "Minio",
+   "venue": "G3: Genes",
+   "year": 2019,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 106,
+   "link": "https://doi.org/10.1534/g3.119.400030"
+  },
+  {
+   "title": "Iso-Seq allows genome-independent transcriptome profiling of grape berry development",
+   "title_html": "Iso-Seq allows genome-independent transcriptome profiling of grape berry development",
+   "authors": "A Minio, M Massonnet, R Figueroa-Balderas, AM Vondras, ...",
+   "first_author": "Minio",
+   "venue": "G3: Genes",
+   "year": 2019,
+   "preprint": false,
+   "topics": [
+    "traits",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Traits and domestication",
+    "Genomes and evolution"
+   ],
+   "citations": 107,
+   "link": "https://doi.org/10.1534/g3.118.201008"
+  },
+  {
+   "title": "Profiling grapevine trunk pathogens in planta: A case for community-targeted DNA metabarcoding",
+   "title_html": "Profiling grapevine trunk pathogens in planta: A case for community-targeted DNA metabarcoding",
+   "authors": "A Morales-Cruz, R Figueroa-Balderas, JF Garcia, E Tran, PE Rolshausen, ...",
+   "first_author": "Morales-Cruz",
+   "venue": "BMC Microbiology",
+   "year": 2018,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 46,
+   "link": "https://doi.org/10.1186/s12866-018-1343-0"
+  },
+  {
+   "title": "Whole-Genome Resequencing and Pan-Transcriptome Reconstruction Highlight the Impact of Genomic Structural Variation on Secondary Metabolite Gene Clusters in the Grapevine Esca …",
+   "title_html": "Whole-Genome Resequencing and Pan-Transcriptome Reconstruction Highlight the Impact of Genomic Structural Variation on Secondary Metabolite Gene Clusters in the Grapevine Esca …",
+   "authors": "M Massonnet, A Morales-Cruz, A Minio, R Figueroa-Balderas, ...",
+   "first_author": "Massonnet",
+   "venue": "Frontiers in Microbiology",
+   "year": 2018,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 45,
+   "link": ""
+  },
+  {
+   "title": "PGR: Phenotypic and Genomic Diversity of North American Vitis",
+   "title_html": "PGR: Phenotypic and Genomic Diversity of North American <i>Vitis</i>",
+   "authors": "BS Gaut, MA Walker, D Cantu",
+   "first_author": "Gaut",
+   "venue": "NSF Award",
+   "year": 2018,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 0,
+   "link": ""
+  },
+  {
+   "title": "Exogenous abscisic acid promotes anthocyanin biosynthesis and increased expression of flavonoid synthesis genes in Vitis vinifera x Vitis labrusca table grapes in a subtropical …",
+   "title_html": "Exogenous abscisic acid promotes anthocyanin biosynthesis and increased expression of flavonoid synthesis genes in <i>Vitis vinifera</i> x <i>Vitis</i> labrusca table grapes in a subtropical …",
+   "authors": "R Koyama, SR Roberto, RTD Souza, WF Silva Borges, M Anderson, ...",
+   "first_author": "Koyama",
+   "venue": "Frontiers in Plant Science",
+   "year": 2018,
+   "preprint": false,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 133,
+   "link": "https://doi.org/10.3389/fpls.2018.00323"
+  },
+  {
+   "title": "Lipopolysaccharide O-antigen delays plant innate immune recognition of Xylella fastidiosa",
+   "title_html": "Lipopolysaccharide O-antigen delays plant innate immune recognition of <i>Xylella fastidiosa</i>",
+   "authors": "JN Rapicavoli, B Blanco-Ulate, A Muszyński, R Figueroa-Balderas, ...",
+   "first_author": "Rapicavoli",
+   "venue": "Nature Communications",
+   "year": 2018,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 152,
+   "link": "https://doi.org/10.1038/s41467-018-02861-5"
+  },
+  {
+   "title": "Molecular Profiling of Pierce’s Disease Outlines the Response Circuitry of Vitis vinifera to Xylella fastidiosa Infection",
+   "title_html": "Molecular Profiling of Pierce’s Disease Outlines the Response Circuitry of <i>Vitis vinifera</i> to <i>Xylella fastidiosa</i> Infection",
+   "authors": "PA Zaini, R Nascimento, H Gouran, D Cantu, S Chakraborty, LR Goulart, ...",
+   "first_author": "Zaini",
+   "venue": "Frontiers in Plant Science",
+   "year": 2018,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 64,
+   "link": "https://doi.org/10.3389/fpls.2018.00771"
+  },
+  {
+   "title": "Condition‐dependent co‐regulation of genomic clusters of virulence factors in the grapevine trunk pathogen Neofusicoccum parvum",
+   "title_html": "Condition‐dependent co‐regulation of genomic clusters of virulence factors in the grapevine trunk pathogen <i>Neofusicoccum parvum</i>",
+   "authors": "M Massonnet, A Morales‐Cruz, R Figueroa‐Balderas, DP Lawrence, ...",
+   "first_author": "Massonnet",
+   "venue": "Molecular plant pathology",
+   "year": 2018,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 76,
+   "link": "https://doi.org/10.1111/mpp.12491"
+  },
+  {
+   "title": "Evolutionary genomics of grape (Vitis vinifera ssp. vinifera) domestication",
+   "title_html": "Evolutionary genomics of grape (<i>Vitis vinifera</i> ssp. vinifera) domestication",
+   "authors": "Y Zhou, M Massonnet, JS Sanjak, D Cantu, BS Gaut",
+   "first_author": "Zhou",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "year": 2017,
+   "preprint": false,
+   "topics": [
+    "traits",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Traits and domestication",
+    "Genomes and evolution"
+   ],
+   "citations": 364,
+   "link": "https://doi.org/10.1073/pnas.1709257114"
+  },
+  {
+   "title": "Xylella fastidiosa: An examination of a re‐emerging plant pathogen",
+   "title_html": "<i>Xylella fastidiosa</i>: An examination of a re‐emerging plant pathogen",
+   "authors": "J Rapicavoli, B Ingel, B Blanco‐Ulate, D Cantu, C Roper",
+   "first_author": "Rapicavoli",
+   "venue": "Molecular Plant Pathology",
+   "year": 2017,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 241,
+   "link": "https://doi.org/10.1111/mpp.12585"
+  },
+  {
+   "title": "Neofusicoccum parvum colonization of the grapevine woody stem triggers asynchronous host responses at the site of infection and in the leaves",
+   "title_html": "<i>Neofusicoccum parvum</i> colonization of the grapevine woody stem triggers asynchronous host responses at the site of infection and in the leaves",
+   "authors": "M Massonnet, R Figueroa Balderas, E Galarneau, S Miki, D Lawrence, ...",
+   "first_author": "Massonnet",
+   "venue": "Frontiers in Plant Science",
+   "year": 2017,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 72,
+   "link": "https://doi.org/10.3389/fpls.2017.01117"
+  },
+  {
+   "title": "How Single Molecule Real-Time Sequencing and Haplotype Phasing Have Enabled Reference-Grade Diploid Genome Assembly of Wine Grapes",
+   "title_html": "How Single Molecule Real-Time Sequencing and Haplotype Phasing Have Enabled Reference-Grade Diploid Genome Assembly of Wine Grapes",
+   "authors": "A Minio, J Lin, BS Gaut, D Cantu",
+   "first_author": "Minio",
+   "venue": "Frontiers in Plant Science",
+   "year": 2017,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 62,
+   "link": "https://doi.org/10.3389/fpls.2017.00826"
+  },
+  {
+   "title": "Closed-reference metatranscriptomics enables in planta profiling of putative virulence activities in the grapevine trunk-disease complex",
+   "title_html": "Closed-reference metatranscriptomics enables in planta profiling of putative virulence activities in the grapevine trunk-disease complex",
+   "authors": "A Morales-Cruz, G Allenbeck, R Figueroa-Balderas, VE Ashworth, ...",
+   "first_author": "Morales-Cruz",
+   "venue": "Molecular Plant Pathology",
+   "year": 2017,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 56,
+   "link": "https://doi.org/10.1111/mpp.12544"
+  },
+  {
+   "title": "Red blotch disease alters grape berry development and metabolism by interfering with the transcriptional and hormonal regulation of ripening",
+   "title_html": "Red blotch disease alters grape berry development and metabolism by interfering with the transcriptional and hormonal regulation of ripening",
+   "authors": "B Blanco-Ulate, H Hopfer, R Figueroa-Balderas, Z Ye, RM Rivero, ...",
+   "first_author": "Blanco-Ulate",
+   "venue": "Journal of Experimental Botany",
+   "year": 2017,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "traits"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Traits and domestication"
+   ],
+   "citations": 160,
+   "link": "https://doi.org/10.1093/jxb/erw506"
+  },
+  {
+   "title": "Phased Diploid Genome Assembly with Single Molecule Real-Time Sequencing",
+   "title_html": "Phased Diploid Genome Assembly with Single Molecule Real-Time Sequencing",
+   "authors": "JR Luo, D Cantu, DR Rank, MC Schatz",
+   "first_author": "Luo",
+   "venue": "Nat Methods",
+   "year": 2016,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 0,
+   "link": "https://doi.org/10.1038/nmeth.4035"
+  },
+  {
+   "title": "A Conserved Puccinia striiformis Protein Interacts with Wheat NPR1 and Reduces Induction of Pathogenesis-Related Genes in Response to Pathogens",
+   "title_html": "A Conserved Puccinia striiformis Protein Interacts with Wheat NPR1 and Reduces Induction of Pathogenesis-Related Genes in Response to Pathogens",
+   "authors": "X Wang, B Yang, K Li, Z Kang, D Cantu, J Dubcovsky",
+   "first_author": "Wang",
+   "venue": "Molecular Plant-Microbe Interactions",
+   "year": 2016,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 93,
+   "link": "https://doi.org/10.1094/mpmi-10-16-0207-r"
+  },
+  {
+   "title": "Towards an open grapevine information system",
+   "title_html": "Towards an open grapevine information system",
+   "authors": "AF Adam-Blondon, M Alaux, C Pommier, D Cantu, ZM Cheng, GR Cramer, ...",
+   "first_author": "Adam-Blondon",
+   "venue": "Horticulture Research",
+   "year": 2016,
+   "preprint": false,
+   "topics": [],
+   "topic_labels": [],
+   "citations": 60,
+   "link": "https://doi.org/10.1038/hortres.2016.56"
+  },
+  {
+   "title": "Vineyard soil bacterial diversity and composition revealed by 16S rRNA genes: Differentiation by vineyard management",
+   "title_html": "Vineyard soil bacterial diversity and composition revealed by 16S rRNA genes: Differentiation by vineyard management",
+   "authors": "KN Burns, NA Bokulich, D Cantu, RF Greenhut, DA Kluepfel, AT O'Geen, ...",
+   "first_author": "Burns",
+   "venue": "Soil Biology and Biochemistry",
+   "year": 2016,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 192,
+   "link": "https://doi.org/10.1016/j.soilbio.2016.09.007"
+  },
+  {
+   "title": "Phased Diploid Genome Assembly with Single Molecule Real-Time Sequencing",
+   "title_html": "Phased Diploid Genome Assembly with Single Molecule Real-Time Sequencing",
+   "authors": "CS Chin, P Peluso, FJ Sedlazeck, M Nattestad, GT Concepcion, A Clum, ...",
+   "first_author": "Chin",
+   "venue": "Nature Methods",
+   "year": 2016,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 2169,
+   "link": "https://doi.org/10.1038/nmeth.4035"
+  },
+  {
+   "title": "Identification of two novel powdery mildew resistance loci, Ren6 and Ren7, from the wild Chinese grape species Vitis piasezkii",
+   "title_html": "Identification of two novel powdery mildew resistance loci, <i>Ren6</i> and <i>Ren7</i>, from the wild Chinese grape species <i>Vitis piasezkii</i>",
+   "authors": "D Pap, S Riaz, IB Dry, A Jermakow, AC Tenscher, D Cantu, R Oláh, ...",
+   "first_author": "Pap",
+   "venue": "BMC plant biology",
+   "year": 2016,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 137,
+   "link": "https://doi.org/10.1186/s12870-016-0855-8"
+  },
+  {
+   "title": "Problematic Crops: 1. Grape: To Long Life and Good Health: Untangling the Complexity of Grape Diseases to Develop Pathogen‐Resistant Varieties",
+   "title_html": "Problematic Crops: 1. Grape: To Long Life and Good Health: Untangling the Complexity of Grape Diseases to Develop Pathogen‐Resistant Varieties",
+   "authors": "D Cantu, MC Roper, ALT Powell, JM Labavitch",
+   "first_author": "Cantu",
+   "venue": "Plant Pathogen Resistance Biotechnology",
+   "year": 2016,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 5,
+   "link": "https://doi.org/10.1002/9781118867716.ch10"
+  },
+  {
+   "title": "Ripening of Tomato Fruit and Susceptibility to Botrytis cinerea",
+   "title_html": "Ripening of Tomato Fruit and Susceptibility to <i>Botrytis cinerea</i>",
+   "authors": "B Blanco-Ulate, E Vincenti, D Cantu, ALT Powell",
+   "first_author": "Blanco-Ulate",
+   "venue": "Botrytis–the fungus",
+   "year": 2015,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "traits"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Traits and domestication"
+   ],
+   "citations": 40,
+   "link": "https://doi.org/10.1007/978-3-319-23371-0_19"
+  },
+  {
+   "title": "Hitting the Wall: Plant Cell Walls During Botrytis cinerea Infections",
+   "title_html": "Hitting the Wall: Plant Cell Walls During <i>Botrytis cinerea</i> Infections",
+   "authors": "B Blanco-Ulate, JM Labavitch, E Vincenti, ALT Powell, D Cantu",
+   "first_author": "Blanco-Ulate",
+   "venue": "Botrytis–the fungus",
+   "year": 2015,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 40,
+   "link": "https://doi.org/10.1007/978-3-319-23371-0_18"
+  },
+  {
+   "title": "A new polymorphism on chromosome 6 associated with bolting tendency in sugar beet",
+   "title_html": "A new polymorphism on chromosome 6 associated with bolting tendency in sugar beet",
+   "authors": "C Broccanello, P Stevanato, F Biscarini, D Cantu, M Saccomani",
+   "first_author": "Broccanello",
+   "venue": "BMC genetics",
+   "year": 2015,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 24,
+   "link": "https://doi.org/10.1186/s12863-015-0300-2"
+  },
+  {
+   "title": "Developmental and metabolic plasticity of white-skinned grape berries in response to Botrytis cinerea during noble rot",
+   "title_html": "Developmental and metabolic plasticity of white-skinned grape berries in response to <i>Botrytis cinerea</i> during noble rot",
+   "authors": "B Blanco-Ulate, KCH Amrine, TS Collins, RM Rivero, AR Vicente, ...",
+   "first_author": "Blanco-Ulate",
+   "venue": "Plant Physiology",
+   "year": 2015,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 169,
+   "link": "https://doi.org/10.1104/pp.15.00852"
+  },
+  {
+   "title": "Vineyard soil bacterial diversity and composition revealed by 16S rRNA genes: differentiation by geographic features",
+   "title_html": "Vineyard soil bacterial diversity and composition revealed by 16S rRNA genes: differentiation by geographic features",
+   "authors": "KN Burns, DA Kluepfel, SL Strauss, NA Bokulich, D Cantu, KL Steenwerth",
+   "first_author": "Burns",
+   "venue": "Soil Biology and Biochemistry",
+   "year": 2015,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 217,
+   "link": "https://doi.org/10.1016/j.soilbio.2015.09.002"
+  },
+  {
+   "title": "Distinctive expansion of gene families associated with plant cell wall degradation, secondary metabolism, and nutrient uptake in the genomes of grapevine trunk pathogens",
+   "title_html": "Distinctive expansion of gene families associated with plant cell wall degradation, secondary metabolism, and nutrient uptake in the genomes of grapevine trunk pathogens",
+   "authors": "A Morales-Cruz, KCH Amrine, B Blanco-Ulate, DP Lawrence, R Travadon, ...",
+   "first_author": "Morales-Cruz",
+   "venue": "BMC genomics",
+   "year": 2015,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 214,
+   "link": "https://doi.org/10.1186/s12864-015-1624-z"
+  },
+  {
+   "title": "Wheat stripe rust resistance protein WKS1 reduces the ability of the thylakoid-associated ascorbate peroxidase to detoxify reactive oxygen species",
+   "title_html": "Wheat stripe rust resistance protein WKS1 reduces the ability of the thylakoid-associated ascorbate peroxidase to detoxify reactive oxygen species",
+   "authors": "JY Gou, K Li, K Wu, X Wang, H Lin, D Cantu, C Uauy, A Dobon-Alonso, ...",
+   "first_author": "Gou",
+   "venue": "The Plant Cell",
+   "year": 2015,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 181,
+   "link": "https://doi.org/10.1105/tpc.114.134296"
+  },
+  {
+   "title": "Cell Wall Metabolism: the Yin and Yang of Fruit Postharvest Biology",
+   "title_html": "Cell Wall Metabolism: the Yin and Yang of Fruit Postharvest Biology",
+   "authors": "JM Labavitch, ALT Powell, LC Greve, B Blanco-Ulate, D Cantu, ...",
+   "first_author": "Labavitch",
+   "venue": "ISHS Acta Horticulturae",
+   "year": 2015,
+   "preprint": false,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 4,
+   "link": ""
+  },
+  {
+   "title": "Discovery of Core Biotic Stress Responsive Genes in Arabidopsis by Weighted Gene Co-Expression Network Analysis",
+   "title_html": "Discovery of Core Biotic Stress Responsive Genes in Arabidopsis by Weighted Gene Co-Expression Network Analysis",
+   "authors": "KCH Amrine, B Blanco-Ulate, D Cantu",
+   "first_author": "Amrine",
+   "venue": "PLoS one",
+   "year": 2015,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 116,
+   "link": "https://doi.org/10.1371/journal.pone.0118731"
+  },
+  {
+   "title": "A genome-wide association study of resistance to stripe rust (Puccinia striiformis f. sp. tritici) in a worldwide collection of hexaploid spring wheat (Triticum aestivum L.)",
+   "title_html": "A genome-wide association study of resistance to stripe rust (Puccinia striiformis f. sp. tritici) in a worldwide collection of hexaploid spring wheat (Triticum aestivum L.)",
+   "authors": "M Maccaferri, J Zhang, P Bulli, Z Abate, S Chao, D Cantu, E Bossolini, ...",
+   "first_author": "Maccaferri",
+   "venue": "G3: Genes",
+   "year": 2015,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 393,
+   "link": "https://doi.org/10.1534/g3.114.014563"
+  },
+  {
+   "title": "Comparative transcriptomics of Central Asian Vitis vinifera accessions reveals distinct defense strategies against powdery mildew",
+   "title_html": "Comparative transcriptomics of Central Asian <i>Vitis vinifera</i> accessions reveals distinct defense strategies against powdery mildew",
+   "authors": "KCH Amrine, B Blanco-Ulate, S Riaz, D Pap, L Jones, ...",
+   "first_author": "Amrine",
+   "venue": "Horticulture Research",
+   "year": 2015,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 77,
+   "link": "https://doi.org/10.1038/hortres.2015.37"
+  },
+  {
+   "title": "Regulation of Zn and Fe transporters by the GPC1 gene during early wheat monocarpic senescence",
+   "title_html": "Regulation of Zn and Fe transporters by the GPC1 gene during early wheat monocarpic senescence",
+   "authors": "S Pearce, F Tabbita, D Cantu, V Buffalo, R Avni, H Vazquez-Gross, ...",
+   "first_author": "Pearce",
+   "venue": "BMC Plant Biology",
+   "year": 2014,
+   "preprint": false,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 149,
+   "link": "https://doi.org/10.1186/s12870-014-0368-2"
+  },
+  {
+   "title": "Adaptive genomic structural variation in the grape powdery mildew pathogen, Erysiphe necator",
+   "title_html": "Adaptive genomic structural variation in the grape powdery mildew pathogen, <i>Erysiphe necator</i>",
+   "authors": "L Jones, S Riaz, A Morales-Cruz, KCH Amrine, B McGuire, WD Gubler, ...",
+   "first_author": "Jones",
+   "venue": "BMC genomics",
+   "year": 2014,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 244,
+   "link": "https://doi.org/10.1186/1471-2164-15-1081"
+  },
+  {
+   "title": "The grapevine gene nomenclature system",
+   "title_html": "The grapevine gene nomenclature system",
+   "authors": "J Grimplet, AF Adam-Blondon, PF Bert, O Bitz, D Cantu, C Davies, ...",
+   "first_author": "Grimplet",
+   "venue": "BMC Genomics",
+   "year": 2014,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 112,
+   "link": "https://doi.org/10.1186/1471-2164-15-1077"
+  },
+  {
+   "title": "Genome-wide transcriptional profiling of Botrytis cinerea genes targeting plant cell walls during infections of different hosts",
+   "title_html": "Genome-wide transcriptional profiling of <i>Botrytis cinerea</i> genes targeting plant cell walls during infections of different hosts",
+   "authors": "B Blanco-Ulate, A Morales-Cruz, KC Amrine, JM Labavitch, A Powell, ...",
+   "first_author": "Blanco-Ulate",
+   "venue": "Name: Frontiers in Plant Science",
+   "year": 2014,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 219,
+   "link": "https://doi.org/10.3389/fpls.2014.00435"
+  },
+  {
+   "title": "In search of solutions to wine grape trunk diseases through “crowd-sourced” science",
+   "title_html": "In search of solutions to wine grape trunk diseases through “crowd-sourced” science",
+   "authors": "KL Block, PE Rolshausen, D Cantu",
+   "first_author": "Block",
+   "venue": "Frontiers in Plant Science",
+   "year": 2013,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 11,
+   "link": "https://doi.org/10.3389/fpls.2013.00394"
+  },
+  {
+   "title": "Draft Genome Sequence of the Ascomycete Phaeoacremonium aleophilum Strain UCR-PA7, a Causal Agent of the Esca Disease Complex in Grapevines",
+   "title_html": "Draft Genome Sequence of the Ascomycete Phaeoacremonium aleophilum Strain UCR-PA7, a Causal Agent of the Esca Disease Complex in Grapevines",
+   "authors": "B Blanco-Ulate, P Rolshausen, D Cantu",
+   "first_author": "Blanco-Ulate",
+   "venue": "Genome Announcements",
+   "year": 2013,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 47,
+   "link": "https://doi.org/10.1128/genomea.00390-13"
+  },
+  {
+   "title": "Systems biology of vintage and terroir: adding some flavor to the wine grape transcriptome",
+   "title_html": "Systems biology of vintage and terroir: adding some flavor to the wine grape transcriptome",
+   "authors": "H Heymann, D Cantu",
+   "first_author": "Heymann",
+   "venue": "Flavour",
+   "year": 2013,
+   "preprint": false,
+   "topics": [
+    "traits",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Traits and domestication",
+    "Genomes and evolution"
+   ],
+   "citations": 2,
+   "link": "https://doi.org/10.1186/2044-7248-2-20"
+  },
+  {
+   "title": "A comparative approach expands the protein-protein interaction node of the immune receptor XA21 in wheat and rice",
+   "title_html": "A comparative approach expands the protein-protein interaction node of the immune receptor XA21 in wheat and rice",
+   "authors": "B Yang, R Ruan, D Cantu, X Wang, W Ji, PR Ronald, J Dubcovsky",
+   "first_author": "Yang",
+   "venue": "Genome",
+   "year": 2013,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 18,
+   "link": "https://doi.org/10.1139/gen-2013-0032"
+  },
+  {
+   "title": "Draft Genome Sequence of Neofusicoccum parvum Isolate UCR-NP2, a Fungal Vascular Pathogen Associated with Grapevine Cankers",
+   "title_html": "Draft Genome Sequence of <i>Neofusicoccum parvum</i> Isolate UCR-NP2, a Fungal Vascular Pathogen Associated with Grapevine Cankers",
+   "authors": "B Blanco-Ulate, PE Rolshausen, D Cantu",
+   "first_author": "Blanco-Ulate",
+   "venue": "Genome Announcements",
+   "year": 2013,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 88,
+   "link": "https://doi.org/10.1128/genomea.00228-13.17."
+  },
+  {
+   "title": "Draft Genome Sequence of the Grapevine Dieback Fungus Eutypa lata UCR-EL1",
+   "title_html": "Draft Genome Sequence of the Grapevine Dieback Fungus <i>Eutypa lata</i> UCR-EL1",
+   "authors": "B Blanco-Ulate, PE Rolshausen, D Cantu",
+   "first_author": "Blanco-Ulate",
+   "venue": "Genome Announcements",
+   "year": 2013,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 75,
+   "link": "https://doi.org/10.1128/genomea.00228-13.copyright"
+  },
+  {
+   "title": "Draft Genome Sequence of Botrytis cinerea BcDW1, Inoculum for Noble Rot of Grape Berries",
+   "title_html": "Draft Genome Sequence of <i>Botrytis cinerea</i> BcDW1, Inoculum for Noble Rot of Grape Berries",
+   "authors": "B Blanco-Ulate, G Allen, ALT Powell, D Cantu",
+   "first_author": "Blanco-Ulate",
+   "venue": "Genome Announcements",
+   "year": 2013,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 47,
+   "link": "https://doi.org/10.1128/genomea.00252-13.copyright"
+  },
+  {
+   "title": "Genome analyses of the wheat yellow (stripe) rust pathogen Puccinia striiformis f. sp. tritici reveal polymorphic and haustorial expressed secreted proteins as candidate effectors",
+   "title_html": "Genome analyses of the wheat yellow (stripe) rust pathogen Puccinia striiformis f. sp. tritici reveal polymorphic and haustorial expressed secreted proteins as candidate effectors",
+   "authors": "D Cantu, V Segovia, D MacLean, R Bayles, X Chen, S Kamoun, ...",
+   "first_author": "Cantu",
+   "venue": "BMC Genomics",
+   "year": 2013,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Genomes and evolution"
+   ],
+   "citations": 259,
+   "link": "https://doi.org/10.1186/1471-2164-14-270"
+  },
+  {
+   "title": "Tomato transcriptome and mutant analyses suggest a role for plant stress hormones in the interaction between fruit and Botrytis cinerea",
+   "title_html": "Tomato transcriptome and mutant analyses suggest a role for plant stress hormones in the interaction between fruit and <i>Botrytis cinerea</i>",
+   "authors": "B Blanco-Ulate, E Vincenti, ALT Powell, D Cantu",
+   "first_author": "Blanco-Ulate",
+   "venue": "Frontiers in Plant Science",
+   "year": 2013,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "traits",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Traits and domestication",
+    "Genomes and evolution"
+   ],
+   "citations": 199,
+   "link": "https://doi.org/10.3389/fpls.2013.00142"
+  },
+  {
+   "title": "Comparative analysis of protein-protein interactions in the defense response of rice and wheat",
+   "title_html": "Comparative analysis of protein-protein interactions in the defense response of rice and wheat",
+   "authors": "D Cantu, B Yang, R Ruan, K Li, V Menzo, D Fu, M Chern, PC Ronald, ...",
+   "first_author": "Cantu",
+   "venue": "BMC Genomics",
+   "year": 2013,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 70,
+   "link": "https://doi.org/10.1186/1471-2164-14-166"
+  },
+  {
+   "title": "DISEASE-RESISTANCE IN CEREALS MEDIATED BY HOST-INDUCED GENE SILENCING",
+   "title_html": "DISEASE-RESISTANCE IN CEREALS MEDIATED BY HOST-INDUCED GENE SILENCING",
+   "authors": "R MICHELMORE, J DUBCOVSKY, M GOVINDARAJULU, D CANTU",
+   "first_author": "MICHELMORE",
+   "venue": "WO Patent",
+   "year": 2012,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 0,
+   "link": ""
+  },
+  {
+   "title": "Effect of the down-regulation of the high Grain Protein Content (GPC) genes on the wheat transcriptome during monocarpic senescence",
+   "title_html": "Effect of the down-regulation of the high Grain Protein Content (GPC) genes on the wheat transcriptome during monocarpic senescence",
+   "authors": "D Cantu, SP Pearce, A Distelfeld, MW Christiansen, C Uauy, E Akhunov, ...",
+   "first_author": "Cantu",
+   "venue": "BMC genomics",
+   "year": 2011,
+   "preprint": false,
+   "topics": [
+    "traits",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Traits and domestication",
+    "Genomes and evolution"
+   ],
+   "citations": 118,
+   "link": "https://doi.org/10.1186/1471-2164-12-492"
+  },
+  {
+   "title": "Next Generation Sequencing Provides Rapid Access to the Genome of Puccinia striiformis f. sp. tritici, the Causal Agent of Wheat Stripe Rust",
+   "title_html": "Next Generation Sequencing Provides Rapid Access to the Genome of Puccinia striiformis f. sp. tritici, the Causal Agent of Wheat Stripe Rust",
+   "authors": "D Cantu, M Govindarajulu, A Kozik, M Wang, X Chen, KK Kojima, J Jurka, ...",
+   "first_author": "Cantu",
+   "venue": "PloS one",
+   "year": 2011,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 244,
+   "link": "https://doi.org/10.1371/journal.pone.0024230"
+  },
+  {
+   "title": "Durable resistance to the wheat rusts: Integrating systems biology and traditional phenotype-based research methods to guide the deployment of resistance genes",
+   "title_html": "Durable resistance to the wheat rusts: Integrating systems biology and traditional phenotype-based research methods to guide the deployment of resistance genes",
+   "authors": "I Lowe, D Cantu, J Dubcovsky",
+   "first_author": "Lowe",
+   "venue": "Euphytica",
+   "year": 2011,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 128,
+   "link": "https://doi.org/10.1007/s10681-010-0311-z"
+  },
+  {
+   "title": "Small RNAs, DNA methylation and transposable elements in wheat",
+   "title_html": "Small RNAs, DNA methylation and transposable elements in wheat",
+   "authors": "D Cantu, LS Vanzetti, A Sumner, M Dubcovsky, M Matvienko, A Distelfeld, ...",
+   "first_author": "Cantu",
+   "venue": "BMC genomics",
+   "year": 2010,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 123,
+   "link": "https://doi.org/10.1186/1471-2164-11-408"
+  },
+  {
+   "title": "Characterization of the cell wall of the ubiquitous plant pathogen Botrytis cinerea",
+   "title_html": "Characterization of the cell wall of the ubiquitous plant pathogen <i>Botrytis cinerea</i>",
+   "authors": "D Cantu, LC Greve, JM Labavitch, ALT Powell",
+   "first_author": "Cantu",
+   "venue": "Mycological research",
+   "year": 2009,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 77,
+   "link": "https://doi.org/10.1016/j.mycres.2009.09.006"
+  },
+  {
+   "title": "Ripening-regulated susceptibility of tomato fruit to Botrytis cinerea requires NOR but not RIN or ethylene",
+   "title_html": "Ripening-regulated susceptibility of tomato fruit to <i>Botrytis cinerea</i> requires NOR but not RIN or ethylene",
+   "authors": "D Cantu, B Blanco-Ulate, L Yang, JM Labavitch, AB Bennett, ALT Powell",
+   "first_author": "Cantu",
+   "venue": "Plant physiology",
+   "year": 2009,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "traits"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Traits and domestication"
+   ],
+   "citations": 204,
+   "link": "https://doi.org/10.1104/pp.109.138701"
+  },
+  {
+   "title": "Strangers in the matrix: plant cell walls and pathogen susceptibility",
+   "title_html": "Strangers in the matrix: plant cell walls and pathogen susceptibility",
+   "authors": "D Cantu, AR Vicente, JM Labavitch, AB Bennett, ALT Powell",
+   "first_author": "Cantu",
+   "venue": "Trends in plant science",
+   "year": 2008,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 325,
+   "link": "https://doi.org/10.1016/j.tplants.2008.09.002"
+  },
+  {
+   "title": "Chemical-induced resistance against powdery mildew in barley: the effects of chitosan and benzothiadiazole",
+   "title_html": "Chemical-induced resistance against powdery mildew in barley: the effects of chitosan and benzothiadiazole",
+   "authors": "F Faoro, D Maffi, D Cantu, M Iriti",
+   "first_author": "Faoro",
+   "venue": "Biocontrol",
+   "year": 2008,
+   "preprint": false,
+   "topics": [
+    "pathogens"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes"
+   ],
+   "citations": 230,
+   "link": "https://doi.org/10.1007/s10526-007-9091-3"
+  },
+  {
+   "title": "The intersection between cell wall disassembly, ripening, and fruit susceptibility to Botrytis cinerea",
+   "title_html": "The intersection between cell wall disassembly, ripening, and fruit susceptibility to <i>Botrytis cinerea</i>",
+   "authors": "D Cantu, AR Vicente, LC Greve, FM Dewey, AB Bennett, JM Labavitch, ...",
+   "first_author": "Cantu",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "year": 2008,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "traits",
+    "genomes"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Traits and domestication",
+    "Genomes and evolution"
+   ],
+   "citations": 378,
+   "link": "https://doi.org/10.1073/pnas.0709813105"
+  },
+  {
+   "title": "Genetic determinants of textural modifications in fruits and role of cell wall polysaccharides and defense proteins in the protection against pathogens",
+   "title_html": "Genetic determinants of textural modifications in fruits and role of cell wall polysaccharides and defense proteins in the protection against pathogens",
+   "authors": "D Cantu, AR Vicente, LC Greve, JM Labavitch, ALT Powell",
+   "first_author": "Cantu",
+   "venue": "Fresh Produce",
+   "year": 2007,
+   "preprint": false,
+   "topics": [
+    "pathogens",
+    "traits"
+   ],
+   "topic_labels": [
+    "Pathogens, pests and microbiomes",
+    "Traits and domestication"
+   ],
+   "citations": 9,
+   "link": ""
+  },
+  {
+   "title": "Detection of uronic oxidase activity in ripening peaches",
+   "title_html": "Detection of uronic oxidase activity in ripening peaches",
+   "authors": "D Cantu, LC Greve, S Lurie, JM Labavitch",
+   "first_author": "Cantu",
+   "venue": "Phytochemistry",
+   "year": 2006,
+   "preprint": false,
+   "topics": [
+    "traits"
+   ],
+   "topic_labels": [
+    "Traits and domestication"
+   ],
+   "citations": 7,
+   "link": "https://doi.org/10.1016/j.phytochem.2005.10.003"
+  },
+  {
+   "title": "Session 7: Big Data Keynote lecture Genomes as research tools: from loci to candidate genes",
+   "title_html": "Session 7: Big Data Keynote lecture Genomes as research tools: from loci to candidate genes",
+   "authors": "D Cantu",
+   "first_author": "Cantu",
+   "venue": "",
+   "year": null,
+   "preprint": false,
+   "topics": [
+    "genomes"
+   ],
+   "topic_labels": [
+    "Genomes and evolution"
+   ],
+   "citations": 0,
+   "link": ""
+  }
+ ]
+}

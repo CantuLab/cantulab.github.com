@@ -1,0 +1,339 @@
+#!/usr/bin/env python3
+"""Refresh _data/publications.json from the lab's Google Scholar profile.
+
+Google Scholar has no API and blocks scripts, so this reads the UC Davis
+Scholar feed that the lab site already used. It runs weekly on GitHub
+(.github/workflows/update-publications.yml) and can be run by hand:
+
+    python3 _scripts/update_publications.py
+
+- Each paper links to the journal (its DOI), never to Google Scholar. DOIs come
+  from the lab's ORCID record, then Crossref; when ORCID has the published
+  version of a paper Scholar still lists as a preprint, the journal version is
+  shown. Links found are cached, and can be set by hand, in
+  _data/publication_links.json.
+- Topics come from the keyword rules below. To correct a paper, add its title
+  to _data/publication_topics.json.
+- Species, genus and locus names are put in italics.
+- If the feed fails or returns too few papers, the existing file is kept.
+
+Standard library only, so the GitHub job needs no installs.
+"""
+from __future__ import annotations
+
+import difflib
+import html
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import date
+from pathlib import Path
+
+SCHOLAR_USER = "p50Pg0gAAAAJ"
+ORCID_ID = "0000-0002-4858-1508"
+FEED = "https://web.bftv.ucdavis.edu/googlescholar/scholar.php?user={user}&cstart={start}"
+PAGE_SIZE = 100
+MAX_PAGES = 10
+MIN_EXPECTED = 50  # refuse to overwrite the site with a suspiciously short list
+MAX_CROSSREF_LOOKUPS = 80  # per run; results are cached between runs
+TITLE_MATCH = 0.93  # how similar two titles must be to count as the same paper
+PREPRINT_DOI_PREFIXES = ("10.1101/", "10.64898/", "10.21203/", "10.20944/")
+USER_AGENT = "cantulab-website/1.0"
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "_data" / "publications.json"
+OVERRIDES = ROOT / "_data" / "publication_topics.json"
+LINKS = ROOT / "_data" / "publication_links.json"
+
+TOPIC_LABELS = {
+    "genomes": "Genomes and evolution",
+    "pathogens": "Pathogens, pests and microbiomes",
+    "traits": "Traits and domestication",
+    "singlecell": "Single-cell and spatial",
+    "reviews": "Reviews",
+}
+
+# A paper gets every topic whose keywords appear in its title (lower case).
+TOPIC_RULES = {
+    "singlecell": ["single-cell", "single cell", "single-nucle", "single nucle", "spatial"],
+    "pathogens": [
+        "pathogen", "mildew", "disease", "resistan", "botrytis", "xylella", "esca",
+        "mealybug", "phytophthora", " rot", "virulence", "microbiome", "fung",
+        "trunk", "effector", "pierce", "erysiphe", "phyllosticta", "biocontrol",
+        "endophyt", "infection", "pest", "virus", "blotch", "plasmopara",
+        "phytoplasma", "botryosphaeri", "biotic stress", "immune", "defense", "defence",
+    ],
+    "traits": [
+        "aroma", "terpene", "linalool", "monoterpene", "smoke", "sex", "dioecy",
+        "hermaphrodit", "graft", "boron", "chloride", "irrigation", "yield",
+        "compactness", "flower", "berry", "ripening", "flavor", "flavour",
+        "anthocyanin", "drought", "domestication", "tps ", "fruit", "postharvest",
+        "shelf-life", "shelf life", "volatile", "stilben", "phenylpropanoid",
+        "senescence", "rooting",
+    ],
+    "genomes": [
+        "genome", "genomic", "pangenom", "phylogenom", "haplotyp", "assembl",
+        "introgression", "evolution", "phased", "epigenom", "methylation", "clonal",
+        "clones", "diversity", "graph", "chromosome", "annotation", "population",
+        "gwas", "sequenc", "transcriptom", "genotyping", "snp", "nomenclature",
+        "germplasm",
+    ],
+}
+
+ITALIC = re.compile(
+    r"\b(Vitis vinifera|Vitis arizonica|Vitis piasezkii|Vitis riparia|Vitis rupestris|"
+    r"Erysiphe necator|Plasmopara viticola|Phytophthora theobromicola|Planococcus ficus|"
+    r"Xylella fastidiosa|Phyllosticta ampelicida|Coffea arabica|Botrytis cinerea|"
+    r"Neofusicoccum parvum|Eutypa lata|Persea americana|Vitis|"
+    r"Ren6|Ren7|PdR1|Rpv3|TPS)\b"
+)
+
+PREPRINT_MARKERS = ("biorxiv", "arxiv", "research square", "preprints", "ssrn")
+
+
+def norm(text: str) -> str:
+    text = re.sub(r"<[^>]+>", "", html.unescape(text or ""))  # drop <i> tags etc.
+    return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
+
+
+def get_json(url: str) -> dict:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return json.load(resp)
+
+
+def fetch_page(start: int) -> list[dict]:
+    data = get_json(FEED.format(user=SCHOLAR_USER, start=start))
+    return data.get("publications") or []
+
+
+def is_preprint_doi(doi: str) -> bool:
+    return doi.lower().startswith(PREPRINT_DOI_PREFIXES)
+
+
+def fetch_orcid() -> dict[str, list[dict]]:
+    """Normalized title -> ORCID records with a DOI (journal versions first)."""
+    data = get_json(f"https://pub.orcid.org/v3.0/{ORCID_ID}/works")
+    index: dict[str, list[dict]] = {}
+    for group in data.get("group", []):
+        for s in group.get("work-summary", []):
+            title = ((s.get("title") or {}).get("title") or {}).get("value") or ""
+            ids = (s.get("external-ids") or {}).get("external-id") or []
+            doi = next((i.get("external-id-value") for i in ids
+                        if i.get("external-id-type") == "doi" and i.get("external-id-value")), None)
+            if not title or not doi:
+                continue
+            index.setdefault(norm(title), []).append({
+                "doi": doi.lower(),
+                "venue": ((s.get("journal-title") or {}).get("value") or "").strip(),
+            })
+    for recs in index.values():
+        recs.sort(key=lambda r: is_preprint_doi(r["doi"]))  # journal versions first
+    return index
+
+
+def crossref_search(title: str, author: str) -> dict | None:
+    query = urllib.parse.urlencode({
+        "query.bibliographic": title, "query.author": author, "rows": 3,
+        "select": "DOI,title,container-title",
+    })
+    items = get_json(f"https://api.crossref.org/works?{query}")["message"]["items"]
+    for item in items:
+        found = (item.get("title") or [""])[0]
+        if difflib.SequenceMatcher(None, norm(found), norm(title)).ratio() >= TITLE_MATCH:
+            return {"doi": item["DOI"].lower(), "venue": (item.get("container-title") or [""])[0]}
+    return None
+
+
+def crossref_venue(doi: str) -> str:
+    msg = get_json("https://api.crossref.org/works/" + urllib.parse.quote(doi))["message"]
+    return html.unescape((msg.get("container-title") or [""])[0])
+
+
+def load_links() -> dict:
+    if LINKS.exists():
+        return json.loads(LINKS.read_text(encoding="utf-8"))
+    return {}
+
+
+def resolve_links(pubs: list[dict], orcid: dict[str, list[dict]], links: dict) -> dict[str, int]:
+    """Set each paper's link to its journal page; return counts by source."""
+    manual = {norm(t): v for t, v in (links.get("manual") or {}).items()}
+    cache: dict = links.setdefault("cache", {})
+    orcid_keys = list(orcid)
+    counts = {"manual": 0, "orcid": 0, "crossref": 0, "none": 0}
+    lookups = 0
+    for p in pubs:
+        key = norm(p["title"])
+        p["link"] = ""
+        if key in manual:
+            entry = manual[key]
+            p["link"] = entry.get("url", "")
+            if "venue" in entry:
+                p["venue"] = entry["venue"]
+            if "preprint" in entry:
+                p["preprint"] = bool(entry["preprint"])
+            counts["manual"] += 1
+            continue
+        match = orcid.get(key)
+        if not match:
+            close = difflib.get_close_matches(key, orcid_keys, n=1, cutoff=TITLE_MATCH)
+            match = orcid.get(close[0]) if close else None
+        if match:
+            rec = match[0]
+            p["link"] = "https://doi.org/" + rec["doi"]
+            if not is_preprint_doi(rec["doi"]) and p["preprint"]:
+                # ORCID has the published version: show the journal, not the preprint.
+                venue = rec["venue"] or cache.get("venue:" + rec["doi"])
+                if not venue:
+                    try:
+                        venue = crossref_venue(rec["doi"])
+                        cache["venue:" + rec["doi"]] = venue
+                    except (urllib.error.URLError, KeyError, TimeoutError):
+                        venue = ""
+                p["preprint"], p["venue"] = False, venue or p["venue"]
+            counts["orcid"] += 1
+            continue
+        if key not in cache and lookups < MAX_CROSSREF_LOOKUPS:
+            lookups += 1
+            try:
+                cache[key] = crossref_search(p["title"], p["first_author"])
+            except (urllib.error.URLError, KeyError, TimeoutError):
+                pass
+            time.sleep(0.2)  # be gentle with the public API
+        hit = cache.get(key)
+        if hit:
+            p["link"] = "https://doi.org/" + hit["doi"]
+            counts["crossref"] += 1
+        else:
+            counts["none"] += 1
+    return counts
+
+
+def fetch_all() -> list[dict]:
+    pubs: list[dict] = []
+    seen: set[tuple[str, str]] = set()
+    for page in range(MAX_PAGES):
+        batch = fetch_page(page * PAGE_SIZE)
+        new = [p for p in batch if (p.get("title", ""), p.get("link", "")) not in seen]
+        if not new:
+            break
+        for p in new:
+            seen.add((p.get("title", ""), p.get("link", "")))
+        pubs.extend(new)
+        if len(batch) < PAGE_SIZE:
+            break
+    return pubs
+
+
+def load_overrides() -> dict[str, list[str]]:
+    if not OVERRIDES.exists():
+        return {}
+    data = json.loads(OVERRIDES.read_text(encoding="utf-8"))
+    return {norm(title): topics for title, topics in data.get("titles", {}).items()}
+
+
+def topics_for(title: str, overrides: dict[str, list[str]]) -> list[str]:
+    key = norm(title)
+    if key in overrides:
+        return [t for t in overrides[key] if t in TOPIC_LABELS]
+    low = f" {title.lower()} "
+    return [topic for topic, words in TOPIC_RULES.items() if any(w in low for w in words)]
+
+
+def clean_venue(venue: str, preprint: bool) -> str:
+    venue = (venue or "").strip()
+    if preprint:
+        return "bioRxiv preprint" if "biorxiv" in venue.lower() else "Preprint"
+    # Scholar gives "Journal 12 (3), 456-789, 2025" or "Journal, erag448, 2026":
+    # keep the journal name only.
+    name = re.split(r",|\s+\d", venue, maxsplit=1)[0].strip()
+    return name.replace("|", ", ")
+
+
+def first_author(authors: str) -> str:
+    """Surname of the first author, e.g. "JR Munoz Jr" -> "Munoz"."""
+    words = (authors or "").split(",")[0].split()
+    while len(words) > 1 and words[-1].rstrip(".").lower() in {"jr", "sr", "ii", "iii", "iv"}:
+        words.pop()
+    return words[-1] if words else ""
+
+
+def build(raw: list[dict], overrides: dict[str, list[str]]) -> list[dict]:
+    out = []
+    for p in raw:
+        # The feed escapes some characters (e.g. "&#8209;"); decode them first.
+        title = html.unescape(p.get("title") or "").strip()
+        if not title:
+            continue
+        venue = html.unescape(p.get("venue") or "")
+        authors = html.unescape(p.get("authors") or "").strip()
+        preprint = any(m in venue.lower() for m in PREPRINT_MARKERS)
+        topics = topics_for(title, overrides)
+        year = p.get("year")
+        out.append({
+            "title": title,
+            "title_html": ITALIC.sub(r"<i>\1</i>", html.escape(title, quote=False)),
+            "authors": authors,
+            "first_author": first_author(authors),
+            "venue": clean_venue(venue, preprint),
+            "year": int(year) if str(year or "").isdigit() else None,
+            "preprint": preprint,
+            "topics": topics,
+            "topic_labels": [TOPIC_LABELS[t] for t in topics],
+            "citations": p.get("citations") or 0,
+            "link": "",
+        })
+    # Newest year first; keep Scholar's order within a year; undated last.
+    out.sort(key=lambda x: -(x["year"] or 0))
+    return out
+
+
+def main() -> int:
+    try:
+        raw = fetch_all()
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as err:
+        print(f"Could not read the Scholar feed: {err}. Keeping the existing list.", file=sys.stderr)
+        return 1
+    if len(raw) < MIN_EXPECTED:
+        print(f"Feed returned only {len(raw)} papers; keeping the existing list.", file=sys.stderr)
+        return 1
+
+    pubs = build(raw, load_overrides())
+
+    links = load_links()
+    try:
+        orcid = fetch_orcid()
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as err:
+        print(f"Could not read ORCID ({err}); using cached and manual links only.", file=sys.stderr)
+        orcid = {}
+    counts = resolve_links(pubs, orcid, links)
+    LINKS.write_text(json.dumps(links, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+    payload = {
+        "updated": date.today().isoformat(),
+        "source": "Google Scholar (via the UC Davis Scholar feed)",
+        "count": len(pubs),
+        "publications": pubs,
+    }
+    OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+    untagged = sum(1 for p in pubs if not p["topics"])
+    missing_year = sum(1 for p in pubs if p["year"] is None)
+    print(f"Saved {len(pubs)} publications to {OUT.relative_to(ROOT)} "
+          f"({untagged} without a topic, {missing_year} without a year).")
+    print(f"Journal links: {counts['orcid']} from ORCID, {counts['crossref']} from Crossref, "
+          f"{counts['manual']} set by hand, {counts['none']} not found "
+          f"(add these under \"manual\" in {LINKS.relative_to(ROOT)}):")
+    for p in pubs:
+        if not p["link"]:
+            print(f"  - {p['year']}: {p['title'][:100]}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

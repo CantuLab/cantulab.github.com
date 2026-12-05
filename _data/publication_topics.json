@@ -1,0 +1,8 @@
+{
+  "_note": "Topic corrections for the Publications page. Key: paper title (capitalization and punctuation don't matter). Value: topics from genomes, pathogens, traits, singlecell, reviews. Listed papers use exactly these topics instead of the automatic keyword rules.",
+  "titles": {
+    "From structural pangenomes to functional panomics in plants": ["reviews", "genomes"],
+    "Advances in grape and pathogen genomics toward durable grapevine disease resistance": ["reviews", "pathogens"],
+    "The wild side of grape genomics": ["reviews", "genomes"]
+  }
+}
