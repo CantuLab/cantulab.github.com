@@ -1209,13 +1209,11 @@
    "preprint": false,
    "topics": [
     "pathogens",
-    "genomes",
-    "reviews"
+    "genomes"
    ],
    "topic_labels": [
     "Pathogens, pests and microbiomes",
-    "Genomes and evolution",
-    "Reviews"
+    "Genomes and evolution"
    ],
    "citations": 70,
    "link": "https://doi.org/10.1093/jxb/erac032",
