@@ -12,7 +12,9 @@ title: News
 <div class="container news-grid">
   <section class="news-col wide" aria-labelledby="news-papers">
     <h2 id="news-papers"><span class="marker marker-papers" aria-hidden="true"></span>Papers</h2>
-    {% for p in site.data.publications.publications limit: 5 %}
+    {% comment %}The five newest papers with Dario Cantu as first or last author (set by _scripts/update_publications.py).{% endcomment %}
+    {% assign lab_papers = site.data.publications.publications | where_exp: "p", "p.cantu_first_or_last == true" %}
+    {% for p in lab_papers limit: 5 %}
     <article class="news-card">
       <p class="news-date">{{ p.year }}{% if p.preprint %} · Preprint{% endif %}</p>
       <h3>{{ p.title_html }}</h3>

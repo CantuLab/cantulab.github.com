@@ -36,6 +36,7 @@ import json
 import re
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -70,6 +71,8 @@ TOPIC_LABELS = {
 # Crossref record types counted as books and as book chapters
 BOOK_TYPES = {"book", "edited-book", "monograph", "reference-book"}
 CHAPTER_TYPES = {"book-chapter", "book-part", "book-section"}
+# Lab head (initial, surname): the News page lists papers with him as first or last author
+LAB_HEAD = ("d", "cantu")
 # Journals that publish only reviews
 REVIEW_JOURNALS = ("trends in", "current opinion", "annual review")
 MAX_REVIEW_LOOKUPS = 200  # per run; Europe PMC answers are cached between runs
@@ -208,6 +211,23 @@ def fill_crossref_details(pubs: list[dict], links: dict) -> int:
             p["authors_all"] = cache[a_key]
         p.setdefault("record_type", cache.get(t_key, ""))  # a type set by hand wins
     return lookups
+
+
+def is_lab_head(name: str) -> bool:
+    """True for "D Cantu" / "D Cantù" (not other Cantus, e.g. "A Cantu")."""
+    folded = "".join(c for c in unicodedata.normalize("NFD", name) if unicodedata.category(c) != "Mn")
+    parts = folded.lower().split()
+    return len(parts) >= 2 and parts[-1] == LAB_HEAD[1] and parts[0].startswith(LAB_HEAD[0])
+
+
+def mark_lab_lead(pubs: list[dict]) -> None:
+    """Flag papers with Dario Cantu as first or last author; the News page
+    lists only these. A shortened list ("A, B, ...") has no known last author."""
+    for p in pubs:
+        names = [n.strip() for n in p["authors_all"].split(",") if n.strip()]
+        shortened = bool(names) and names[-1] in ("...", "…")
+        p["cantu_first_or_last"] = bool(names) and (
+            is_lab_head(names[0]) or (not shortened and is_lab_head(names[-1])))
 
 
 def europepmc_is_review(doi: str) -> bool:
@@ -426,6 +446,7 @@ def main() -> int:
         orcid = {}
     counts = resolve_links(pubs, orcid, links)
     fill_crossref_details(pubs, links)
+    mark_lab_lead(pubs)
     mark_reviews(pubs, links, overrides, load_title_list("reviews"))
     mark_books(pubs)
     for p in pubs:

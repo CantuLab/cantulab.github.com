@@ -19,7 +19,8 @@
    ],
    "citations": 0,
    "link": "https://doi.org/10.1111/tpj.71277",
-   "authors_all": "M Bonarota, R Figueroa‐Balderas, N Cochetel, D Cantu"
+   "authors_all": "M Bonarota, R Figueroa‐Balderas, N Cochetel, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Allelic variation at a terpene synthase locus shapes wine monoterpene composition and aroma",
@@ -37,7 +38,8 @@
    ],
    "citations": 1,
    "link": "https://doi.org/10.1021/acs.jafc.6c06873",
-   "authors_all": "J Lin, A Cantu, L Lerno, M Domenech-Lopez, O Haley, H Heymann, SE Ebeler, D Cantu"
+   "authors_all": "J Lin, A Cantu, L Lerno, M Domenech-Lopez, O Haley, H Heymann, SE Ebeler, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Sixteen thousand grafts reveal limited scion genetic control of grapevine bench-grafting success",
@@ -55,7 +57,8 @@
    ],
    "citations": 0,
    "link": "https://doi.org/10.64898/2026.09.11.750947",
-   "authors_all": "J Munoz, A Lovgren, D Cantu, L Diaz-Garcia"
+   "authors_all": "J Munoz, A Lovgren, D Cantu, L Diaz-Garcia",
+   "cantu_first_or_last": false
   },
   {
    "title": "Haplotype-specific expression of a terpene synthase underlies linalool variation in the grapevine cultivar Riesling",
@@ -75,7 +78,8 @@
    ],
    "citations": 3,
    "link": "https://doi.org/10.1093/jxb/erag448",
-   "authors_all": "J Lin, M Massonnet, N Cochetel, L Lerno, L Diaz Garcia, M Domenech-Lopez, R Figueroa-Balderas, SE Ebeler, D Cantu"
+   "authors_all": "J Lin, M Massonnet, N Cochetel, L Lerno, L Diaz Garcia, M Domenech-Lopez, R Figueroa-Balderas, SE Ebeler, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Harnessing Vitis germplasm diversity to dissect and predict adventitious rooting traits in grapevine",
@@ -95,7 +99,8 @@
    ],
    "citations": 1,
    "link": "https://doi.org/10.64898/2026.08.24.746882",
-   "authors_all": "S Sharma, Y Lupo, J Munoz, N Cochetel, V Nunez, A Gaspar, E Torres-Lomas, D Cantu, L Diaz-Garcia"
+   "authors_all": "S Sharma, Y Lupo, J Munoz, N Cochetel, V Nunez, A Gaspar, E Torres-Lomas, D Cantu, L Diaz-Garcia",
+   "cantu_first_or_last": false
   },
   {
    "title": "Genomic compartmentalization of pervasive sex-biased gene expression in the vine mealybug Planococcus ficus",
@@ -117,7 +122,8 @@
    ],
    "citations": 0,
    "link": "https://doi.org/10.1093/g3journal/jkag235",
-   "authors_all": "D Cantu, R Figueroa-Balderas, M Sisterson, A Minio, N Cochetel, R Naegele, L Burbank"
+   "authors_all": "D Cantu, R Figueroa-Balderas, M Sisterson, A Minio, N Cochetel, R Naegele, L Burbank",
+   "cantu_first_or_last": true
   },
   {
    "title": "Genome-wide characterization of extant clonal diversity in Chilean Carmenere",
@@ -135,7 +141,8 @@
    ],
    "citations": 0,
    "link": "https://doi.org/10.64898/2026.04.03.716224",
-   "authors_all": "J Garcia, N Cochetel, J Balic, S Barros, R Figueroa-Balderas, A Castro, D Cantu"
+   "authors_all": "J Garcia, N Cochetel, J Balic, S Barros, R Figueroa-Balderas, A Castro, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "The dynamics of introgression and parallel adaptation across North American Vitis species",
@@ -153,7 +160,8 @@
    ],
    "citations": 1,
    "link": "https://doi.org/10.1073/pnas.2607754123",
-   "authors_all": "T Wang, CJ Fiscus, JB Landis, N Cochetel, A Morales-Cruz, D Cantu, JA Aguirre-Liguori, BS Gaut"
+   "authors_all": "T Wang, CJ Fiscus, JB Landis, N Cochetel, A Morales-Cruz, D Cantu, JA Aguirre-Liguori, BS Gaut",
+   "cantu_first_or_last": false
   },
   {
    "title": "TPS Expression, Not Copy Number, Explains Aroma Diversity among Grapevine (Vitis vinifera L.) Cultivars",
@@ -173,7 +181,8 @@
    ],
    "citations": 0,
    "link": "https://doi.org/10.64898/2026.08.03.742548",
-   "authors_all": "M Petersen, M Paineau, A Minio, N Cochetel, R Figueroa-Balderas, LH Kruse, SK Davis, J Bohlmann, D Cantu, SD Castellarin"
+   "authors_all": "M Petersen, M Paineau, A Minio, N Cochetel, R Figueroa-Balderas, LH Kruse, SK Davis, J Bohlmann, D Cantu, SD Castellarin",
+   "cantu_first_or_last": false
   },
   {
    "title": "Botrytis cinerea infection reshapes the grape berry microbiome during noble rot",
@@ -193,7 +202,8 @@
    ],
    "citations": 0,
    "link": "https://doi.org/10.64898/2026.05.29.728822",
-   "authors_all": "D Cantu, B Blanco-Ulate, G Allen, R Figueroa-Balderas"
+   "authors_all": "D Cantu, B Blanco-Ulate, G Allen, R Figueroa-Balderas",
+   "cantu_first_or_last": true
   },
   {
    "title": "Global Patterns of Genetic Variation and Population Structure in Grapevine Powdery Mildew (Erysiphe necator)",
@@ -213,7 +223,8 @@
    ],
    "citations": 2,
    "link": "https://doi.org/10.1094/phyto-02-26-0034-r",
-   "authors_all": "B Ordoñez, T Neill, W Mahaffee, L Cadle-Davidson, D Cantu, A Walker, S Riaz"
+   "authors_all": "B Ordoñez, T Neill, W Mahaffee, L Cadle-Davidson, D Cantu, A Walker, S Riaz",
+   "cantu_first_or_last": false
   },
   {
    "title": "Fungal Pathogen Activity and Stress‐Dependent Responses of Grapevine Wood to Esca and Drought",
@@ -233,7 +244,8 @@
    ],
    "citations": 6,
    "link": "https://doi.org/10.1111/ppl.70914",
-   "authors_all": "M Chambard, D Cantù, G Bortolami, N Dell'Acqua, N Ferrer, GA Gambetta, JF Garcia, P Gastou, M Massonnet, S Moretti, A Rochepeau, P Pétriacq, M Foulongne‐Oriol, CEL Delmas"
+   "authors_all": "M Chambard, D Cantù, G Bortolami, N Dell'Acqua, N Ferrer, GA Gambetta, JF Garcia, P Gastou, M Massonnet, S Moretti, A Rochepeau, P Pétriacq, M Foulongne‐Oriol, CEL Delmas",
+   "cantu_first_or_last": false
   },
   {
    "title": "Haplotype graph analysis of PdR1 uncovers resistance diversity to Pierce's Disease in Vitis arizonica and its hybrids",
@@ -253,7 +265,8 @@
    ],
    "citations": 1,
    "link": "https://doi.org/10.1093/g3journal/jkag115",
-   "authors_all": "M Massonnet, M Zaccheo, N Cochetel, R Figueroa-Balderas, S Riaz, D Cantu"
+   "authors_all": "M Massonnet, M Zaccheo, N Cochetel, R Figueroa-Balderas, S Riaz, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "From structural pangenomes to functional panomics in plants",
@@ -273,7 +286,8 @@
    ],
    "citations": 11,
    "link": "https://doi.org/10.1093/molbev/msag087",
-   "authors_all": "N Cochetel, D Cantu"
+   "authors_all": "N Cochetel, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Irrigation Timing Affects Grape Berry Cell Death and Late-Season Dehydration",
@@ -291,7 +305,8 @@
    ],
    "citations": 1,
    "link": "https://doi.org/10.5344/ajev.2026.25048",
-   "authors_all": "A Ritter-Jenkins, AS Serrano, RI Corella Caballero, T Gao, T Knipfer, K Shackel, A McElrone, D Cantu, MK Bartlett"
+   "authors_all": "A Ritter-Jenkins, AS Serrano, RI Corella Caballero, T Gao, T Knipfer, K Shackel, A McElrone, D Cantu, MK Bartlett",
+   "cantu_first_or_last": false
   },
   {
    "title": "Parallel adaptation and admixture drive the evolution of virulence in the grapevine downy mildew pathogen",
@@ -311,7 +326,8 @@
    ],
    "citations": 8,
    "link": "https://doi.org/10.1101/2025.05.18.654733",
-   "authors_all": "E Dvorak, T Dumartinet, ID Mazet, A Chataigner, M Paineau, D Cantù, P Mestre, M Foulongne-Oriol, F Delmotte"
+   "authors_all": "E Dvorak, T Dumartinet, ID Mazet, A Chataigner, M Paineau, D Cantù, P Mestre, M Foulongne-Oriol, F Delmotte",
+   "cantu_first_or_last": false
   },
   {
    "title": "An advanced genotyping tool to inspect grapevine variability: the Axiom® Vitis22K SNP array",
@@ -329,7 +345,8 @@
    ],
    "citations": 1,
    "link": "https://doi.org/10.3389/fpls.2026.1771381",
-   "authors_all": "L Costantini, D Micheletti, P Bettinelli, A Minio, L Spina, D Nicolini, M Troggio, D Cantù, S Vezzulli, L Bianco"
+   "authors_all": "L Costantini, D Micheletti, P Bettinelli, A Minio, L Spina, D Nicolini, M Troggio, D Cantù, S Vezzulli, L Bianco",
+   "cantu_first_or_last": false
   },
   {
    "title": "Grapevines Pretreated with Biocontrol Bacteria Have an Altered Transcriptional Response to Xylella fastidiosa and a Reduction in Pierce's Disease Severity",
@@ -347,7 +364,8 @@
    ],
    "citations": 5,
    "link": "https://doi.org/10.1094/mpmi-12-25-0166-r",
-   "authors_all": "E Deyett, B DiSalvo, M Massonnet, V Ashworth, D Cantu, S Lindow, PE Rolshausen, MC Roper"
+   "authors_all": "E Deyett, B DiSalvo, M Massonnet, V Ashworth, D Cantu, S Lindow, PE Rolshausen, MC Roper",
+   "cantu_first_or_last": false
   },
   {
    "title": "Thille, a chromosome-level type B avocado genome, and the structural and allelic variation at candidate flowering-type loci",
@@ -367,7 +385,8 @@
    ],
    "citations": 0,
    "link": "https://doi.org/10.64898/2026.10.12.756161",
-   "authors_all": "E Solares, E Tang, B Sanchez, G Simmons, K Chen, Z Hom, N Mora, R Figueroa-Balderas, E Focht, D Cantu, ML Arpaia"
+   "authors_all": "E Solares, E Tang, B Sanchez, G Simmons, K Chen, Z Hom, N Mora, R Figueroa-Balderas, E Focht, D Cantu, ML Arpaia",
+   "cantu_first_or_last": false
   },
   {
    "title": "Genetic Mapping Reveals a Major Locus for Boron Exclusion in Wild Vitis",
@@ -385,7 +404,8 @@
    ],
    "citations": 0,
    "link": "https://doi.org/10.64898/2026.10.01.756076",
-   "authors_all": "Y Lupo, S Sharma, JR Munoz, V Nunez, A Gaspar, N Cochetel, D Cantu, AJ McElrone, L Diaz-Garcia"
+   "authors_all": "Y Lupo, S Sharma, JR Munoz, V Nunez, A Gaspar, N Cochetel, D Cantu, AJ McElrone, L Diaz-Garcia",
+   "cantu_first_or_last": false
   },
   {
    "title": "Leveraging foundation models to dissect the genetic basis of cluster compactness and yield in grapevine",
@@ -403,7 +423,8 @@
    ],
    "citations": 8,
    "link": "https://doi.org/10.1101/2025.04.02.646891",
-   "authors_all": "S Sharma, J Munoz, E Torres-Lomas, J Lin, H Banayad, Y Lupo, V Nunez, A Gaspar, D Cantu, L Diaz-Garcia"
+   "authors_all": "S Sharma, J Munoz, E Torres-Lomas, J Lin, H Banayad, Y Lupo, V Nunez, A Gaspar, D Cantu, L Diaz-Garcia",
+   "cantu_first_or_last": false
   },
   {
    "title": "Phased epigenomics and methylation inheritance in a historical Vitis vinifera hybrid",
@@ -421,7 +442,8 @@
    ],
    "citations": 13,
    "link": "https://doi.org/10.1101/2025.05.27.656431",
-   "authors_all": "N Cochetel, A Vondras, R Figueroa-Balderas, J Liou, P Peluso, D Cantu"
+   "authors_all": "N Cochetel, A Vondras, R Figueroa-Balderas, J Liou, P Peluso, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Integrative genome and transcriptome analysis identifies smoke-responsive glycosyltransferases in grapevine berries",
@@ -441,7 +463,8 @@
    ],
    "citations": 4,
    "link": "https://doi.org/10.1093/jxb/eraf300",
-   "authors_all": "M Paineau, C Liang, N Cochetel, Shivani, R Figueroa-Balderas, R Thilmony, A Rumbaugh, D Cantu"
+   "authors_all": "M Paineau, C Liang, N Cochetel, Shivani, R Figueroa-Balderas, R Thilmony, A Rumbaugh, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Intraspecies sequence-graph analysis of the Phytophthora theobromicola genome reveals a dynamic structure and variable effector repertoires",
@@ -461,7 +484,8 @@
    ],
    "citations": 2,
    "link": "https://doi.org/10.1093/g3journal/jkaf256",
-   "authors_all": "JF García, R Figueroa-Balderas, AS Puig, I Kakati, MEH Matson, SS Ali, BA Bailey, JP Marelli, D Cantu"
+   "authors_all": "JF García, R Figueroa-Balderas, AS Puig, I Kakati, MEH Matson, SS Ali, BA Bailey, JP Marelli, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Dissection of the Ren6 and Ren7 powdery mildew resistance loci in Vitis piasezkii DVIT2027 using phased parental–progeny genomes and intraspecific locus graph reconstruction",
@@ -481,7 +505,8 @@
    ],
    "citations": 4,
    "link": "https://doi.org/10.1093/g3journal/jkaf250",
-   "authors_all": "M Massonnet, R Figueroa-Balderas, N Cochetel, S Riaz, D Pap, MA Walker, D Cantu"
+   "authors_all": "M Massonnet, R Figueroa-Balderas, N Cochetel, S Riaz, D Pap, MA Walker, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Dual single-nucleus gene expression atlas of grapevine and Erysiphe necator during early powdery mildew infection",
@@ -501,7 +526,8 @@
    ],
    "citations": 6,
    "link": "https://doi.org/10.1094/mpmi-08-25-0099-r",
-   "authors_all": "MS Bonarota, JF Garcia, M Massonnet, M Zaccheo, R Figueroa-Balderas, N Cochetel, D Cantu"
+   "authors_all": "MS Bonarota, JF Garcia, M Massonnet, M Zaccheo, R Figueroa-Balderas, N Cochetel, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Genomic insights into the virulence repertoire and hemibiotrophic lifestyle of the grapevine black rot pathogen Phyllosticta ampelicida",
@@ -521,7 +547,8 @@
    ],
    "citations": 1,
    "link": "https://doi.org/10.1093/g3journal/jkaf186",
-   "authors_all": "M Colombo, P Bettinelli, J Garcia, G Maddalena, SL Toffolatti, L Hausmann, S Vezzulli, S Masiero, D Cantù"
+   "authors_all": "M Colombo, P Bettinelli, J Garcia, G Maddalena, SL Toffolatti, L Hausmann, S Vezzulli, S Masiero, D Cantù",
+   "cantu_first_or_last": true
   },
   {
    "title": "Fungal pathogen activity and stress-dependent responses of grapevine wood to esca and drought",
@@ -541,7 +568,8 @@
    ],
    "citations": 1,
    "link": "https://doi.org/10.1111/ppl.70914",
-   "authors_all": "M Chambard, D Cantù, G Bortolami, N Dell'Acqua, N Ferrer, GA Gambetta, JF Garcia, P Gastou, M Massonnet, S Moretti, A Rochepeau, P Pétriacq, M Foulongne‐Oriol, CEL Delmas"
+   "authors_all": "M Chambard, D Cantù, G Bortolami, N Dell'Acqua, N Ferrer, GA Gambetta, JF Garcia, P Gastou, M Massonnet, S Moretti, A Rochepeau, P Pétriacq, M Foulongne‐Oriol, CEL Delmas",
+   "cantu_first_or_last": false
   },
   {
    "title": "The genetic basis of microbiome recruitment in grapevine and its association with fermentative and pathogenic taxa",
@@ -559,7 +587,8 @@
    ],
    "citations": 17,
    "link": "https://doi.org/10.1111/nph.70387",
-   "authors_all": "L Flörl, J Lin, RG Griggs, M Massonnet, N Cochetel, R Figueroa‐Balderas, D Cantù, NA Bokulich"
+   "authors_all": "L Flörl, J Lin, RG Griggs, M Massonnet, N Cochetel, R Figueroa‐Balderas, D Cantù, NA Bokulich",
+   "cantu_first_or_last": false
   },
   {
    "title": "Evolutionary conservation of the grape sex-determining region in angiosperms and emergence of dioecy in Vitaceae",
@@ -579,7 +608,8 @@
    ],
    "citations": 9,
    "link": "https://doi.org/10.1038/s41467-025-61387-9",
-   "authors_all": "M Massonnet, N Cochetel, V Ricciardi, A Minio, R Figueroa-Balderas, JP Londo, D Cantu"
+   "authors_all": "M Massonnet, N Cochetel, V Ricciardi, A Minio, R Figueroa-Balderas, JP Londo, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "The Genetic Basis of Chloride Exclusion in Grapevines",
@@ -597,7 +627,8 @@
    ],
    "citations": 4,
    "link": "https://doi.org/10.1101/2025.02.28.640828",
-   "authors_all": "S Sharma, N Cochetel, J Munoz, H Banayad, Y Lupo, V Nunez, A Gaspar, C Chen, K Bhattarai, D Cantu, L Diaz-Garcia"
+   "authors_all": "S Sharma, N Cochetel, J Munoz, H Banayad, Y Lupo, V Nunez, A Gaspar, C Chen, K Bhattarai, D Cantu, L Diaz-Garcia",
+   "cantu_first_or_last": false
   },
   {
    "title": "Nursery origin and propagation stage influence the endophytic fungal communities inhabiting grapevine planting stocks",
@@ -615,7 +646,8 @@
    ],
    "citations": 16,
    "link": "https://doi.org/10.1094/pbiomes-09-24-0090-r",
-   "authors_all": "JF Garcia, C Todd, PE Rolshausen, D Cantu"
+   "authors_all": "JF Garcia, C Todd, PE Rolshausen, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Rhizopus stolonifer Exhibits Necrotrophic Behavior when Causing Soft Rot in Ripe Fruit",
@@ -635,7 +667,8 @@
    ],
    "citations": 17,
    "link": "https://doi.org/10.1094/phyto-03-24-0081-r",
-   "authors_all": "SD Mesquida-Pesci, A Morales-Cruz, S Rodriguez-Pires, R Figueroa-Balderas, CJ Silva, A Sbodio, E Gutierrez-Baeza, PM Raygoza, D Cantu, B Blanco-Ulate"
+   "authors_all": "SD Mesquida-Pesci, A Morales-Cruz, S Rodriguez-Pires, R Figueroa-Balderas, CJ Silva, A Sbodio, E Gutierrez-Baeza, PM Raygoza, D Cantu, B Blanco-Ulate",
+   "cantu_first_or_last": false
   },
   {
    "title": "Comparative genomics of Rpv3, a multiallelic downy mildew resistance locus in grapevine (Vitis sp.)",
@@ -655,7 +688,8 @@
    ],
    "citations": 7,
    "link": "https://doi.org/10.20870/oeno-one.2025.59.1.8244",
-   "authors_all": "D Wilkerson, C Zou, Q Sun, Q Nigar, M Paineau, D Cantu, CF Hwang, L Cadle-Davidson"
+   "authors_all": "D Wilkerson, C Zou, Q Sun, Q Nigar, M Paineau, D Cantu, CF Hwang, L Cadle-Davidson",
+   "cantu_first_or_last": false
   },
   {
    "title": "The genome of Vitis vinifera cv. Mgaloblishvili reveals resistance and susceptibility factors to downy mildew in the Rpv29 and Rpv31 loci",
@@ -675,7 +709,8 @@
    ],
    "citations": 3,
    "link": "https://doi.org/10.1093/hr/uhaf055",
-   "authors_all": "V Ricciardi, A Minio, M Massonnet, AHJ Wittenberg, R Figueroa-Balderas, D Maghradze, SL Toffolatti, O Failla, D Cantu, G De Lorenzis"
+   "authors_all": "V Ricciardi, A Minio, M Massonnet, AHJ Wittenberg, R Figueroa-Balderas, D Maghradze, SL Toffolatti, O Failla, D Cantu, G De Lorenzis",
+   "cantu_first_or_last": false
   },
   {
    "title": "The assembly and annotation of two teinturier grapevine varieties, Dakapo and Rubired",
@@ -693,7 +728,8 @@
    ],
    "citations": 2,
    "link": "https://doi.org/10.46471/gigabyte.149",
-   "authors_all": "EJ Ritter, N Cochetel, A Minio, P Cousins, D Cantu, C Niederhuth"
+   "authors_all": "EJ Ritter, N Cochetel, A Minio, P Cousins, D Cantu, C Niederhuth",
+   "cantu_first_or_last": false
   },
   {
    "title": "De novo whole-genome assembly and annotation of Coffea arabica var. Geisha, a high-quality coffee variety from the primary origin of coffee",
@@ -711,7 +747,8 @@
    ],
    "citations": 18,
    "link": "https://doi.org/10.1093/g3journal/jkae262",
-   "authors_all": "JF Medrano, D Cantu, A Minio, C Dreischer, T Gibbons, J Chin, S Chen, A Van Deynze, AM Hulse-Kemp"
+   "authors_all": "JF Medrano, D Cantu, A Minio, C Dreischer, T Gibbons, J Chin, S Chen, A Van Deynze, AM Hulse-Kemp",
+   "cantu_first_or_last": false
   },
   {
    "title": "Advances in grape and pathogen genomics toward durable grapevine disease resistance",
@@ -731,7 +768,8 @@
    ],
    "citations": 22,
    "link": "https://doi.org/10.1093/jxb/erae450",
-   "authors_all": "M Paineau, M Zaccheo, M Massonnet, D Cantu"
+   "authors_all": "M Paineau, M Zaccheo, M Massonnet, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Multiple deletions of candidate effector genes lead to the breakdown of partial grapevine resistance to downy mildew",
@@ -749,7 +787,8 @@
    ],
    "citations": 28,
    "link": "https://doi.org/10.1111/nph.19861",
-   "authors_all": "M Paineau, A Minio, P Mestre, F Fabre, ID Mazet, C Couture, F Legeai, T Dumartinet, D Cantu, F Delmotte"
+   "authors_all": "M Paineau, A Minio, P Mestre, F Fabre, ID Mazet, C Couture, F Legeai, T Dumartinet, D Cantu, F Delmotte",
+   "cantu_first_or_last": false
   },
   {
    "title": "Genome analysis of the esca-associated Basidiomycetes Fomitiporia mediterranea, Fomitiporia polymorpha, Inonotus vitis, and Tropicoporus texanus reveals virulence factor …",
@@ -769,7 +808,8 @@
    ],
    "citations": 14,
    "link": "",
-   "authors_all": "JF Garcia, RF Balderas, G Comont, C Delmas, K Baumgartner, D Cantu"
+   "authors_all": "JF Garcia, RF Balderas, G Comont, C Delmas, K Baumgartner, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "The wild side of grape genomics",
@@ -789,7 +829,8 @@
    ],
    "citations": 28,
    "link": "https://doi.org/10.1016/j.tig.2024.04.014",
-   "authors_all": "D Cantu, M Massonnet, N Cochetel"
+   "authors_all": "D Cantu, M Massonnet, N Cochetel",
+   "cantu_first_or_last": true
   },
   {
    "title": "Grapevine pruning strategy affects trunk disease symptoms, wood pathobiome and mycobiome.",
@@ -807,7 +848,8 @@
    ],
    "citations": 16,
    "link": "https://doi.org/10.36253/phyto-14778",
-   "authors_all": "L MEZA, E DEYETT, J VALLANCE, L GENDRE, JF GARCIA, D CANTU, P REY, P LECOMTE, PE ROLSHAUSEN"
+   "authors_all": "L MEZA, E DEYETT, J VALLANCE, L GENDRE, JF GARCIA, D CANTU, P REY, P LECOMTE, PE ROLSHAUSEN",
+   "cantu_first_or_last": false
   },
   {
    "title": "Identification and Pathogenicity of Fusarium Species Associated with Young Vine Decline in California",
@@ -825,7 +867,8 @@
    ],
    "citations": 28,
    "link": "https://doi.org/10.1094/pdis-07-23-1362-re",
-   "authors_all": "MI Bustamante, C Todd, K Elfar, MI Hamid, JF Garcia, D Cantu, PE Rolshausen, A Eskalen"
+   "authors_all": "MI Bustamante, C Todd, K Elfar, MI Hamid, JF Garcia, D Cantu, PE Rolshausen, A Eskalen",
+   "cantu_first_or_last": false
   },
   {
    "title": "First Report of Binucleate Rhizoctonia AG-G Causing Grapevine (Vitis vinifera) Trunk Diseases in California Nurseries",
@@ -843,7 +886,8 @@
    ],
    "citations": 7,
    "link": "https://doi.org/10.1094/pdis-09-23-1726-pdn",
-   "authors_all": "C Todd, MI Hamid, VETM Ashworth, JF Garcia, D Cantu, PE Rolshausen"
+   "authors_all": "C Todd, MI Hamid, VETM Ashworth, JF Garcia, D Cantu, PE Rolshausen",
+   "cantu_first_or_last": false
   },
   {
    "title": "A super-pangenome of the North American wild grape species",
@@ -861,7 +905,8 @@
    ],
    "citations": 133,
    "link": "https://doi.org/10.1101/2023.06.27.545624",
-   "authors_all": "N Cochetel, A Minio, A Guarracino, JF Garcia, R Figueroa-Balderas, M Massonnet, T Kasuga, J Londo, E Garrison, B Gaut, D Cantu"
+   "authors_all": "N Cochetel, A Minio, A Guarracino, JF Garcia, R Figueroa-Balderas, M Massonnet, T Kasuga, J Londo, E Garrison, B Gaut, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "MYB24 orchestrates terpene and flavonol metabolism as light responses to anthocyanin depletion in variegated grape berries",
@@ -879,7 +924,8 @@
    ],
    "citations": 69,
    "link": "https://doi.org/10.1093/plcell/koad228",
-   "authors_all": "C Zhang, Z Dai, T Ferrier, L Orduña, A Santiago, A Peris, DCJ Wong, C Kappel, S Savoi, R Loyola, A Amato, B Kozak, M Li, A Liang, D Carrasco, C Meyer-Regueiro, C Espinoza, G Hilbert, R Figueroa-Balderas, D Cantu, R Arroyo-Garcia, P Arce-Johnson, P Claudel, D Errandonea, M Rodríguez-Concepción, E Duchêne, SSC Huang, SD Castellarin, GB Tornielli, F Barrieu, JT Matus"
+   "authors_all": "C Zhang, Z Dai, T Ferrier, L Orduña, A Santiago, A Peris, DCJ Wong, C Kappel, S Savoi, R Loyola, A Amato, B Kozak, M Li, A Liang, D Carrasco, C Meyer-Regueiro, C Espinoza, G Hilbert, R Figueroa-Balderas, D Cantu, R Arroyo-Garcia, P Arce-Johnson, P Claudel, D Errandonea, M Rodríguez-Concepción, E Duchêne, SSC Huang, SD Castellarin, GB Tornielli, F Barrieu, JT Matus",
+   "cantu_first_or_last": false
   },
   {
    "title": "Comparative pangenomic insights into the distinct evolution of virulence factors among grapevine trunk pathogens",
@@ -899,7 +945,8 @@
    ],
    "citations": 17,
    "link": "https://doi.org/10.1094/mpmi-09-23-0129-r",
-   "authors_all": "JF Garcia, A Morales-Cruz, N Cochetel, A Minio, R Figueroa-Balderas, PE Rolshausen, K Baumgartner, D Cantu"
+   "authors_all": "JF Garcia, A Morales-Cruz, N Cochetel, A Minio, R Figueroa-Balderas, PE Rolshausen, K Baumgartner, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "A multitiered haplotype strategy to enhance phased assembly and fine mapping of a disease resistance locus",
@@ -919,7 +966,8 @@
    ],
    "citations": 22,
    "link": "https://doi.org/10.1093/plphys/kiad494",
-   "authors_all": "C Zou, S Sapkota, R Figueroa-Balderas, J Glaubitz, D Cantu, BF Kingham, Q Sun, L Cadle-Davidson"
+   "authors_all": "C Zou, S Sapkota, R Figueroa-Balderas, J Glaubitz, D Cantu, BF Kingham, Q Sun, L Cadle-Davidson",
+   "cantu_first_or_last": false
   },
   {
    "title": "Whole genome sequencing and analysis of multiple isolates of Ceratocystis destructans, the causal agent of Ceratocystis canker of almond in California",
@@ -937,7 +985,8 @@
    ],
    "citations": 11,
    "link": "https://doi.org/10.1038/s41598-023-41746-6",
-   "authors_all": "TE Maguvu, R Travadon, D Cantu, FP Trouillas"
+   "authors_all": "TE Maguvu, R Travadon, D Cantu, FP Trouillas",
+   "cantu_first_or_last": false
   },
   {
    "title": "Pathogens of concern in California grapevine nurseries",
@@ -955,7 +1004,8 @@
    ],
    "citations": 0,
    "link": "",
-   "authors_all": "C Todd, J Garcia, M Bustamante, MI Hamid, A Eskalen, D Cantu, ..."
+   "authors_all": "C Todd, J Garcia, M Bustamante, MI Hamid, A Eskalen, D Cantu, ...",
+   "cantu_first_or_last": false
   },
   {
    "title": "Identification of grapevine clones via high-throughput amplicon sequencing: a proof-of-concept study",
@@ -973,7 +1023,8 @@
    ],
    "citations": 24,
    "link": "https://doi.org/10.1093/g3journal/jkad145",
-   "authors_all": "C Urra, D Sanhueza, C Pavez, P Tapia, G Núñez-Lillo, A Minio, M Miossec, F Blanco-Herrera, F Gainza, A Castro, D Cantu, C Meneses"
+   "authors_all": "C Urra, D Sanhueza, C Pavez, P Tapia, G Núñez-Lillo, A Minio, M Miossec, F Blanco-Herrera, F Gainza, A Castro, D Cantu, C Meneses",
+   "cantu_first_or_last": false
   },
   {
    "title": "Clonal reproduction of Moniliophthora roreri and the emergence of unique lineages with distinct genomes during range expansion",
@@ -991,7 +1042,8 @@
    ],
    "citations": 12,
    "link": "https://doi.org/10.1093/g3journal/jkad125",
-   "authors_all": "A Minio, R Figueroa-Balderas, SP Cohen, SS Ali, D Carriel, D Britto, C Stack, IK Baruah, JP Marelli, D Cantu, BA Bailey"
+   "authors_all": "A Minio, R Figueroa-Balderas, SP Cohen, SS Ali, D Carriel, D Britto, C Stack, IK Baruah, JP Marelli, D Cantu, BA Bailey",
+   "cantu_first_or_last": false
   },
   {
    "title": "An effector deletion leads to the breakdown of partial grapevine resistance to downy mildew",
@@ -1009,7 +1061,8 @@
    ],
    "citations": 4,
    "link": "https://doi.org/10.1101/2023.08.17.553663",
-   "authors_all": "M Paineau, A Minio, P Mestre, F Fabre, ID Mazet, C Couture, F Legeai, T Dumartinet, D Cantu, F Delmotte"
+   "authors_all": "M Paineau, A Minio, P Mestre, F Fabre, ID Mazet, C Couture, F Legeai, T Dumartinet, D Cantu, F Delmotte",
+   "cantu_first_or_last": false
   },
   {
    "title": "Multigenic resistance to Xylella fastidiosa in wild grapes (Vitis sps.) and its implications within a changing climate",
@@ -1027,7 +1080,8 @@
    ],
    "citations": 51,
    "link": "https://doi.org/10.1038/s42003-023-04938-4",
-   "authors_all": "A Morales-Cruz, J Aguirre-Liguori, M Massonnet, A Minio, M Zaccheo, N Cochetel, A Walker, S Riaz, Y Zhou, D Cantu, BS Gaut"
+   "authors_all": "A Morales-Cruz, J Aguirre-Liguori, M Massonnet, A Minio, M Zaccheo, N Cochetel, A Walker, S Riaz, Y Zhou, D Cantu, BS Gaut",
+   "cantu_first_or_last": false
   },
   {
    "title": "Priming grapevine with lipopolysaccharide confers systemic resistance to Pierce's disease and identifies a peroxidase linked to defense priming",
@@ -1045,7 +1099,8 @@
    ],
    "citations": 31,
    "link": "https://doi.org/10.1111/nph.18945",
-   "authors_all": "C Castro, M Massonnet, N Her, B DiSalvo, B Jablonska, DR Jeske, D Cantu, MC Roper"
+   "authors_all": "C Castro, M Massonnet, N Her, B DiSalvo, B Jablonska, DR Jeske, D Cantu, MC Roper",
+   "cantu_first_or_last": false
   },
   {
    "title": "Insights into the domestication of avocado and potential genetic contributors to heterodichogamy",
@@ -1063,7 +1118,8 @@
    ],
    "citations": 42,
    "link": "https://doi.org/10.1093/g3journal/jkac323",
-   "authors_all": "E Solares, A Morales-Cruz, RF Balderas, E Focht, VETM Ashworth, S Wyant, A Minio, D Cantu, ML Arpaia, BS Gaut"
+   "authors_all": "E Solares, A Morales-Cruz, RF Balderas, E Focht, VETM Ashworth, S Wyant, A Minio, D Cantu, ML Arpaia, BS Gaut",
+   "cantu_first_or_last": false
   },
   {
    "title": "Botrytis cinerea infection accelerates ripening and cell wall disassembly to promote disease in tomato fruit",
@@ -1085,7 +1141,8 @@
    ],
    "citations": 83,
    "link": "https://doi.org/10.1093/plphys/kiac408",
-   "authors_all": "CJ Silva, JA Adaskaveg, SD Mesquida-Pesci, IB Ortega-Salazar, S Pattathil, L Zhang, MG Hahn, JAL van Kan, D Cantu, ALT Powell, B Blanco-Ulate"
+   "authors_all": "CJ Silva, JA Adaskaveg, SD Mesquida-Pesci, IB Ortega-Salazar, S Pattathil, L Zhang, MG Hahn, JAL van Kan, D Cantu, ALT Powell, B Blanco-Ulate",
+   "cantu_first_or_last": false
   },
   {
    "title": "The grape powdery mildew resistance loci Ren2, Ren3, Ren4D, Ren4U, Run1, Run1. 2b, Run2. 1, and Run2. 2 activate different transcriptional responses to Erysiphe necator",
@@ -1103,7 +1160,8 @@
    ],
    "citations": 23,
    "link": "https://doi.org/10.1101/2022.11.07.515491",
-   "authors_all": "M Massonnet, S Riaz, D Pap, R Figueroa-Balderas, MA Walker, D Cantu"
+   "authors_all": "M Massonnet, S Riaz, D Pap, R Figueroa-Balderas, MA Walker, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Recent Advances on Grapevine-Microbe Interactions: From Signal Perception to Resistance Response, Volume II",
@@ -1121,7 +1179,8 @@
    ],
    "citations": 0,
    "link": "https://doi.org/10.3389/fpls.2022.1069886",
-   "authors_all": "M Perazzolli, A Aziz, D Gramaje, AM Fortes, D Cantu"
+   "authors_all": "M Perazzolli, A Aziz, D Gramaje, AM Fortes, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "HiFi chromosome-scale diploid assemblies of the grape rootstocks 110R, Kober 5BB, and 101-14 Mgt",
@@ -1139,7 +1198,8 @@
    ],
    "citations": 31,
    "link": "https://doi.org/10.1038/s41597-022-01753-0",
-   "authors_all": "A Minio, N Cochetel, M Massonnet, R Figueroa-Balderas, D Cantu"
+   "authors_all": "A Minio, N Cochetel, M Massonnet, R Figueroa-Balderas, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Assembly of complete diploid phased chromosomes from draft genome sequences",
@@ -1157,7 +1217,8 @@
    ],
    "citations": 51,
    "link": "https://doi.org/10.1093/g3journal/jkac143",
-   "authors_all": "A Minio, N Cochetel, AM Vondras, M Massonnet, D Cantu"
+   "authors_all": "A Minio, N Cochetel, AM Vondras, M Massonnet, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Haplotype-resolved powdery mildew resistance loci reveal the impact of heterozygous structural variation on NLR genes in Muscadinia rotundifolia",
@@ -1177,7 +1238,8 @@
    ],
    "citations": 16,
    "link": "https://doi.org/10.1093/g3journal/jkac148",
-   "authors_all": "M Massonnet, AM Vondras, N Cochetel, S Riaz, D Pap, A Minio, R Figueroa-Balderas, MA Walker, D Cantu"
+   "authors_all": "M Massonnet, AM Vondras, N Cochetel, S Riaz, D Pap, A Minio, R Figueroa-Balderas, MA Walker, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Glutathione S-transferase: a candidate gene for berry color in muscadine grapes (Vitis rotundifolia)",
@@ -1197,7 +1259,8 @@
    ],
    "citations": 7,
    "link": "https://doi.org/10.1093/g3journal/jkac060",
-   "authors_all": "A Varanasi, M Worthington, L Nelson, A Brown, TM Chizk, R Threlfall, L Howard, P Conner, R Figueroa-Balderas, M Massonnet, D Cantu, JR Clark"
+   "authors_all": "A Varanasi, M Worthington, L Nelson, A Brown, TM Chizk, R Threlfall, L Howard, P Conner, R Figueroa-Balderas, M Massonnet, D Cantu, JR Clark",
+   "cantu_first_or_last": false
   },
   {
    "title": "The hidden world within plants: metatranscriptomics unveils the complexity of wood microbiomes",
@@ -1217,7 +1280,8 @@
    ],
    "citations": 70,
    "link": "https://doi.org/10.1093/jxb/erac032",
-   "authors_all": "L Nerva, JF Garcia, F Favaretto, G Giudice, L Moffa, M Sandrini, D Cantu, A Zanzotto, M Gardiman, R Velasco, G Gambino, W Chitarra"
+   "authors_all": "L Nerva, JF Garcia, F Favaretto, G Giudice, L Moffa, M Sandrini, D Cantu, A Zanzotto, M Gardiman, R Velasco, G Gambino, W Chitarra",
+   "cantu_first_or_last": false
   },
   {
    "title": "‘Nebbiolo’genome assembly allows surveying the occurrence and functional implications of genomic structural variations in grapevines (Vitis vinifera L.)",
@@ -1235,7 +1299,8 @@
    ],
    "citations": 28,
    "link": "https://doi.org/10.1186/s12864-022-08389-9",
-   "authors_all": "S Maestri, G Gambino, G Lopatriello, A Minio, I Perrone, E Cosentino, B Giovannone, L Marcolungo, M Alfano, S Rombauts, D Cantu, M Rossato, M Delledonne, L Calderón"
+   "authors_all": "S Maestri, G Gambino, G Lopatriello, A Minio, I Perrone, E Cosentino, B Giovannone, L Marcolungo, M Alfano, S Rombauts, D Cantu, M Rossato, M Delledonne, L Calderón",
+   "cantu_first_or_last": false
   },
   {
    "title": "Direct regulation of shikimate, early phenylpropanoid and stilbenoid pathways by Subgroup 2 R2R3‐MYBs in grapevine",
@@ -1253,7 +1318,8 @@
    ],
    "citations": 66,
    "link": "https://doi.org/10.1111/tpj.15686",
-   "authors_all": "L Orduña, M Li, D Navarro‐Payá, C Zhang, A Santiago, P Romero, Ž Ramšak, G Magon, J Höll, P Merz, K Gruden, A Vannozzi, D Cantu, J Bogs, DCJ Wong, SC Huang, JT Matus"
+   "authors_all": "L Orduña, M Li, D Navarro‐Payá, C Zhang, A Santiago, P Romero, Ž Ramšak, G Magon, J Höll, P Merz, K Gruden, A Vannozzi, D Cantu, J Bogs, DCJ Wong, SC Huang, JT Matus",
+   "cantu_first_or_last": false
   },
   {
    "title": "Introgression among North American wild grapes (Vitis) fuels biotic and abiotic adaptation",
@@ -1271,7 +1337,8 @@
    ],
    "citations": 83,
    "link": "https://doi.org/10.1186/s13059-021-02467-z",
-   "authors_all": "A Morales-Cruz, JA Aguirre-Liguori, Y Zhou, A Minio, S Riaz, AM Walker, D Cantu, BS Gaut"
+   "authors_all": "A Morales-Cruz, JA Aguirre-Liguori, Y Zhou, A Minio, S Riaz, AM Walker, D Cantu, BS Gaut",
+   "cantu_first_or_last": false
   },
   {
    "title": "Rootstock influences the effect of grapevine leafroll‐associated viruses on berry development and metabolism via abscisic acid signalling",
@@ -1291,7 +1358,8 @@
    ],
    "citations": 26,
    "link": "https://doi.org/10.1111/mpp.13077",
-   "authors_all": "AM Vondras, L Lerno, M Massonnet, A Minio, A Rowhani, D Liang, J Garcia, D Quiroz, R Figueroa‐Balderas, DA Golino, SE Ebeler, M Al Rwahnih, D Cantu"
+   "authors_all": "AM Vondras, L Lerno, M Massonnet, A Minio, A Rowhani, D Liang, J Garcia, D Quiroz, R Figueroa‐Balderas, DA Golino, SE Ebeler, M Al Rwahnih, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Transcriptomics provides a genetic signature of vineyard site and offers insight into vintage-independent inoculated fermentation outcomes",
@@ -1309,7 +1377,8 @@
    ],
    "citations": 15,
    "link": "https://doi.org/10.1128/msystems.00033-21",
-   "authors_all": "T Reiter, R Montpetit, S Byer, I Frias, E Leon, R Viano, M Mcloughlin, T Halligan, D Hernandez, R Figueroa-Balderas, D Cantu, K Steenwerth, R Runnebaum, B Montpetit"
+   "authors_all": "T Reiter, R Montpetit, S Byer, I Frias, E Leon, R Viano, M Mcloughlin, T Halligan, D Hernandez, R Figueroa-Balderas, D Cantu, K Steenwerth, R Runnebaum, B Montpetit",
+   "cantu_first_or_last": false
   },
   {
    "title": "Sources and Assembly of Microbial Communities in Vineyards as a Functional Component of Winegrowing",
@@ -1329,7 +1398,8 @@
    ],
    "citations": 143,
    "link": "https://doi.org/10.3389/fmicb.2021.673810",
-   "authors_all": "RG Griggs, KL Steenwerth, DA Mills, D Cantu, NA Bokulich"
+   "authors_all": "RG Griggs, KL Steenwerth, DA Mills, D Cantu, NA Bokulich",
+   "cantu_first_or_last": false
   },
   {
    "title": "Multiple independent recombinations led to hermaphroditism in grapevine",
@@ -1347,7 +1417,8 @@
    ],
    "citations": 68,
    "link": "https://doi.org/10.1073/pnas.2023548118",
-   "authors_all": "C Zou, M Massonnet, A Minio, S Patel, V Llaca, A Karn, F Gouker, L Cadle-Davidson, B Reisch, A Fennell, D Cantu, Q Sun, JP Londo"
+   "authors_all": "C Zou, M Massonnet, A Minio, S Patel, V Llaca, A Karn, F Gouker, L Cadle-Davidson, B Reisch, A Fennell, D Cantu, Q Sun, JP Londo",
+   "cantu_first_or_last": false
   },
   {
    "title": "Phylogenomics of plant-associated Botryosphaeriaceae species",
@@ -1367,7 +1438,8 @@
    ],
    "citations": 101,
    "link": "https://doi.org/10.3389/fmicb.2021.652802",
-   "authors_all": "JF Garcia, DP Lawrence, A Morales-Cruz, R Travadon, A Minio, R Hernandez-Martinez, PE Rolshausen, K Baumgartner, D Cantu"
+   "authors_all": "JF Garcia, DP Lawrence, A Morales-Cruz, R Travadon, A Minio, R Hernandez-Martinez, PE Rolshausen, K Baumgartner, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Fungal and bacterial communities of ‘Pinot noir’must: effects of vintage, growing region, climate, and basic must chemistry",
@@ -1385,7 +1457,8 @@
    ],
    "citations": 27,
    "link": "https://doi.org/10.7717/peerj.10836",
-   "authors_all": "KL Steenwerth, I Morelan, R Stahel, R Figueroa-Balderas, D Cantu, J Lee, RC Runnebaum, AT Poret-Peterson"
+   "authors_all": "KL Steenwerth, I Morelan, R Stahel, R Figueroa-Balderas, D Cantu, J Lee, RC Runnebaum, AT Poret-Peterson",
+   "cantu_first_or_last": false
   },
   {
    "title": "Xylella fastidiosa causes transcriptional shifts that precede tylose formation and starch depletion in xylem",
@@ -1403,7 +1476,8 @@
    ],
    "citations": 50,
    "link": "https://doi.org/10.1111/mpp.13016",
-   "authors_all": "B Ingel, C Reyes, M Massonnet, B Boudreau, Y Sun, Q Sun, AJ McElrone, D Cantu, MC Roper"
+   "authors_all": "B Ingel, C Reyes, M Massonnet, B Boudreau, Y Sun, Q Sun, AJ McElrone, D Cantu, MC Roper",
+   "cantu_first_or_last": false
   },
   {
    "title": "Diploid chromosome-scale assembly of the Muscadinia rotundifolia genome supports chromosome fusion and disease resistance gene expansion during Vitis and Muscadinia divergence",
@@ -1423,7 +1497,8 @@
    ],
    "citations": 73,
    "link": "https://doi.org/10.1093/g3journal/jkab033",
-   "authors_all": "N Cochetel, A Minio, M Massonnet, AM Vondras, R Figueroa-Balderas, D Cantu"
+   "authors_all": "N Cochetel, A Minio, M Massonnet, AM Vondras, R Figueroa-Balderas, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Biocontrol Potential of Grapevine Endophytic and Rhizospheric Fungi Against Trunk Pathogens",
@@ -1441,7 +1516,8 @@
    ],
    "citations": 105,
    "link": "https://doi.org/10.3389/fmicb.2020.614620",
-   "authors_all": "I Silva-Valderrama, D Toapanta, MDLA Miccono, M Lolas, GA Díaz, D Cantu, A Castro"
+   "authors_all": "I Silva-Valderrama, D Toapanta, MDLA Miccono, M Lolas, GA Díaz, D Cantu, A Castro",
+   "cantu_first_or_last": false
   },
   {
    "title": "Molecular memory of Flavescence dorée phytoplasma in recovering grapevines",
@@ -1459,7 +1535,8 @@
    ],
    "citations": 37,
    "link": "https://doi.org/10.1038/s41438-020-00348-3",
-   "authors_all": "C Pagliarani, G Gambino, A Ferrandino, W Chitarra, U Vrhovsek, D Cantu, S Palmano, C Marzachì, A Schubert"
+   "authors_all": "C Pagliarani, G Gambino, A Ferrandino, W Chitarra, U Vrhovsek, D Cantu, S Palmano, C Marzachì, A Schubert",
+   "cantu_first_or_last": false
   },
   {
    "title": "Genomic structural variation in Nebbiolo grapevines at the individual, clonal and cultivar levels",
@@ -1477,7 +1554,8 @@
    ],
    "citations": 1,
    "link": "https://doi.org/10.1101/2020.10.27.357046",
-   "authors_all": "S Maestri, G Gambino, A Minio, I Perrone, E Cosentino, B Giovannone, G Lopatriello, L Marcolungo, D Cantu, M Rossato, M Delledonne, L Calderón"
+   "authors_all": "S Maestri, G Gambino, A Minio, I Perrone, E Cosentino, B Giovannone, G Lopatriello, L Marcolungo, D Cantu, M Rossato, M Delledonne, L Calderón",
+   "cantu_first_or_last": false
   },
   {
    "title": "Sensory, physicochemical and volatile compound analysis of short and long shelf-life melon (Cucumis melo L.) genotypes at harvest and after postharvest storage",
@@ -1495,7 +1573,8 @@
    ],
    "citations": 78,
    "link": "https://doi.org/10.1016/j.fochx.2020.100107",
-   "authors_all": "M Farcuh, B Copes, G Le-Navenec, J Marroquin, D Cantu, KJ Bradford, JX Guinard, A Van Deynze"
+   "authors_all": "M Farcuh, B Copes, G Le-Navenec, J Marroquin, D Cantu, KJ Bradford, JX Guinard, A Van Deynze",
+   "cantu_first_or_last": false
   },
   {
    "title": "Recent Advances on Grapevine-Microbe Interactions: From Signal Perception to Resistance Response",
@@ -1513,7 +1592,8 @@
    ],
    "citations": 8,
    "link": "https://doi.org/10.3389/fpls.2020.01164",
-   "authors_all": "A Aziz, M Perazzolli, D Gramaje, EM Zyprian, D Cantu"
+   "authors_all": "A Aziz, M Perazzolli, D Gramaje, EM Zyprian, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Independent Whole-Genome Duplications Define the Architecture of the Genomes of the Devastating West African Cacao Black Pod Pathogen Phytophthora megakarya and …",
@@ -1533,7 +1613,8 @@
    ],
    "citations": 33,
    "link": "https://doi.org/10.1534/g3.120.401014",
-   "authors_all": "A Morales-Cruz, SS Ali, A Minio, R Figueroa-Balderas, JF García, T Kasuga, AS Puig, JP Marelli, BA Bailey, D Cantu"
+   "authors_all": "A Morales-Cruz, SS Ali, A Minio, R Figueroa-Balderas, JF García, T Kasuga, AS Puig, JP Marelli, BA Bailey, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "The genetic basis of sex determination in grapes",
@@ -1551,7 +1632,8 @@
    ],
    "citations": 229,
    "link": "https://doi.org/10.1038/s41467-020-16700-z",
-   "authors_all": "M Massonnet, N Cochetel, A Minio, AM Vondras, J Lin, A Muyle, JF Garcia, Y Zhou, M Delledonne, S Riaz, R Figueroa-Balderas, BS Gaut, D Cantu"
+   "authors_all": "M Massonnet, N Cochetel, A Minio, AM Vondras, J Lin, A Muyle, JF Garcia, Y Zhou, M Delledonne, S Riaz, R Figueroa-Balderas, BS Gaut, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Texture diversity in melon (Cucumis melo L.): Sensory and physical assessments",
@@ -1569,7 +1651,8 @@
    ],
    "citations": 92,
    "link": "https://doi.org/10.1016/j.postharvbio.2019.111024",
-   "authors_all": "M Farcuh, B Copes, G Le-Navenec, J Marroquin, T Jaunet, C Chi-Ham, D Cantu, KJ Bradford, A Van Deynze"
+   "authors_all": "M Farcuh, B Copes, G Le-Navenec, J Marroquin, T Jaunet, C Chi-Ham, D Cantu, KJ Bradford, A Van Deynze",
+   "cantu_first_or_last": false
   },
   {
    "title": "The genomic diversification of grapevine clones",
@@ -1587,7 +1670,8 @@
    ],
    "citations": 124,
    "link": "https://doi.org/10.1186/s12864-019-6211-2",
-   "authors_all": "AM Vondras, A Minio, B Blanco-Ulate, R Figueroa-Balderas, MA Penn, Y Zhou, D Seymour, Z Ye, D Liang, LK Espinoza, MM Anderson, MA Walker, B Gaut, D Cantu"
+   "authors_all": "AM Vondras, A Minio, B Blanco-Ulate, R Figueroa-Balderas, MA Penn, Y Zhou, D Seymour, Z Ye, D Liang, LK Espinoza, MM Anderson, MA Walker, B Gaut, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Strategies for Sequencing and Assembling Grapevine Genomes",
@@ -1607,7 +1691,8 @@
    ],
    "citations": 6,
    "link": "https://doi.org/10.1007/978-3-030-18601-2_5",
-   "authors_all": "R Figueroa-Balderas, A Minio, A Morales-Cruz, AM Vondras, D Cantu"
+   "authors_all": "R Figueroa-Balderas, A Minio, A Morales-Cruz, AM Vondras, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Grape Transcriptomics and Viticulture",
@@ -1627,7 +1712,8 @@
    ],
    "citations": 2,
    "link": "https://doi.org/10.1007/978-3-030-18601-2_13",
-   "authors_all": "M Massonnet, M Fasoli, AM Vondras, S Zenoni, SD Santo, A Vannozzi, SD Castellarin, M Pezzotti, D Cantu"
+   "authors_all": "M Massonnet, M Fasoli, AM Vondras, S Zenoni, SD Santo, A Vannozzi, SD Castellarin, M Pezzotti, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "The Grape Genome",
@@ -1647,7 +1733,8 @@
    ],
    "citations": 47,
    "link": "https://doi.org/10.1007/978-3-030-18601-2",
-   "authors_all": "D Cantu, MA Walker"
+   "authors_all": "D Cantu, MA Walker",
+   "cantu_first_or_last": true
   },
   {
    "title": "The genetic basis of grape and wine aroma",
@@ -1667,7 +1754,8 @@
    ],
    "citations": 226,
    "link": "https://doi.org/10.1038/s41438-019-0163-1",
-   "authors_all": "J Lin, M Massonnet, D Cantu"
+   "authors_all": "J Lin, M Massonnet, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "The population genetics of structural variants in grapevine domestication",
@@ -1687,7 +1775,8 @@
    ],
    "citations": 354,
    "link": "https://doi.org/10.1038/s41477-019-0507-8",
-   "authors_all": "Y Zhou, A Minio, M Massonnet, E Solares, Y Lv, T Beridze, D Cantu, BS Gaut"
+   "authors_all": "Y Zhou, A Minio, M Massonnet, E Solares, Y Lv, T Beridze, D Cantu, BS Gaut",
+   "cantu_first_or_last": false
   },
   {
    "title": "Diploid Genome Assembly of the Wine Grape Carménère",
@@ -1705,7 +1794,8 @@
    ],
    "citations": 106,
    "link": "https://doi.org/10.1534/g3.119.400030",
-   "authors_all": "A Minio, M Massonnet, R Figueroa-Balderas, A Castro, D Cantu"
+   "authors_all": "A Minio, M Massonnet, R Figueroa-Balderas, A Castro, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Iso-Seq allows genome-independent transcriptome profiling of grape berry development",
@@ -1725,7 +1815,8 @@
    ],
    "citations": 107,
    "link": "https://doi.org/10.1534/g3.118.201008",
-   "authors_all": "A Minio, M Massonnet, R Figueroa-Balderas, AM Vondras, B Blanco-Ulate, D Cantu"
+   "authors_all": "A Minio, M Massonnet, R Figueroa-Balderas, AM Vondras, B Blanco-Ulate, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Profiling grapevine trunk pathogens in planta: A case for community-targeted DNA metabarcoding",
@@ -1743,7 +1834,8 @@
    ],
    "citations": 46,
    "link": "https://doi.org/10.1186/s12866-018-1343-0",
-   "authors_all": "A Morales-Cruz, R Figueroa-Balderas, JF García, E Tran, PE Rolshausen, K Baumgartner, D Cantu"
+   "authors_all": "A Morales-Cruz, R Figueroa-Balderas, JF García, E Tran, PE Rolshausen, K Baumgartner, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Whole-Genome Resequencing and Pan-Transcriptome Reconstruction Highlight the Impact of Genomic Structural Variation on Secondary Metabolite Gene Clusters in the Grapevine Esca …",
@@ -1763,7 +1855,8 @@
    ],
    "citations": 45,
    "link": "https://doi.org/10.3389/fmicb.2018.01784",
-   "authors_all": "M Massonnet, A Morales-Cruz, A Minio, R Figueroa-Balderas, DP Lawrence, R Travadon, PE Rolshausen, K Baumgartner, D Cantu"
+   "authors_all": "M Massonnet, A Morales-Cruz, A Minio, R Figueroa-Balderas, DP Lawrence, R Travadon, PE Rolshausen, K Baumgartner, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "PGR: Phenotypic and Genomic Diversity of North American Vitis",
@@ -1781,7 +1874,8 @@
    ],
    "citations": 0,
    "link": "",
-   "authors_all": "BS Gaut, MA Walker, D Cantu"
+   "authors_all": "BS Gaut, MA Walker, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Exogenous abscisic acid promotes anthocyanin biosynthesis and increased expression of flavonoid synthesis genes in Vitis vinifera x Vitis labrusca table grapes in a subtropical …",
@@ -1799,7 +1893,8 @@
    ],
    "citations": 133,
    "link": "https://doi.org/10.3389/fpls.2018.00323",
-   "authors_all": "R Koyama, SR Roberto, RT de Souza, WFS Borges, M Anderson, AL Waterhouse, D Cantu, MW Fidelibus, B Blanco-Ulate"
+   "authors_all": "R Koyama, SR Roberto, RT de Souza, WFS Borges, M Anderson, AL Waterhouse, D Cantu, MW Fidelibus, B Blanco-Ulate",
+   "cantu_first_or_last": false
   },
   {
    "title": "Lipopolysaccharide O-antigen delays plant innate immune recognition of Xylella fastidiosa",
@@ -1817,7 +1912,8 @@
    ],
    "citations": 152,
    "link": "https://doi.org/10.1038/s41467-018-02861-5",
-   "authors_all": "JN Rapicavoli, B Blanco-Ulate, A Muszyński, R Figueroa-Balderas, A Morales-Cruz, P Azadi, JM Dobruchowska, C Castro, D Cantu, MC Roper"
+   "authors_all": "JN Rapicavoli, B Blanco-Ulate, A Muszyński, R Figueroa-Balderas, A Morales-Cruz, P Azadi, JM Dobruchowska, C Castro, D Cantu, MC Roper",
+   "cantu_first_or_last": false
   },
   {
    "title": "Molecular Profiling of Pierce’s Disease Outlines the Response Circuitry of Vitis vinifera to Xylella fastidiosa Infection",
@@ -1835,7 +1931,8 @@
    ],
    "citations": 64,
    "link": "https://doi.org/10.3389/fpls.2018.00771",
-   "authors_all": "PA Zaini, R Nascimento, H Gouran, D Cantu, S Chakraborty, M Phu, LR Goulart, AM Dandekar"
+   "authors_all": "PA Zaini, R Nascimento, H Gouran, D Cantu, S Chakraborty, M Phu, LR Goulart, AM Dandekar",
+   "cantu_first_or_last": false
   },
   {
    "title": "Condition‐dependent co‐regulation of genomic clusters of virulence factors in the grapevine trunk pathogen Neofusicoccum parvum",
@@ -1855,7 +1952,8 @@
    ],
    "citations": 76,
    "link": "https://doi.org/10.1111/mpp.12491",
-   "authors_all": "M Massonnet, A Morales‐Cruz, R Figueroa‐Balderas, DP Lawrence, K Baumgartner, D Cantu"
+   "authors_all": "M Massonnet, A Morales‐Cruz, R Figueroa‐Balderas, DP Lawrence, K Baumgartner, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Evolutionary genomics of grape (Vitis vinifera ssp. vinifera) domestication",
@@ -1875,7 +1973,8 @@
    ],
    "citations": 364,
    "link": "https://doi.org/10.1073/pnas.1709257114",
-   "authors_all": "Y Zhou, M Massonnet, JS Sanjak, D Cantu, BS Gaut"
+   "authors_all": "Y Zhou, M Massonnet, JS Sanjak, D Cantu, BS Gaut",
+   "cantu_first_or_last": false
   },
   {
    "title": "Xylella fastidiosa: An examination of a re‐emerging plant pathogen",
@@ -1895,7 +1994,8 @@
    ],
    "citations": 241,
    "link": "https://doi.org/10.1111/mpp.12585",
-   "authors_all": "J Rapicavoli, B Ingel, B Blanco‐Ulate, D Cantu, C Roper"
+   "authors_all": "J Rapicavoli, B Ingel, B Blanco‐Ulate, D Cantu, C Roper",
+   "cantu_first_or_last": false
   },
   {
    "title": "Neofusicoccum parvum colonization of the grapevine woody stem triggers asynchronous host responses at the site of infection and in the leaves",
@@ -1913,7 +2013,8 @@
    ],
    "citations": 72,
    "link": "https://doi.org/10.3389/fpls.2017.01117",
-   "authors_all": "M Massonnet, R Figueroa-Balderas, ERA Galarneau, S Miki, DP Lawrence, Q Sun, CM Wallis, K Baumgartner, D Cantu"
+   "authors_all": "M Massonnet, R Figueroa-Balderas, ERA Galarneau, S Miki, DP Lawrence, Q Sun, CM Wallis, K Baumgartner, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "How Single Molecule Real-Time Sequencing and Haplotype Phasing Have Enabled Reference-Grade Diploid Genome Assembly of Wine Grapes",
@@ -1933,7 +2034,8 @@
    ],
    "citations": 62,
    "link": "https://doi.org/10.3389/fpls.2017.00826",
-   "authors_all": "A Minio, J Lin, BS Gaut, D Cantu"
+   "authors_all": "A Minio, J Lin, BS Gaut, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Closed-reference metatranscriptomics enables in planta profiling of putative virulence activities in the grapevine trunk-disease complex",
@@ -1953,7 +2055,8 @@
    ],
    "citations": 56,
    "link": "https://doi.org/10.1111/mpp.12544",
-   "authors_all": "A Morales‐Cruz, G Allenbeck, R Figueroa‐Balderas, VE Ashworth, DP Lawrence, R Travadon, RJ Smith, K Baumgartner, PE Rolshausen, D Cantu"
+   "authors_all": "A Morales‐Cruz, G Allenbeck, R Figueroa‐Balderas, VE Ashworth, DP Lawrence, R Travadon, RJ Smith, K Baumgartner, PE Rolshausen, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Red blotch disease alters grape berry development and metabolism by interfering with the transcriptional and hormonal regulation of ripening",
@@ -1973,7 +2076,8 @@
    ],
    "citations": 160,
    "link": "https://doi.org/10.1093/jxb/erw506",
-   "authors_all": "B Blanco-Ulate, H Hopfer, R Figueroa-Balderas, Z Ye, RM Rivero, A Albacete, F Pérez-Alfocea, R Koyama, MM Anderson, RJ Smith, SE Ebeler, D Cantu"
+   "authors_all": "B Blanco-Ulate, H Hopfer, R Figueroa-Balderas, Z Ye, RM Rivero, A Albacete, F Pérez-Alfocea, R Koyama, MM Anderson, RJ Smith, SE Ebeler, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Phased Diploid Genome Assembly with Single Molecule Real-Time Sequencing",
@@ -1991,7 +2095,8 @@
    ],
    "citations": 0,
    "link": "https://doi.org/10.1038/nmeth.4035",
-   "authors_all": "CS Chin, P Peluso, FJ Sedlazeck, M Nattestad, GT Concepcion, A Clum, C Dunn, R O'Malley, R Figueroa-Balderas, A Morales-Cruz, GR Cramer, M Delledonne, C Luo, JR Ecker, D Cantu, DR Rank, MC Schatz"
+   "authors_all": "CS Chin, P Peluso, FJ Sedlazeck, M Nattestad, GT Concepcion, A Clum, C Dunn, R O'Malley, R Figueroa-Balderas, A Morales-Cruz, GR Cramer, M Delledonne, C Luo, JR Ecker, D Cantu, DR Rank, MC Schatz",
+   "cantu_first_or_last": false
   },
   {
    "title": "A Conserved Puccinia striiformis Protein Interacts with Wheat NPR1 and Reduces Induction of Pathogenesis-Related Genes in Response to Pathogens",
@@ -2009,7 +2114,8 @@
    ],
    "citations": 93,
    "link": "https://doi.org/10.1094/mpmi-10-16-0207-r",
-   "authors_all": "X Wang, B Yang, K Li, Z Kang, D Cantu, J Dubcovsky"
+   "authors_all": "X Wang, B Yang, K Li, Z Kang, D Cantu, J Dubcovsky",
+   "cantu_first_or_last": false
   },
   {
    "title": "Towards an open grapevine information system",
@@ -2027,7 +2133,8 @@
    ],
    "citations": 60,
    "link": "https://doi.org/10.1038/hortres.2016.56",
-   "authors_all": "AF Adam-Blondon, M Alaux, C Pommier, D Cantu, ZM Cheng, G Cramer, C Davies, S Delrot, L Deluc, G Di Gaspero, J Grimplet, A Fennell, J Londo, P Kersey, F Mattivi, S Naithani, P Neveu, M Nikolski, M Pezzotti, B Reisch, R Töpfer, M Vivier, D Ware, H Quesneville"
+   "authors_all": "AF Adam-Blondon, M Alaux, C Pommier, D Cantu, ZM Cheng, G Cramer, C Davies, S Delrot, L Deluc, G Di Gaspero, J Grimplet, A Fennell, J Londo, P Kersey, F Mattivi, S Naithani, P Neveu, M Nikolski, M Pezzotti, B Reisch, R Töpfer, M Vivier, D Ware, H Quesneville",
+   "cantu_first_or_last": false
   },
   {
    "title": "Vineyard soil bacterial diversity and composition revealed by 16S rRNA genes: Differentiation by vineyard management",
@@ -2045,7 +2152,8 @@
    ],
    "citations": 192,
    "link": "https://doi.org/10.1016/j.soilbio.2016.09.007",
-   "authors_all": "KN Burns, NA Bokulich, D Cantu, RF Greenhut, DA Kluepfel, AT O'Geen, SL Strauss, KL Steenwerth"
+   "authors_all": "KN Burns, NA Bokulich, D Cantu, RF Greenhut, DA Kluepfel, AT O'Geen, SL Strauss, KL Steenwerth",
+   "cantu_first_or_last": false
   },
   {
    "title": "Phased Diploid Genome Assembly with Single Molecule Real-Time Sequencing",
@@ -2063,7 +2171,8 @@
    ],
    "citations": 2169,
    "link": "https://doi.org/10.1038/nmeth.4035",
-   "authors_all": "CS Chin, P Peluso, FJ Sedlazeck, M Nattestad, GT Concepcion, A Clum, C Dunn, R O'Malley, R Figueroa-Balderas, A Morales-Cruz, GR Cramer, M Delledonne, C Luo, JR Ecker, D Cantu, DR Rank, MC Schatz"
+   "authors_all": "CS Chin, P Peluso, FJ Sedlazeck, M Nattestad, GT Concepcion, A Clum, C Dunn, R O'Malley, R Figueroa-Balderas, A Morales-Cruz, GR Cramer, M Delledonne, C Luo, JR Ecker, D Cantu, DR Rank, MC Schatz",
+   "cantu_first_or_last": false
   },
   {
    "title": "Identification of two novel powdery mildew resistance loci, Ren6 and Ren7, from the wild Chinese grape species Vitis piasezkii",
@@ -2081,7 +2190,8 @@
    ],
    "citations": 137,
    "link": "https://doi.org/10.1186/s12870-016-0855-8",
-   "authors_all": "D Pap, S Riaz, IB Dry, A Jermakow, AC Tenscher, D Cantu, R Oláh, MA Walker"
+   "authors_all": "D Pap, S Riaz, IB Dry, A Jermakow, AC Tenscher, D Cantu, R Oláh, MA Walker",
+   "cantu_first_or_last": false
   },
   {
    "title": "Problematic Crops: 1. Grape: To Long Life and Good Health: Untangling the Complexity of Grape Diseases to Develop Pathogen‐Resistant Varieties",
@@ -2101,7 +2211,8 @@
    ],
    "citations": 5,
    "link": "https://doi.org/10.1002/9781118867716.ch10",
-   "authors_all": "D Cantu, MC Roper, ALT Powell, JM Labavitch"
+   "authors_all": "D Cantu, MC Roper, ALT Powell, JM Labavitch",
+   "cantu_first_or_last": true
   },
   {
    "title": "Ripening of Tomato Fruit and Susceptibility to Botrytis cinerea",
@@ -2123,7 +2234,8 @@
    ],
    "citations": 40,
    "link": "https://doi.org/10.1007/978-3-319-23371-0_19",
-   "authors_all": "B Blanco-Ulate, E Vincenti, D Cantu, ALT Powell"
+   "authors_all": "B Blanco-Ulate, E Vincenti, D Cantu, ALT Powell",
+   "cantu_first_or_last": false
   },
   {
    "title": "Hitting the Wall: Plant Cell Walls During Botrytis cinerea Infections",
@@ -2143,7 +2255,8 @@
    ],
    "citations": 40,
    "link": "https://doi.org/10.1007/978-3-319-23371-0_18",
-   "authors_all": "B Blanco-Ulate, JM Labavitch, E Vincenti, ALT Powell, D Cantu"
+   "authors_all": "B Blanco-Ulate, JM Labavitch, E Vincenti, ALT Powell, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "A new polymorphism on chromosome 6 associated with bolting tendency in sugar beet",
@@ -2161,7 +2274,8 @@
    ],
    "citations": 24,
    "link": "https://doi.org/10.1186/s12863-015-0300-2",
-   "authors_all": "C Broccanello, P Stevanato, F Biscarini, D Cantu, M Saccomani"
+   "authors_all": "C Broccanello, P Stevanato, F Biscarini, D Cantu, M Saccomani",
+   "cantu_first_or_last": false
   },
   {
    "title": "Developmental and metabolic plasticity of white-skinned grape berries in response to Botrytis cinerea during noble rot",
@@ -2179,7 +2293,8 @@
    ],
    "citations": 169,
    "link": "https://doi.org/10.1104/pp.15.00852",
-   "authors_all": "B Blanco-Ulate, KC Amrine, TS Collins, RM Rivero, AR Vicente, A Morales-Cruz, CL Doyle, Z Ye, G Allen, H Heymann, SE Ebeler, D Cantu"
+   "authors_all": "B Blanco-Ulate, KC Amrine, TS Collins, RM Rivero, AR Vicente, A Morales-Cruz, CL Doyle, Z Ye, G Allen, H Heymann, SE Ebeler, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Vineyard soil bacterial diversity and composition revealed by 16S rRNA genes: differentiation by geographic features",
@@ -2197,7 +2312,8 @@
    ],
    "citations": 217,
    "link": "https://doi.org/10.1016/j.soilbio.2015.09.002",
-   "authors_all": "KN Burns, DA Kluepfel, SL Strauss, NA Bokulich, D Cantu, KL Steenwerth"
+   "authors_all": "KN Burns, DA Kluepfel, SL Strauss, NA Bokulich, D Cantu, KL Steenwerth",
+   "cantu_first_or_last": false
   },
   {
    "title": "Distinctive expansion of gene families associated with plant cell wall degradation, secondary metabolism, and nutrient uptake in the genomes of grapevine trunk pathogens",
@@ -2217,7 +2333,8 @@
    ],
    "citations": 214,
    "link": "https://doi.org/10.1186/s12864-015-1624-z",
-   "authors_all": "A Morales-Cruz, KCH Amrine, B Blanco-Ulate, DP Lawrence, R Travadon, PE Rolshausen, K Baumgartner, D Cantu"
+   "authors_all": "A Morales-Cruz, KCH Amrine, B Blanco-Ulate, DP Lawrence, R Travadon, PE Rolshausen, K Baumgartner, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Wheat stripe rust resistance protein WKS1 reduces the ability of the thylakoid-associated ascorbate peroxidase to detoxify reactive oxygen species",
@@ -2235,7 +2352,8 @@
    ],
    "citations": 181,
    "link": "https://doi.org/10.1105/tpc.114.134296",
-   "authors_all": "JY Gou, K Li, K Wu, X Wang, H Lin, D Cantu, C Uauy, A Dobon-Alonso, T Midorikawa, K Inoue, J Sánchez, D Fu, A Blechl, E Wallington, T Fahima, M Meeta, L Epstein, J Dubcovsky"
+   "authors_all": "JY Gou, K Li, K Wu, X Wang, H Lin, D Cantu, C Uauy, A Dobon-Alonso, T Midorikawa, K Inoue, J Sánchez, D Fu, A Blechl, E Wallington, T Fahima, M Meeta, L Epstein, J Dubcovsky",
+   "cantu_first_or_last": false
   },
   {
    "title": "Cell Wall Metabolism: the Yin and Yang of Fruit Postharvest Biology",
@@ -2255,7 +2373,8 @@
    ],
    "citations": 4,
    "link": "https://doi.org/10.17660/actahortic.2015.1079.1",
-   "authors_all": "JM Labavitch, ALT Powell, LC Greve, B Blanco-Ulate, D Cantu, AR Vicente"
+   "authors_all": "JM Labavitch, ALT Powell, LC Greve, B Blanco-Ulate, D Cantu, AR Vicente",
+   "cantu_first_or_last": false
   },
   {
    "title": "Discovery of Core Biotic Stress Responsive Genes in Arabidopsis by Weighted Gene Co-Expression Network Analysis",
@@ -2273,7 +2392,8 @@
    ],
    "citations": 116,
    "link": "https://doi.org/10.1371/journal.pone.0118731",
-   "authors_all": "KCH Amrine, B Blanco-Ulate, D Cantu"
+   "authors_all": "KCH Amrine, B Blanco-Ulate, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "A genome-wide association study of resistance to stripe rust (Puccinia striiformis f. sp. tritici) in a worldwide collection of hexaploid spring wheat (Triticum aestivum L.)",
@@ -2293,7 +2413,8 @@
    ],
    "citations": 393,
    "link": "https://doi.org/10.1534/g3.114.014563",
-   "authors_all": "M Maccaferri, J Zhang, P Bulli, Z Abate, S Chao, D Cantu, E Bossolini, X Chen, M Pumphrey, J Dubcovsky"
+   "authors_all": "M Maccaferri, J Zhang, P Bulli, Z Abate, S Chao, D Cantu, E Bossolini, X Chen, M Pumphrey, J Dubcovsky",
+   "cantu_first_or_last": false
   },
   {
    "title": "Comparative transcriptomics of Central Asian Vitis vinifera accessions reveals distinct defense strategies against powdery mildew",
@@ -2313,7 +2434,8 @@
    ],
    "citations": 77,
    "link": "https://doi.org/10.1038/hortres.2015.37",
-   "authors_all": "KCH Amrine, B Blanco-Ulate, S Riaz, D Pap, L Jones, R Figueroa-Balderas, MA Walker, D Cantu"
+   "authors_all": "KCH Amrine, B Blanco-Ulate, S Riaz, D Pap, L Jones, R Figueroa-Balderas, MA Walker, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Regulation of Zn and Fe transporters by the GPC1 gene during early wheat monocarpic senescence",
@@ -2331,7 +2453,8 @@
    ],
    "citations": 149,
    "link": "https://doi.org/10.1186/s12870-014-0368-2",
-   "authors_all": "S Pearce, F Tabbita, D Cantu, V Buffalo, R Avni, H Vazquez-Gross, R Zhao, CJ Conley, A Distelfeld, J Dubcovksy"
+   "authors_all": "S Pearce, F Tabbita, D Cantu, V Buffalo, R Avni, H Vazquez-Gross, R Zhao, CJ Conley, A Distelfeld, J Dubcovksy",
+   "cantu_first_or_last": false
   },
   {
    "title": "Adaptive genomic structural variation in the grape powdery mildew pathogen, Erysiphe necator",
@@ -2351,7 +2474,8 @@
    ],
    "citations": 244,
    "link": "https://doi.org/10.1186/1471-2164-15-1081",
-   "authors_all": "L Jones, S Riaz, A Morales-Cruz, KC Amrine, B McGuire, WD Gubler, MA Walker, D Cantu"
+   "authors_all": "L Jones, S Riaz, A Morales-Cruz, KC Amrine, B McGuire, WD Gubler, MA Walker, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "The grapevine gene nomenclature system",
@@ -2369,7 +2493,8 @@
    ],
    "citations": 112,
    "link": "https://doi.org/10.1186/1471-2164-15-1077",
-   "authors_all": "J Grimplet, AF Adam-Blondon, PF Bert, O Bitz, D Cantu, C Davies, S Delrot, M Pezzotti, S Rombauts, GR Cramer"
+   "authors_all": "J Grimplet, AF Adam-Blondon, PF Bert, O Bitz, D Cantu, C Davies, S Delrot, M Pezzotti, S Rombauts, GR Cramer",
+   "cantu_first_or_last": false
   },
   {
    "title": "Genome-wide transcriptional profiling of Botrytis cinerea genes targeting plant cell walls during infections of different hosts",
@@ -2389,7 +2514,8 @@
    ],
    "citations": 219,
    "link": "https://doi.org/10.3389/fpls.2014.00435",
-   "authors_all": "B Blanco-Ulate, A Morales-Cruz, KCH Amrine, JM Labavitch, ALT Powell, D Cantu"
+   "authors_all": "B Blanco-Ulate, A Morales-Cruz, KCH Amrine, JM Labavitch, ALT Powell, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "In search of solutions to wine grape trunk diseases through “crowd-sourced” science",
@@ -2407,7 +2533,8 @@
    ],
    "citations": 11,
    "link": "https://doi.org/10.3389/fpls.2013.00394",
-   "authors_all": "KL Block, PE Rolshausen, D Cantu"
+   "authors_all": "KL Block, PE Rolshausen, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Draft Genome Sequence of the Ascomycete Phaeoacremonium aleophilum Strain UCR-PA7, a Causal Agent of the Esca Disease Complex in Grapevines",
@@ -2427,7 +2554,8 @@
    ],
    "citations": 47,
    "link": "https://doi.org/10.1128/genomea.00390-13",
-   "authors_all": "B Blanco-Ulate, P Rolshausen, D Cantu"
+   "authors_all": "B Blanco-Ulate, P Rolshausen, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Systems biology of vintage and terroir: adding some flavor to the wine grape transcriptome",
@@ -2449,7 +2577,8 @@
    ],
    "citations": 2,
    "link": "https://doi.org/10.1186/2044-7248-2-20",
-   "authors_all": "H Heymann, D Cantu"
+   "authors_all": "H Heymann, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "A comparative approach expands the protein-protein interaction node of the immune receptor XA21 in wheat and rice",
@@ -2467,7 +2596,8 @@
    ],
    "citations": 18,
    "link": "https://doi.org/10.1139/gen-2013-0032",
-   "authors_all": "B Yang, R Ruan, D Cantu, X Wang, W Ji, PC Ronald, J Dubcovsky"
+   "authors_all": "B Yang, R Ruan, D Cantu, X Wang, W Ji, PC Ronald, J Dubcovsky",
+   "cantu_first_or_last": false
   },
   {
    "title": "Draft Genome Sequence of Neofusicoccum parvum Isolate UCR-NP2, a Fungal Vascular Pathogen Associated with Grapevine Cankers",
@@ -2487,7 +2617,8 @@
    ],
    "citations": 88,
    "link": "https://doi.org/10.1128/genomea.00228-13.17.",
-   "authors_all": "B Blanco-Ulate, PE Rolshausen, D Cantu"
+   "authors_all": "B Blanco-Ulate, PE Rolshausen, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Draft Genome Sequence of the Grapevine Dieback Fungus Eutypa lata UCR-EL1",
@@ -2507,7 +2638,8 @@
    ],
    "citations": 75,
    "link": "https://doi.org/10.1128/genomea.00228-13.copyright",
-   "authors_all": "B Blanco-Ulate, PE Rolshausen, D Cantu"
+   "authors_all": "B Blanco-Ulate, PE Rolshausen, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Draft Genome Sequence of Botrytis cinerea BcDW1, Inoculum for Noble Rot of Grape Berries",
@@ -2527,7 +2659,8 @@
    ],
    "citations": 47,
    "link": "https://doi.org/10.1128/genomea.00252-13.copyright",
-   "authors_all": "B Blanco-Ulate, G Allen, ALT Powell, D Cantu"
+   "authors_all": "B Blanco-Ulate, G Allen, ALT Powell, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Genome analyses of the wheat yellow (stripe) rust pathogen Puccinia striiformis f. sp. tritici reveal polymorphic and haustorial expressed secreted proteins as candidate effectors",
@@ -2547,7 +2680,8 @@
    ],
    "citations": 259,
    "link": "https://doi.org/10.1186/1471-2164-14-270",
-   "authors_all": "D Cantu, V Segovia, D MacLean, R Bayles, X Chen, S Kamoun, J Dubcovsky, DG Saunders, C Uauy"
+   "authors_all": "D Cantu, V Segovia, D MacLean, R Bayles, X Chen, S Kamoun, J Dubcovsky, DG Saunders, C Uauy",
+   "cantu_first_or_last": true
   },
   {
    "title": "Tomato transcriptome and mutant analyses suggest a role for plant stress hormones in the interaction between fruit and Botrytis cinerea",
@@ -2569,7 +2703,8 @@
    ],
    "citations": 199,
    "link": "https://doi.org/10.3389/fpls.2013.00142",
-   "authors_all": "B Blanco-Ulate, E Vincenti, ALT Powell, D Cantu"
+   "authors_all": "B Blanco-Ulate, E Vincenti, ALT Powell, D Cantu",
+   "cantu_first_or_last": true
   },
   {
    "title": "Comparative analysis of protein-protein interactions in the defense response of rice and wheat",
@@ -2587,7 +2722,8 @@
    ],
    "citations": 70,
    "link": "https://doi.org/10.1186/1471-2164-14-166",
-   "authors_all": "D Cantu, B Yang, R Ruan, K Li, V Menzo, D Fu, M Chern, PC Ronald, J Dubcovsky"
+   "authors_all": "D Cantu, B Yang, R Ruan, K Li, V Menzo, D Fu, M Chern, PC Ronald, J Dubcovsky",
+   "cantu_first_or_last": true
   },
   {
    "title": "DISEASE-RESISTANCE IN CEREALS MEDIATED BY HOST-INDUCED GENE SILENCING",
@@ -2605,7 +2741,8 @@
    ],
    "citations": 0,
    "link": "",
-   "authors_all": "R MICHELMORE, J DUBCOVSKY, M GOVINDARAJULU, D CANTU"
+   "authors_all": "R MICHELMORE, J DUBCOVSKY, M GOVINDARAJULU, D CANTU",
+   "cantu_first_or_last": true
   },
   {
    "title": "Effect of the down-regulation of the high Grain Protein Content (GPC) genes on the wheat transcriptome during monocarpic senescence",
@@ -2625,7 +2762,8 @@
    ],
    "citations": 118,
    "link": "https://doi.org/10.1186/1471-2164-12-492",
-   "authors_all": "D Cantu, SP Pearce, A Distelfeld, MW Christiansen, C Uauy, E Akhunov, T Fahima, J Dubcovsky"
+   "authors_all": "D Cantu, SP Pearce, A Distelfeld, MW Christiansen, C Uauy, E Akhunov, T Fahima, J Dubcovsky",
+   "cantu_first_or_last": true
   },
   {
    "title": "Next Generation Sequencing Provides Rapid Access to the Genome of Puccinia striiformis f. sp. tritici, the Causal Agent of Wheat Stripe Rust",
@@ -2643,7 +2781,8 @@
    ],
    "citations": 244,
    "link": "https://doi.org/10.1371/journal.pone.0024230",
-   "authors_all": "D Cantu, M Govindarajulu, A Kozik, M Wang, X Chen, KK Kojima, J Jurka, RW Michelmore, J Dubcovsky"
+   "authors_all": "D Cantu, M Govindarajulu, A Kozik, M Wang, X Chen, KK Kojima, J Jurka, RW Michelmore, J Dubcovsky",
+   "cantu_first_or_last": true
   },
   {
    "title": "Durable resistance to the wheat rusts: Integrating systems biology and traditional phenotype-based research methods to guide the deployment of resistance genes",
@@ -2663,7 +2802,8 @@
    ],
    "citations": 128,
    "link": "https://doi.org/10.1007/s10681-010-0311-z",
-   "authors_all": "I Lowe, D Cantu, J Dubcovsky"
+   "authors_all": "I Lowe, D Cantu, J Dubcovsky",
+   "cantu_first_or_last": false
   },
   {
    "title": "Small RNAs, DNA methylation and transposable elements in wheat",
@@ -2681,7 +2821,8 @@
    ],
    "citations": 123,
    "link": "https://doi.org/10.1186/1471-2164-11-408",
-   "authors_all": "D Cantu, LS Vanzetti, A Sumner, M Dubcovsky, M Matvienko, A Distelfeld, RW Michelmore, J Dubcovsky"
+   "authors_all": "D Cantu, LS Vanzetti, A Sumner, M Dubcovsky, M Matvienko, A Distelfeld, RW Michelmore, J Dubcovsky",
+   "cantu_first_or_last": true
   },
   {
    "title": "Characterization of the cell wall of the ubiquitous plant pathogen Botrytis cinerea",
@@ -2699,7 +2840,8 @@
    ],
    "citations": 77,
    "link": "https://doi.org/10.1016/j.mycres.2009.09.006",
-   "authors_all": "D Cantu, L Carl Greve, JM Labavitch, ALT Powell"
+   "authors_all": "D Cantu, L Carl Greve, JM Labavitch, ALT Powell",
+   "cantu_first_or_last": true
   },
   {
    "title": "Ripening-regulated susceptibility of tomato fruit to Botrytis cinerea requires NOR but not RIN or ethylene",
@@ -2719,7 +2861,8 @@
    ],
    "citations": 204,
    "link": "https://doi.org/10.1104/pp.109.138701",
-   "authors_all": "D Cantu, B Blanco-Ulate, L Yang, JM Labavitch, AB Bennett, ALT Powell"
+   "authors_all": "D Cantu, B Blanco-Ulate, L Yang, JM Labavitch, AB Bennett, ALT Powell",
+   "cantu_first_or_last": true
   },
   {
    "title": "Strangers in the matrix: plant cell walls and pathogen susceptibility",
@@ -2739,7 +2882,8 @@
    ],
    "citations": 325,
    "link": "https://doi.org/10.1016/j.tplants.2008.09.002",
-   "authors_all": "D Cantu, AR Vicente, JM Labavitch, AB Bennett, ALT Powell"
+   "authors_all": "D Cantu, AR Vicente, JM Labavitch, AB Bennett, ALT Powell",
+   "cantu_first_or_last": true
   },
   {
    "title": "Chemical-induced resistance against powdery mildew in barley: the effects of chitosan and benzothiadiazole",
@@ -2757,7 +2901,8 @@
    ],
    "citations": 230,
    "link": "https://doi.org/10.1007/s10526-007-9091-3",
-   "authors_all": "F Faoro, D Maffi, D Cantu, M Iriti"
+   "authors_all": "F Faoro, D Maffi, D Cantu, M Iriti",
+   "cantu_first_or_last": false
   },
   {
    "title": "The intersection between cell wall disassembly, ripening, and fruit susceptibility to Botrytis cinerea",
@@ -2779,7 +2924,8 @@
    ],
    "citations": 378,
    "link": "https://doi.org/10.1073/pnas.0709813105",
-   "authors_all": "D Cantu, AR Vicente, LC Greve, FM Dewey, AB Bennett, JM Labavitch, ALT Powell"
+   "authors_all": "D Cantu, AR Vicente, LC Greve, FM Dewey, AB Bennett, JM Labavitch, ALT Powell",
+   "cantu_first_or_last": true
   },
   {
    "title": "Genetic determinants of textural modifications in fruits and role of cell wall polysaccharides and defense proteins in the protection against pathogens",
@@ -2801,7 +2947,8 @@
    ],
    "citations": 9,
    "link": "",
-   "authors_all": "D Cantu, AR Vicente, LC Greve, JM Labavitch, ALT Powell"
+   "authors_all": "D Cantu, AR Vicente, LC Greve, JM Labavitch, ALT Powell",
+   "cantu_first_or_last": true
   },
   {
    "title": "Detection of uronic oxidase activity in ripening peaches",
@@ -2819,7 +2966,8 @@
    ],
    "citations": 7,
    "link": "https://doi.org/10.1016/j.phytochem.2005.10.003",
-   "authors_all": "D Cantu, LC Greve, S Lurie, JM Labavitch"
+   "authors_all": "D Cantu, LC Greve, S Lurie, JM Labavitch",
+   "cantu_first_or_last": true
   }
  ]
 }

@@ -70,7 +70,7 @@ _scripts/                   update_publications.py (weekly), render_icons.swift
 | "Recent work" highlights on the home page | `_data/home.yml` → `recent_work:` |
 | Research areas (names, descriptions, papers listed under each) | `_data/research.yml` |
 | News page: Resources and Lab news | `_data/news.yml` |
-| News page: Papers column | Automatic: the 5 newest entries in the publication list |
+| News page: Papers column | Automatic: the 5 newest papers with Dario Cantu as first or last author |
 | Current team: names, roles, photos, profile links | `_data/sitetext.yml` → `team:` → `people:` |
 | Alumni | `_data/alumni.yml` |
 | A publication's topic, or marking it as a review | `_data/publication_topics.json` |
@@ -180,7 +180,7 @@ sips -s format ico assets/img/favicon-48.png --out favicon.ico
 1. `_scripts/update_publications.py` reads the lab's Google Scholar profile through the UC Davis Scholar feed. Scholar has no API and blocks scripts; this feed is how the site reads it.
 2. For each paper it finds the **journal link (DOI)**: first from the lab's ORCID record, then from Crossref. Papers link to the journal, never to Scholar.
 3. It assigns **topics** from title keywords (the `TOPIC_RULES` list near the top of the script).
-4. It gets the **full author list** from Crossref, so search finds every author, not only the first few that Scholar shows.
+4. It gets the **full author list** from Crossref, so search finds every author, not only the first few that Scholar shows. It also flags papers with Dario Cantu as **first or last author**; only these appear in the News page's Papers column. The name it looks for is `LAB_HEAD` near the top of the script.
 5. It marks **reviews**, using Europe PMC (PubMed) publication types and review-only journals (Trends in…, Current Opinion…).
 6. It marks **books and chapters**, using Crossref's record type.
 7. It puts species names in *italics* (the `ITALIC` list in the script).
