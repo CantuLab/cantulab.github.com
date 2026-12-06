@@ -17,6 +17,12 @@
   "Problematic Crops: 1. Grape: To Long Life and Good Health: Untangling the Complexity of Grape Diseases to Develop Pathogen‐Resistant Varieties": {
    "url": "https://doi.org/10.1002/9781118867716.ch10",
    "type": "book-chapter"
+  },
+  "A super-pangenome of the North American wild grape species": {
+   "url": "https://doi.org/10.1186/s13059-023-03133-2"
+  },
+  "Phased epigenomics and methylation inheritance in a historical Vitis vinifera hybrid": {
+   "url": "https://doi.org/10.1186/s13059-025-03858-2"
   }
  },
  "cache": {
@@ -497,6 +503,12 @@
   "review:10.1007/s10526-007-9091-3": false,
   "review:10.1073/pnas.0709813105": false,
   "review:10.1016/j.phytochem.2005.10.003": false,
-  "review:10.1093/jxb/erac032": false
+  "review:10.1093/jxb/erac032": false,
+  "authors:10.1186/s13059-025-03858-2": "N Cochetel, AM Vondras, R Figueroa-Balderas, J Liou, P Peluso, D Cantu",
+  "type:10.1186/s13059-025-03858-2": "journal-article",
+  "authors:10.1186/s13059-023-03133-2": "N Cochetel, A Minio, A Guarracino, JF Garcia, R Figueroa-Balderas, M Massonnet, T Kasuga, JP Londo, E Garrison, BS Gaut, D Cantu",
+  "type:10.1186/s13059-023-03133-2": "journal-article",
+  "review:10.1186/s13059-025-03858-2": false,
+  "review:10.1186/s13059-023-03133-2": false
  }
 }

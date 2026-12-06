@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "source": "Google Scholar (via the UC Davis Scholar feed)",
  "count": 148,
  "publications": [
@@ -441,8 +441,8 @@
     "Genomes and evolution"
    ],
    "citations": 13,
-   "link": "https://doi.org/10.1101/2025.05.27.656431",
-   "authors_all": "N Cochetel, A Vondras, R Figueroa-Balderas, J Liou, P Peluso, D Cantu",
+   "link": "https://doi.org/10.1186/s13059-025-03858-2",
+   "authors_all": "N Cochetel, AM Vondras, R Figueroa-Balderas, J Liou, P Peluso, D Cantu",
    "cantu_first_or_last": true
   },
   {
@@ -904,8 +904,8 @@
     "Genomes and evolution"
    ],
    "citations": 133,
-   "link": "https://doi.org/10.1101/2023.06.27.545624",
-   "authors_all": "N Cochetel, A Minio, A Guarracino, JF Garcia, R Figueroa-Balderas, M Massonnet, T Kasuga, J Londo, E Garrison, B Gaut, D Cantu",
+   "link": "https://doi.org/10.1186/s13059-023-03133-2",
+   "authors_all": "N Cochetel, A Minio, A Guarracino, JF Garcia, R Figueroa-Balderas, M Massonnet, T Kasuga, JP Londo, E Garrison, BS Gaut, D Cantu",
    "cantu_first_or_last": true
   },
   {
@@ -1514,7 +1514,7 @@
    "topic_labels": [
     "Pathogens, pests and microbiomes"
    ],
-   "citations": 105,
+   "citations": 104,
    "link": "https://doi.org/10.3389/fmicb.2020.614620",
    "authors_all": "I Silva-Valderrama, D Toapanta, MDLA Miccono, M Lolas, GA Díaz, D Cantu, A Castro",
    "cantu_first_or_last": false
@@ -1910,7 +1910,7 @@
    "topic_labels": [
     "Pathogens, pests and microbiomes"
    ],
-   "citations": 152,
+   "citations": 153,
    "link": "https://doi.org/10.1038/s41467-018-02861-5",
    "authors_all": "JN Rapicavoli, B Blanco-Ulate, A Muszyński, R Figueroa-Balderas, A Morales-Cruz, P Azadi, JM Dobruchowska, C Castro, D Cantu, MC Roper",
    "cantu_first_or_last": false
@@ -1950,7 +1950,7 @@
     "Pathogens, pests and microbiomes",
     "Genomes and evolution"
    ],
-   "citations": 76,
+   "citations": 75,
    "link": "https://doi.org/10.1111/mpp.12491",
    "authors_all": "M Massonnet, A Morales‐Cruz, R Figueroa‐Balderas, DP Lawrence, K Baumgartner, D Cantu",
    "cantu_first_or_last": true
