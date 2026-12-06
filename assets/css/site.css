@@ -457,17 +457,17 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   border-radius: 12px;
   background: var(--surface);
   color: var(--plum);
-  transition: border-color .2s, box-shadow .2s, transform .2s;
+  transition: border-color .35s ease, box-shadow .35s ease, transform .35s ease;
 }
-.tl-pic .alt, .tl-art .alt { stroke: var(--logo-leaf); }
-.tl-pic .soft, .tl-art .soft { stroke: var(--muted); opacity: .55; }
-.tl-pic .node, .tl-art .node { fill: var(--surface); }
-.tl-pic .fill, .tl-art .fill { fill: currentColor; }
-.tl-pic .fill-alt, .tl-art .fill-alt { fill: var(--logo-leaf); }
-.tl-pic .fill-soft, .tl-art .fill-soft { fill: var(--muted); opacity: .55; }
-.tl-pic .band, .tl-art .band { fill: var(--tint); }
-.tl-pic .ltr, .tl-art .ltr { font: 800 11px var(--display); fill: currentColor; }
-.tl-pic .ltr-alt, .tl-art .ltr-alt { fill: var(--logo-leaf); }
+.tl-pic .alt { stroke: var(--logo-leaf); }
+.tl-pic .soft { stroke: var(--muted); opacity: .55; }
+.tl-pic .node { fill: var(--surface); }
+.tl-pic .fill { fill: currentColor; }
+.tl-pic .fill-alt { fill: var(--logo-leaf); }
+.tl-pic .fill-soft { fill: var(--muted); opacity: .55; }
+.tl-pic .band { fill: var(--tint); }
+.tl-pic .ltr { font: 800 11px var(--display); fill: currentColor; }
+.tl-pic .ltr-alt { fill: var(--logo-leaf); }
 .tl-dot {
   position: relative;
   z-index: 1;
@@ -490,35 +490,21 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .tl-step:focus-visible .tl-pic { outline: 3px solid var(--plum); outline-offset: 3px; }
 .tl-panel {
   display: grid;
-  grid-template-columns: minmax(0, 380px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   align-items: center;
   align-content: center;
-  gap: 24px 48px;
-  margin-bottom: 28px;
-  padding: 32px 36px;
+  gap: 16px 56px;
+  margin-top: 28px;
+  padding: 32px 40px;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--surface);
 }
-.tl-art {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 28px 32px;
-  border-radius: 10px;
-  background: var(--stone);
-  color: var(--plum);
-}
-.tl-art svg { width: 100%; height: auto; overflow: visible; }
-/* The big drawing is about 4x the tile size; line widths are in drawing units. */
-.tl-art path, .tl-art ellipse, .tl-art rect, .tl-art circle { stroke-width: 1.3; }
-.tl-art .soft { stroke-width: 1.1; }
-.tl-bigyear { margin: 0; font-family: var(--display); font-size: 64px; font-weight: 800; line-height: 0.95; letter-spacing: -0.02em; color: var(--plum); font-variant-numeric: tabular-nums; }
-.tl-meta { margin: 6px 0 0; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.tl-meta { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
 .tl-panel h3 { margin: 10px 0 8px; font-family: var(--display); font-size: 26px; line-height: 1.15; font-weight: 800; }
 .tl-text { margin: 0; color: var(--text); line-height: 1.6; }
-.tl-papers { display: flex; flex-wrap: wrap; gap: 0 20px; margin: 10px 0 0; padding: 0; list-style: none; }
-.tl-papers a { display: inline-block; padding: 6px 0; font-size: 14px; font-weight: 600; line-height: 1.4; }
+.tl-papers { display: flex; flex-wrap: wrap; gap: 2px 24px; margin: 0; padding: 0; list-style: none; }
+.tl-papers a { display: inline-block; padding: 6px 0; font-size: 15px; font-weight: 600; line-height: 1.4; }
 
 /* Playing: panels share one grid cell (constant height) and crossfade. */
 .tl-ready .tl-panels { display: grid; }
@@ -529,15 +515,16 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   transition: opacity .25s ease, visibility 0s linear .25s;
 }
 .tl-ready .tl-panel.is-on { opacity: 1; visibility: visible; transition: opacity .5s ease .15s, visibility 0s; }
-.tl-ready .tl-panel .tl-info { transform: translateY(10px); transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
-.tl-ready .tl-panel.is-on .tl-info { transform: none; }
+.tl-ready .tl-panel > * { transform: translateY(10px); transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
+.tl-ready .tl-panel.is-on > * { transform: none; }
+.tl-ready .tl-panel.is-on > .tl-papers { transition-delay: .08s; }
 .tl-ready .tl-step[aria-selected="true"] .tl-pic { transform: translateY(-4px) scale(1.06); }
 .tl.is-playing .tl-step[aria-selected="true"] .tl-dot { animation: tl-pulse 1.8s ease-out infinite; }
 @keyframes tl-pulse { from { box-shadow: 0 0 0 0 var(--plum); } to { box-shadow: 0 0 0 10px transparent; } }
 @media (prefers-reduced-motion: reduce) {
   .tl-track::after, .tl-track.is-running::after, .tl-pic, .tl-dot,
-  .tl-ready .tl-panel, .tl-ready .tl-panel.is-on, .tl-ready .tl-panel .tl-info { transition: none; }
-  .tl-ready .tl-panel .tl-info { transform: none; }
+  .tl-ready .tl-panel, .tl-ready .tl-panel.is-on, .tl-ready .tl-panel > * { transition: none; }
+  .tl-ready .tl-panel > * { transform: none; }
   .tl.is-playing .tl-step[aria-selected="true"] .tl-dot { animation: none; }
   .tl-ready .tl-step[aria-selected="true"] .tl-pic { transform: none; }
 }
@@ -746,11 +733,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 @media (max-width: 900px) {
   .methods { padding: 64px 0; }
   .tl-panel { grid-template-columns: minmax(0, 1fr); padding: 24px; }
-  .tl-art { max-width: 420px; padding: 20px 28px; }
-  /* Track first, so it stays still while the panel below changes. */
-  .tl { display: flex; flex-direction: column; }
-  .tl-scroll { order: -1; margin-bottom: 16px; }
-  .tl-panel { margin-bottom: 0; align-content: start; }
+  .tl-panel { margin-top: 16px; align-content: start; }
   /* Switch stays top right next to the lab name; links take the second row. */
   .theme-toggle { order: 1; margin-left: auto; }
   .nav-links { order: 2; flex-basis: 100%; margin-left: 0; }
@@ -770,9 +753,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   .tl-pic { width: 86px; height: 60px; }
   .tl-panel { padding: 20px; }
   .tl-panel h3 { font-size: 22px; }
-  .tl-bigyear { font-size: 48px; }
-  .tl-art { padding: 14px 20px; }
-  .tl-art svg { max-width: 220px; }
+
   .container { padding-left: 20px; padding-right: 20px; }
   .brand { font-size: 21px; }
   .nav { gap: 4px 20px; padding-top: 10px; padding-bottom: 6px; }
