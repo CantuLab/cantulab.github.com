@@ -1,5 +1,7 @@
 // Home page methods timeline (ARIA tabs) that plays on its own.
-// - Every STEP_MS the next year is shown, and the line runs on to the next dot.
+// - Every STEP_MS the next year is shown: the big year counts up, the drawing
+//   draws itself and the text slides in (CSS animations in site.css), while the
+//   line on the track runs on to the next dot.
 // - Pointing at a year selects it; the timeline waits while the pointer or the
 //   keyboard focus is on it, and plays on when they leave.
 // - Clicking, tapping or using the keyboard on a year stops it; the Play/Pause
@@ -7,8 +9,9 @@
 // - It plays only while on screen, and does not start by itself for visitors
 //   whose device asks for reduced motion.
 (function () {
-  var STEP_MS = 4500;
+  var STEP_MS = 3000;
   var HOVER_MS = 120; // the pointer must rest this long on a year to select it
+  var COUNT_MS = 600; // the big year counts from the previous year to the new one
 
   var root = document.querySelector('[data-tl]');
   if (!root) return;
@@ -39,7 +42,23 @@
     scroller.scrollTo({ left: Math.max(0, left), behavior: reduced ? 'auto' : 'smooth' });
   }
 
+  function countYear(el, from) {
+    var to = parseInt(el.getAttribute('data-year'), 10);
+    if (reduced || isNaN(from) || isNaN(to) || from === to) { el.textContent = el.getAttribute('data-year'); return; }
+    var start = null;
+    function frame(t) {
+      if (start === null) start = t;
+      var p = Math.min(1, (t - start) / COUNT_MS);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = p < 1 ? String(Math.round(from + (to - from) * eased)) : el.getAttribute('data-year');
+      if (p < 1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+
   function show(i, focus) {
+    var fromYear = parseInt(panels[current].querySelector('.tl-bigyear').getAttribute('data-year'), 10);
+    if (i !== current) countYear(panels[i].querySelector('.tl-bigyear'), fromYear);
     current = i;
     tabs.forEach(function (tab, j) {
       tab.setAttribute('aria-selected', j === i ? 'true' : 'false');
@@ -58,6 +77,7 @@
 
   function schedule() {
     clearTimeout(timer);
+    root.classList.toggle('is-playing', playing());
     if (!playing()) {
       setLine(current, false);
       return;

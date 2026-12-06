@@ -73,7 +73,7 @@ recent_work:
 methods:
   eyebrow: "Methods"
   title: "From long reads to single cells"
-  intro: "How the lab's genomics methods have developed. The timeline plays on its own; point to or tap a year to stop on it."
+  intro: "Applying cutting-edge genomics to perennial crops as new technologies emerge, from long-read assemblies to single-cell atlases."
   steps:
     - year: "2016"
       label: "Long reads"
