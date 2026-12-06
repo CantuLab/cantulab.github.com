@@ -168,7 +168,7 @@ In `_data/home.yml` → `methods:` → `steps:`, each step is one year on the tr
 ```
 
 - **Adding or removing steps:** the track adjusts to any number of steps. Above about 9 steps, it scrolls sideways on smaller laptops too.
-- **Drawings:** available drawings are `longreads`, `phasing`, `sexlocus`, `graph`, `locus`, `epigraph`, `infection`, `insect` and `cells`. Add new ones in `_includes/method-icon.html`.
+- **Drawings:** available drawings are `unzip`, `longreads`, `phasing`, `sexlocus`, `graph`, `locus`, `epigraph`, `infection`, `insect` and `cells`. Add new ones in `_includes/method-icon.html`.
 - **Playback:** the timeline plays on its own (`assets/js/timeline.js`; `STEP_MS` at the top sets the seconds per step). It pauses while the pointer is over it, stops when a year is clicked or tapped, and has a Pause/Play button. It doesn't start by itself for visitors who have reduced motion switched on.
 
 ### Change the hero photo

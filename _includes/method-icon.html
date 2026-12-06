@@ -6,6 +6,10 @@
 {% endcomment %}
 <svg aria-hidden="true" width="72" height="44" viewBox="0 0 72 44" fill="none" stroke-linecap="round" stroke-linejoin="round">
 {% case include.name %}
+{% when "unzip" %}
+  <path class="soft" stroke-width="3" d="M8 6H38M20 12H54M32 18H64"/>
+  <path stroke="currentColor" stroke-width="3.5" d="M8 28H64"/>
+  <path class="alt" stroke-width="3.5" d="M8 37H64"/>
 {% when "longreads" %}
   <path class="soft" stroke-width="3" d="M8 8H38M20 15H54M32 22H64"/>
   <path stroke="currentColor" stroke-width="4" d="M8 34H64"/>

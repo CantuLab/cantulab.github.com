@@ -69,24 +69,24 @@ recent_work:
 # Methods timeline on the home page (between Research areas and Recent work).
 # It plays on its own, one step every few seconds (assets/js/timeline.js).
 # One step per method, oldest first. "icon" is a drawing in _includes/method-icon.html:
-# longreads, phasing, sexlocus, graph, locus, epigraph, infection, insect, cells.
+# unzip, longreads, phasing, sexlocus, graph, locus, epigraph, infection, insect, cells.
 methods:
   eyebrow: "Methods"
   title: "From long reads to single cells"
   intro: "Applying cutting-edge genomics to perennial crops as new technologies emerge, from long-read assemblies to single-cell atlases."
   steps:
     - year: "2016"
-      label: "Long reads"
-      icon: longreads
-      title: "A diploid Cabernet Sauvignon genome"
-      text: "Single-molecule long reads and haplotype-aware assembly (FALCON-Unzip) separated the two genome copies of Cabernet Sauvignon in one diploid assembly."
+      label: "Diploid phasing"
+      icon: unzip
+      title: "A phased diploid Cabernet Sauvignon genome"
+      text: "Haplotype-aware assembly of single-molecule long reads (FALCON-Unzip) separated the two haplotypes of Cabernet Sauvignon, giving a phased diploid genome instead of a single consensus that mixes them."
       papers:
         - label: "Chin et al. · Nature Methods · 2016"
           url: "https://doi.org/10.1038/nmeth.4035"
         - label: "Minio et al. · Frontiers in Plant Science · 2017"
           url: "https://doi.org/10.3389/fpls.2017.00826"
     - year: "2019"
-      label: "Phased genomes"
+      label: "Phased cultivars"
       icon: phasing
       title: "Phased genomes of wine grape cultivars"
       text: "Diploid assemblies of Carménère and Zinfandel, followed by complete phased chromosomes with HaploSync."
