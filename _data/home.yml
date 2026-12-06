@@ -72,7 +72,7 @@ recent_work:
 # unzip, longreads, phasing, sexlocus, graph, locus, epigraph, infection, insect, cells.
 methods:
   eyebrow: "Methods"
-  title: "From long reads to single cells"
+  title: "From phased genomes to single cells"
   intro: "Applying cutting-edge genomics to perennial crops as new technologies emerge, from long-read assemblies to single-cell atlases."
   steps:
     - year: "2016"
