@@ -67,12 +67,13 @@ recent_work:
         url: "https://doi.org/10.1093/molbev/msag087"
 
 # Methods timeline on the home page (between Research areas and Recent work).
+# It plays on its own, one step every few seconds (assets/js/timeline.js).
 # One step per method, oldest first. "icon" is a drawing in _includes/method-icon.html:
-# longreads, phasing, graph, locus, epigraph, cells, insect.
+# longreads, phasing, sexlocus, graph, locus, epigraph, infection, insect, cells.
 methods:
   eyebrow: "Methods"
   title: "From long reads to single cells"
-  intro: "How the lab's genomics methods have developed. Select a year to see the work behind it."
+  intro: "How the lab's genomics methods have developed. The timeline plays on its own; point to or tap a year to stop on it."
   steps:
     - year: "2016"
       label: "Long reads"
@@ -96,6 +97,18 @@ methods:
           url: "https://doi.org/10.1186/s12864-019-6211-2"
         - label: "HaploSync · Minio et al. · G3 · 2022"
           url: "https://doi.org/10.1093/g3journal/jkac143"
+    - year: "2020"
+      label: "Sex locus"
+      icon: sexlocus
+      title: "Phased haplotypes of the sex locus"
+      text: "Phased genomes separated the male and female haplotypes of the grape sex-determining region, showing how hermaphroditism arose in grapevine and how the region is conserved across flowering plants."
+      papers:
+        - label: "Massonnet et al. · Nature Communications · 2020"
+          url: "https://doi.org/10.1038/s41467-020-16700-z"
+        - label: "Hermaphroditism · Zou et al. · PNAS · 2021"
+          url: "https://doi.org/10.1073/pnas.2023548118"
+        - label: "Massonnet et al. · Nature Communications · 2025"
+          url: "https://doi.org/10.1038/s41467-025-61387-9"
     - year: "2023"
       label: "Graph pangenomes"
       icon: graph
@@ -129,17 +142,13 @@ methods:
         - label: "Review · Cochetel et al. · Molecular Biology and Evolution · 2026"
           url: "https://doi.org/10.1093/molbev/msag087"
     - year: "2025"
-      label: "Single cell"
-      icon: cells
-      title: "Single-nucleus atlases of grapevine"
-      text: "Single-nucleus gene expression of grapevine and <i>Erysiphe necator</i> during infection, and a multi-organ atlas of grapevine with an online browser."
+      label: "Single nucleus"
+      icon: infection
+      title: "Host and pathogen, nucleus by nucleus"
+      text: "Gene expression in single nuclei of grapevine and the powdery mildew fungus <i>Erysiphe necator</i>, profiled together during early infection."
       papers:
-        - label: "Infection atlas · Bonarota et al. · Molecular Plant-Microbe Interactions · 2025"
+        - label: "Bonarota et al. · Molecular Plant-Microbe Interactions · 2025"
           url: "https://doi.org/10.1094/mpmi-08-25-0099-r"
-        - label: "Multi-organ atlas · Bonarota et al. · The Plant Journal · 2026"
-          url: "https://doi.org/10.1111/tpj.71277"
-        - label: "Atlas browser"
-          url: "https://www.grapegenomics.com/pages/VvPixie/Pixie_snRNAseq/atlas_snrnaseq.php"
     - year: "2026"
       label: "Single insect"
       icon: insect
@@ -148,3 +157,13 @@ methods:
       papers:
         - label: "Cantu et al. · G3 · 2026"
           url: "https://doi.org/10.1093/g3journal/jkag235"
+    - year: "2026"
+      label: "Cell atlas"
+      icon: cells
+      title: "A multi-organ single-cell atlas of grapevine"
+      text: "Single-nucleus gene expression across grapevine organs, showing that organ context shapes cell identity, with an online browser to explore it."
+      papers:
+        - label: "Bonarota et al. · The Plant Journal · 2026"
+          url: "https://doi.org/10.1111/tpj.71277"
+        - label: "Atlas browser"
+          url: "https://www.grapegenomics.com/pages/VvPixie/Pixie_snRNAseq/atlas_snrnaseq.php"

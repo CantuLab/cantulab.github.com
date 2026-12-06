@@ -393,7 +393,24 @@ a:focus-visible, button:focus-visible, input:focus-visible {
    fills up to the selected step. --n = number of steps (set in the layout),
    --k = selected step (set by assets/js/timeline.js). */
 .methods { padding: 88px 0; }
-.methods-intro { margin: 0; max-width: 440px; color: var(--text); line-height: 1.56; }
+.methods-side { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; max-width: 440px; }
+.methods-intro { margin: 0; color: var(--text); line-height: 1.56; }
+.tl-play {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: 600 13px/1 var(--body);
+  cursor: pointer;
+}
+.tl-play .tl-icon-play, .tl-play.is-stopped .tl-icon-pause { display: none; }
+.tl-play.is-stopped .tl-icon-play { display: block; }
+@media (hover: hover) { .tl-play:hover { border-color: var(--plum); color: var(--plum); } }
 .tl-scroll { margin: 0 -8px; padding: 4px 8px; }
 .tl-track { --dot-y: 87px; position: relative; display: flex; }
 .tl-track::before, .tl-track::after {
@@ -406,6 +423,8 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 }
 .tl-track::before { right: calc(50% / var(--n)); background: var(--line-strong); }
 .tl-track::after { width: calc(100% * var(--k, 0) / var(--n)); background: var(--plum); transition: width .35s ease; }
+.tl-track.is-running::after { transition: width var(--step-ms, 4500ms) linear; }
+.tl-track.no-anim::after { transition: none; }
 .tl-step {
   flex: 1 1 0;
   min-width: 0;
@@ -439,6 +458,9 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .tl-pic .fill { fill: currentColor; }
 .tl-pic .fill-alt { fill: var(--logo-leaf); }
 .tl-pic .fill-soft { fill: var(--muted); opacity: .55; }
+.tl-pic .band { fill: var(--tint); }
+.tl-pic .ltr { font: 800 11px var(--display); fill: currentColor; }
+.tl-pic .ltr-alt { fill: var(--logo-leaf); }
 .tl-dot {
   position: relative;
   z-index: 1;
@@ -462,6 +484,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .tl-panel {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 400px);
+  align-content: start;
   gap: 20px 48px;
   margin-top: 36px;
   padding: 32px 36px;
@@ -474,8 +497,20 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .tl-text { margin: 0; color: var(--text); line-height: 1.6; }
 .tl-papers { align-self: start; margin: 0; padding: 0 0 0 24px; border-left: 2px solid var(--line); list-style: none; }
 .tl-papers a { display: block; padding: 8px 0; font-size: 15px; font-weight: 600; line-height: 1.4; }
+.tl-ready .tl-panels { display: grid; }
+.tl-ready .tl-panel { grid-area: 1 / 1; visibility: hidden; }
+.tl-ready .tl-panel.is-on { visibility: visible; animation: tl-in .45s ease both; }
+@keyframes tl-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) {
-  .tl-track::after, .tl-pic, .tl-dot { transition: none; }
+  .tl-track::after, .tl-track.is-running::after, .tl-pic, .tl-dot { transition: none; }
+  .tl-ready .tl-panel.is-on { animation: none; }
+}
+/* With 9 steps the track needs about 1100px; below that it scrolls sideways. */
+@media (max-width: 1100px) {
+  .tl-scroll { margin: 0 -32px; padding: 4px 32px 8px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; }
+  .tl-scroll::-webkit-scrollbar { display: none; }
+  .tl-track { width: max-content; }
+  .tl-step { flex: 0 0 124px; scroll-snap-align: center; }
 }
 
 /* ---------- Inner pages ---------- */
@@ -674,11 +709,10 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 /* ---------- Tablet (iPad portrait and smaller) ---------- */
 @media (max-width: 900px) {
   .methods { padding: 64px 0; }
-  .tl-scroll { margin: 0 -32px; padding: 4px 32px 8px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; }
-  .tl-scroll::-webkit-scrollbar { display: none; }
-  .tl-track { width: max-content; }
-  .tl-step { flex: 0 0 124px; scroll-snap-align: center; }
   .tl-panel { grid-template-columns: minmax(0, 1fr); padding: 26px; }
+  /* One column: panel heights differ a lot, so each takes its own height. */
+  .tl-ready .tl-panels { display: block; }
+  .tl-ready .tl-panel:not(.is-on) { display: none; }
   .tl-papers { padding: 10px 0 0; border-left: 0; border-top: 1px solid var(--line); }
   /* Switch stays top right next to the lab name; links take the second row. */
   .theme-toggle { order: 1; margin-left: auto; }

@@ -68,6 +68,7 @@ _scripts/                   update_publications.py (weekly), render_icons.swift
 | Home page headline, aim, methods sentence, hero photo | `_data/home.yml` → `hero:` |
 | The three cards under the photo (grapegenomics, atlas, publications) | `_data/home.yml` → `cards:` |
 | "Recent work" highlights on the home page | `_data/home.yml` → `recent_work:` |
+| Methods timeline on the home page (years, text, papers) | `_data/home.yml` → `methods:` |
 | Research areas (names, descriptions, papers listed under each) | `_data/research.yml` |
 | News page: Resources and Lab news | `_data/news.yml` |
 | News page: Papers column | Automatic: the 5 newest papers with Dario Cantu as first or last author |
@@ -150,6 +151,25 @@ To show two links under one entry (e.g. code and paper), add `links:` with `labe
 ### Change the "Recent work" highlights on the home page
 
 In `_data/home.yml` → `recent_work:`, the order in the file is the order on the page. `icon` is one of `genomes`, `pathogens`, `traits`, `singlecell` or `resources`.
+
+### Change the methods timeline on the home page
+
+In `_data/home.yml` → `methods:` → `steps:`, each step is one year on the track (oldest first):
+
+```yaml
+    - year: "2020"
+      label: "Sex locus"            # short, shown under the year
+      icon: sexlocus                # drawing from _includes/method-icon.html
+      title: "Phased haplotypes of the sex locus"
+      text: "One or two plain sentences."
+      papers:
+        - label: "Massonnet et al. · Nature Communications · 2020"
+          url: "https://doi.org/10.1038/s41467-020-16700-z"
+```
+
+- **Adding or removing steps:** the track adjusts to any number of steps. Above about 9 steps, it scrolls sideways on smaller laptops too.
+- **Drawings:** available drawings are `longreads`, `phasing`, `sexlocus`, `graph`, `locus`, `epigraph`, `infection`, `insect` and `cells`. Add new ones in `_includes/method-icon.html`.
+- **Playback:** the timeline plays on its own (`assets/js/timeline.js`; `STEP_MS` at the top sets the seconds per step). It pauses while the pointer is over it, stops when a year is clicked or tapped, and has a Pause/Play button. It doesn't start by itself for visitors who have reduced motion switched on.
 
 ### Change the hero photo
 
