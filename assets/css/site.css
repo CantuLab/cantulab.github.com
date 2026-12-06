@@ -388,6 +388,96 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .work-cite { font-size: 14px; line-height: 1.43; color: var(--muted); }
 .work-links { margin-top: auto !important; display: flex; flex-wrap: wrap; gap: 0 20px; }
 
+/* ---------- Home: methods timeline ---------- */
+/* A track of steps (one per method) with a line through the dots; the line
+   fills up to the selected step. --n = number of steps (set in the layout),
+   --k = selected step (set by assets/js/timeline.js). */
+.methods { padding: 88px 0; }
+.methods-intro { margin: 0; max-width: 440px; color: var(--text); line-height: 1.56; }
+.tl-scroll { margin: 0 -8px; padding: 4px 8px; }
+.tl-track { --dot-y: 87px; position: relative; display: flex; }
+.tl-track::before, .tl-track::after {
+  content: "";
+  position: absolute;
+  top: calc(var(--dot-y) - 1.5px);
+  left: calc(50% / var(--n));
+  height: 3px;
+  border-radius: 2px;
+}
+.tl-track::before { right: calc(50% / var(--n)); background: var(--line-strong); }
+.tl-track::after { width: calc(100% * var(--k, 0) / var(--n)); background: var(--plum); transition: width .35s ease; }
+.tl-step {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 4px 4px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.tl-pic {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 96px;
+  height: 68px;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--plum);
+  transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+.tl-pic .alt { stroke: var(--logo-leaf); }
+.tl-pic .soft { stroke: var(--muted); opacity: .55; }
+.tl-pic .node { fill: var(--surface); }
+.tl-pic .fill { fill: currentColor; }
+.tl-pic .fill-alt { fill: var(--logo-leaf); }
+.tl-pic .fill-soft { fill: var(--muted); opacity: .55; }
+.tl-dot {
+  position: relative;
+  z-index: 1;
+  width: 14px;
+  height: 14px;
+  margin-top: 12px;
+  border: 3px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--stone);
+  transition: background .2s, border-color .2s, box-shadow .2s;
+}
+.tl-year { margin-top: 10px; font-family: var(--display); font-size: 22px; font-weight: 800; line-height: 1.1; }
+.tl-label { margin-top: 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; line-height: 1.3; text-transform: uppercase; color: var(--muted); }
+.tl-step.is-past .tl-dot { border-color: var(--plum); background: var(--plum); }
+.tl-step[aria-selected="true"] .tl-dot { border-color: var(--plum); background: var(--plum); box-shadow: 0 0 0 4px var(--tint); }
+.tl-ready .tl-step[aria-selected="true"] .tl-pic { border-color: var(--plum); box-shadow: 0 0 0 4px var(--tint); }
+.tl-ready .tl-step[aria-selected="true"] .tl-year { color: var(--plum); }
+@media (hover: hover) { .tl-step:hover .tl-pic { border-color: var(--plum); transform: translateY(-2px); } }
+.tl-step:focus-visible { outline: none; }
+.tl-step:focus-visible .tl-pic { outline: 3px solid var(--plum); outline-offset: 3px; }
+.tl-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 400px);
+  gap: 20px 48px;
+  margin-top: 36px;
+  padding: 32px 36px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.tl-meta { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--plum); }
+.tl-panel h3 { margin: 8px 0 10px; font-family: var(--display); font-size: 26px; line-height: 1.15; font-weight: 800; }
+.tl-text { margin: 0; color: var(--text); line-height: 1.6; }
+.tl-papers { align-self: start; margin: 0; padding: 0 0 0 24px; border-left: 2px solid var(--line); list-style: none; }
+.tl-papers a { display: block; padding: 8px 0; font-size: 15px; font-weight: 600; line-height: 1.4; }
+@media (prefers-reduced-motion: reduce) {
+  .tl-track::after, .tl-pic, .tl-dot { transition: none; }
+}
+
 /* ---------- Inner pages ---------- */
 .page-head { background: var(--sand); padding: 72px 0 56px; }
 .page-head h1 {
@@ -583,6 +673,13 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 
 /* ---------- Tablet (iPad portrait and smaller) ---------- */
 @media (max-width: 900px) {
+  .methods { padding: 64px 0; }
+  .tl-scroll { margin: 0 -32px; padding: 4px 32px 8px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; }
+  .tl-scroll::-webkit-scrollbar { display: none; }
+  .tl-track { width: max-content; }
+  .tl-step { flex: 0 0 124px; scroll-snap-align: center; }
+  .tl-panel { grid-template-columns: minmax(0, 1fr); padding: 26px; }
+  .tl-papers { padding: 10px 0 0; border-left: 0; border-top: 1px solid var(--line); }
   /* Switch stays top right next to the lab name; links take the second row. */
   .theme-toggle { order: 1; margin-left: auto; }
   .nav-links { order: 2; flex-basis: 100%; margin-left: 0; }
@@ -595,6 +692,13 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 
 /* ---------- Phone ---------- */
 @media (max-width: 600px) {
+  .methods { padding: 48px 0; }
+  .tl-scroll { margin: 0 -20px; padding: 4px 20px 8px; }
+  .tl-track { --dot-y: 79px; }
+  .tl-step { flex-basis: 108px; }
+  .tl-pic { width: 86px; height: 60px; }
+  .tl-panel { padding: 22px 20px; }
+  .tl-panel h3 { font-size: 22px; }
   .container { padding-left: 20px; padding-right: 20px; }
   .brand { font-size: 21px; }
   .nav { gap: 4px 20px; padding-top: 10px; padding-bottom: 6px; }

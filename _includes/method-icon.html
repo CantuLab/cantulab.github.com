@@ -1,0 +1,40 @@
+{% comment %}
+  Small drawings for the methods timeline on the home page, showing how the
+  genome is represented at each step. Colors come from CSS (.tl-pic in
+  assets/css/site.css): currentColor = plum, .alt = second haplotype (green),
+  .soft = grey. Used by _layouts/home.html with name = the step's "icon".
+{% endcomment %}
+<svg aria-hidden="true" width="72" height="44" viewBox="0 0 72 44" fill="none" stroke-linecap="round" stroke-linejoin="round">
+{% case include.name %}
+{% when "longreads" %}
+  <path class="soft" stroke-width="3" d="M8 8H38M20 15H54M32 22H64"/>
+  <path stroke="currentColor" stroke-width="4" d="M8 34H64"/>
+{% when "phasing" %}
+  <path stroke="currentColor" stroke-width="3.5" d="M8 14H64"/>
+  <path class="alt" stroke-width="3.5" d="M8 30H64"/>
+  <path stroke="currentColor" stroke-width="2.5" d="M22 8v12M46 8v12"/>
+  <path class="alt" stroke-width="2.5" d="M33 24v12M56 24v12"/>
+{% when "graph" %}
+  <path stroke="currentColor" stroke-width="2" d="M8 22L24 11M8 22L24 33M24 11L40 22M24 33L40 22M40 22L54 9M40 22H54M40 22L54 35M54 9L66 22M54 22H66M54 35L66 22"/>
+  <g class="node" stroke="currentColor" stroke-width="2"><circle cx="8" cy="22" r="3.5"/><circle cx="24" cy="11" r="3.5"/><circle cx="24" cy="33" r="3.5"/><circle cx="40" cy="22" r="3.5"/><circle cx="54" cy="9" r="3.5"/><circle cx="54" cy="22" r="3.5"/><circle cx="54" cy="35" r="3.5"/><circle cx="66" cy="22" r="3.5"/></g>
+{% when "locus" %}
+  <rect class="soft" x="22" y="3" width="28" height="38" rx="5" stroke-width="2" stroke-dasharray="3 4"/>
+  <path stroke="currentColor" stroke-width="3" d="M6 18H20C28 18 28 9 36 9S44 18 52 18H66"/>
+  <path class="alt" stroke-width="3" d="M6 26H20C28 26 28 35 36 35S44 26 52 26H66"/>
+{% when "epigraph" %}
+  <path stroke="currentColor" stroke-width="3" d="M6 30H18C26 30 26 22 34 22S42 30 50 30H66"/>
+  <path class="alt" stroke-width="3" d="M18 30C26 30 26 38 34 38S42 30 50 30"/>
+  <path stroke="currentColor" stroke-width="2" d="M12 30V15M34 22V9M58 30V15"/>
+  <circle class="fill" cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="2"/>
+  <circle class="node" cx="34" cy="6" r="3.5" stroke="currentColor" stroke-width="2"/>
+  <circle class="fill" cx="58" cy="12" r="3.5" stroke="currentColor" stroke-width="2"/>
+{% when "cells" %}
+  <g class="fill"><circle cx="14" cy="13" r="2.8"/><circle cx="21" cy="10" r="2.8"/><circle cx="18" cy="18" r="2.8"/><circle cx="25" cy="16" r="2.8"/><circle cx="11" cy="21" r="2.8"/><circle cx="21" cy="24" r="2.8"/></g>
+  <g class="fill-alt"><circle cx="43" cy="9" r="2.8"/><circle cx="50" cy="7" r="2.8"/><circle cx="47" cy="14" r="2.8"/><circle cx="54" cy="12" r="2.8"/><circle cx="52" cy="19" r="2.8"/></g>
+  <g class="fill-soft"><circle cx="33" cy="31" r="2.8"/><circle cx="40" cy="28" r="2.8"/><circle cx="38" cy="36" r="2.8"/><circle cx="45" cy="33" r="2.8"/><circle cx="44" cy="40" r="2.8"/><circle cx="51" cy="30" r="2.8"/></g>
+{% when "insect" %}
+  <ellipse cx="36" cy="22" rx="19" ry="11" stroke="currentColor" stroke-width="2.5"/>
+  <path stroke="currentColor" stroke-width="1.8" d="M27 12.5C25 18 25 26 27 31.5M36 11V33M45 12.5C47 18 47 26 45 31.5"/>
+  <path class="soft" stroke-width="2" d="M17 16L10 13M16 22H8M17 28L10 31M55 16L62 13M56 22H64M55 28L62 31"/>
+{% endcase %}
+</svg>

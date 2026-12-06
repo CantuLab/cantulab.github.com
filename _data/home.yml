@@ -65,3 +65,86 @@ recent_work:
     links:
       - label: "Read the review"
         url: "https://doi.org/10.1093/molbev/msag087"
+
+# Methods timeline on the home page (between Research areas and Recent work).
+# One step per method, oldest first. "icon" is a drawing in _includes/method-icon.html:
+# longreads, phasing, graph, locus, epigraph, cells, insect.
+methods:
+  eyebrow: "Methods"
+  title: "From long reads to single cells"
+  intro: "How the lab's genomics methods have developed. Select a year to see the work behind it."
+  steps:
+    - year: "2016"
+      label: "Long reads"
+      icon: longreads
+      title: "A diploid Cabernet Sauvignon genome"
+      text: "Single-molecule long reads and haplotype-aware assembly (FALCON-Unzip) separated the two genome copies of Cabernet Sauvignon in one diploid assembly."
+      papers:
+        - label: "Chin et al. · Nature Methods · 2016"
+          url: "https://doi.org/10.1038/nmeth.4035"
+        - label: "Minio et al. · Frontiers in Plant Science · 2017"
+          url: "https://doi.org/10.3389/fpls.2017.00826"
+    - year: "2019"
+      label: "Phased genomes"
+      icon: phasing
+      title: "Phased genomes of wine grape cultivars"
+      text: "Diploid assemblies of Carménère and Zinfandel, followed by complete phased chromosomes with HaploSync."
+      papers:
+        - label: "Carménère · Minio et al. · G3 · 2019"
+          url: "https://doi.org/10.1534/g3.119.400030"
+        - label: "Zinfandel clones · Vondras et al. · BMC Genomics · 2019"
+          url: "https://doi.org/10.1186/s12864-019-6211-2"
+        - label: "HaploSync · Minio et al. · G3 · 2022"
+          url: "https://doi.org/10.1093/g3journal/jkac143"
+    - year: "2023"
+      label: "Graph pangenomes"
+      icon: graph
+      title: "Pangenome graphs of wild grapes and pathogens"
+      text: "A super-pangenome of North American <i>Vitis</i> species, and pangenome graphs of grapevine trunk pathogens and <i>Phytophthora</i>, capturing structural variation across genomes."
+      papers:
+        - label: "Wild <i>Vitis</i> super-pangenome · Cochetel et al. · Genome Biology · 2023"
+          url: "https://doi.org/10.1186/s13059-023-03133-2"
+        - label: "Trunk pathogens · Garcia et al. · Molecular Plant-Microbe Interactions · 2023"
+          url: "https://doi.org/10.1094/mpmi-09-23-0129-r"
+        - label: "<i>Phytophthora theobromicola</i> · García et al. · G3 · 2025"
+          url: "https://doi.org/10.1093/g3journal/jkaf256"
+    - year: "2025"
+      label: "Haplotype graphs"
+      icon: locus
+      title: "Haplotype graphs of resistance loci"
+      text: "Graphs of all haplotypes at a locus resolve allelic diversity at the <i>Ren6</i> and <i>Ren7</i> powdery mildew and <i>PdR1</i> Pierce's disease resistance loci."
+      papers:
+        - label: "<i>Ren6</i> and <i>Ren7</i> · Massonnet et al. · G3 · 2025"
+          url: "https://doi.org/10.1093/g3journal/jkaf250"
+        - label: "<i>PdR1</i> · Massonnet et al. · G3 · 2026"
+          url: "https://doi.org/10.1093/g3journal/jkag115"
+    - year: "2025"
+      label: "Epi-pangenomics"
+      icon: epigraph
+      title: "Phased epigenomes"
+      text: "DNA methylation read directly from long reads and placed on haplotype-resolved graphs, to follow methylation inheritance in a historical <i>Vitis vinifera</i> hybrid."
+      papers:
+        - label: "Cochetel et al. · Genome Biology · 2025"
+          url: "https://doi.org/10.1186/s13059-025-03858-2"
+        - label: "Review · Cochetel et al. · Molecular Biology and Evolution · 2026"
+          url: "https://doi.org/10.1093/molbev/msag087"
+    - year: "2025"
+      label: "Single cell"
+      icon: cells
+      title: "Single-nucleus atlases of grapevine"
+      text: "Single-nucleus gene expression of grapevine and <i>Erysiphe necator</i> during infection, and a multi-organ atlas of grapevine with an online browser."
+      papers:
+        - label: "Infection atlas · Bonarota et al. · Molecular Plant-Microbe Interactions · 2025"
+          url: "https://doi.org/10.1094/mpmi-08-25-0099-r"
+        - label: "Multi-organ atlas · Bonarota et al. · The Plant Journal · 2026"
+          url: "https://doi.org/10.1111/tpj.71277"
+        - label: "Atlas browser"
+          url: "https://www.grapegenomics.com/pages/VvPixie/Pixie_snRNAseq/atlas_snrnaseq.php"
+    - year: "2026"
+      label: "Single insect"
+      icon: insect
+      title: "A genome from a single insect"
+      text: "A genome of the vine mealybug <i>Planococcus ficus</i> assembled from one individual, used to study sex-biased gene expression across the genome."
+      papers:
+        - label: "Cantu et al. · G3 · 2026"
+          url: "https://doi.org/10.1093/g3journal/jkag235"
