@@ -48,11 +48,14 @@
     var b = Math.min(a + 1, dots.length - 1);
     return dotCenter(a) + (dotCenter(b) - dotCenter(a)) * (x - a);
   }
-  function setLine(x, running) {
+  // run: { ms, delay } to move at a steady speed; omit to settle on the dot.
+  var settled = true; // the line is resting on the selected dot
+  function setLine(x, run) {
     var full = dotCenter(dots.length - 1) - dotCenter(0);
     var ratio = full > 0 ? (position(x) - dotCenter(0)) / full : 0;
-    fill.style.transition = running ? 'transform ' + STEP_MS + 'ms linear' : '';
+    fill.style.transition = run ? 'transform ' + run.ms + 'ms linear ' + (run.delay || 0) + 'ms' : '';
     fill.style.transform = 'scaleX(' + ratio + ')';
+    settled = !run;
   }
 
   function center(i) {
@@ -84,8 +87,18 @@
       setLine(current, false); // settle on the selected dot
       return;
     }
-    // Run on to halfway towards the next dot while this year is shown.
-    setLine(Math.min(current + 0.5, tabs.length - 1), true);
+    // While a year is shown the line runs on to halfway towards the next dot,
+    // always at one dot spacing per STEP_MS. When it starts from rest on the
+    // dot (first year, or after a pause) it waits half a step, then runs; on
+    // the last year it reaches the end dot halfway through and waits there.
+    var last = tabs.length - 1;
+    if (settled) {
+      setLine(Math.min(current + 0.5, last), { ms: STEP_MS / 2, delay: STEP_MS / 2 });
+    } else if (current === last) {
+      setLine(last, { ms: STEP_MS / 2 });
+    } else {
+      setLine(current + 0.5, { ms: STEP_MS });
+    }
     timer = setTimeout(advance, STEP_MS);
   }
 
@@ -96,6 +109,7 @@
       fill.style.transition = 'none';
       fill.style.transform = 'scaleX(0)';
       void fill.offsetWidth;
+      settled = true;
     }
     show(next, false);
     schedule();
