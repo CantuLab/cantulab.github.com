@@ -422,8 +422,15 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   border-radius: 2px;
 }
 .tl-track::before { right: calc(50% / var(--n)); background: var(--line-strong); }
-.tl-track::after { width: calc(100% * var(--k, 0) / var(--n)); background: var(--plum); transition: width .35s ease; }
-.tl-track.is-running::after { transition: width var(--step-ms, 4500ms) linear; }
+.tl-track::after {
+  right: calc(50% / var(--n));
+  background: var(--plum);
+  transform-origin: left center;
+  transform: scaleX(calc(var(--k, 0) / (var(--n) - 1)));
+  transition: transform .5s ease;
+  will-change: transform;
+}
+.tl-track.is-running::after { transition: transform var(--step-ms, 3000ms) linear; }
 .tl-track.no-anim::after { transition: none; }
 .tl-step {
   flex: 1 1 0;
@@ -485,6 +492,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   display: grid;
   grid-template-columns: minmax(0, 380px) minmax(0, 1fr);
   align-items: center;
+  align-content: center;
   gap: 24px 48px;
   margin-bottom: 28px;
   padding: 32px 36px;
@@ -512,36 +520,24 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .tl-papers { display: flex; flex-wrap: wrap; gap: 0 20px; margin: 10px 0 0; padding: 0; list-style: none; }
 .tl-papers a { display: inline-block; padding: 6px 0; font-size: 14px; font-weight: 600; line-height: 1.4; }
 
-/* Playing: panels share one grid cell (constant height), the current one animates in. */
+/* Playing: panels share one grid cell (constant height) and crossfade. */
 .tl-ready .tl-panels { display: grid; }
-.tl-ready .tl-panel { grid-area: 1 / 1; visibility: hidden; }
-.tl-ready .tl-panel.is-on { visibility: visible; animation: tl-fade .2s ease both; }
-.tl-ready .tl-panel.is-on .tl-art path { animation: tl-draw .8s cubic-bezier(.65, 0, .25, 1) backwards; }
-.tl-ready .tl-panel.is-on .tl-art path:nth-of-type(2) { animation-delay: .12s; }
-.tl-ready .tl-panel.is-on .tl-art path:nth-of-type(3) { animation-delay: .24s; }
-.tl-ready .tl-panel.is-on .tl-art path:nth-of-type(n+4) { animation-delay: .36s; }
-.tl-ready .tl-panel.is-on .tl-art circle,
-.tl-ready .tl-panel.is-on .tl-art ellipse { transform-box: fill-box; transform-origin: center; animation: tl-pop .45s cubic-bezier(.2, 1.6, .4, 1) .35s both; }
-.tl-ready .tl-panel.is-on .tl-art g > circle:nth-child(2n) { animation-delay: .45s; }
-.tl-ready .tl-panel.is-on .tl-art g > circle:nth-child(3n) { animation-delay: .55s; }
-.tl-ready .tl-panel.is-on .tl-art rect,
-.tl-ready .tl-panel.is-on .tl-art text { animation: tl-fade .6s ease .1s both; }
-.tl-ready .tl-panel.is-on .tl-info > * { animation: tl-slide .5s cubic-bezier(.2, .8, .2, 1) both; }
-.tl-ready .tl-panel.is-on .tl-info > :nth-child(2) { animation-delay: .06s; }
-.tl-ready .tl-panel.is-on .tl-info > :nth-child(3) { animation-delay: .12s; }
-.tl-ready .tl-panel.is-on .tl-info > :nth-child(4) { animation-delay: .18s; }
-.tl-ready .tl-panel.is-on .tl-info > :nth-child(5) { animation-delay: .24s; }
+.tl-ready .tl-panel {
+  grid-area: 1 / 1;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .25s ease, visibility 0s linear .25s;
+}
+.tl-ready .tl-panel.is-on { opacity: 1; visibility: visible; transition: opacity .5s ease .15s, visibility 0s; }
+.tl-ready .tl-panel .tl-info { transform: translateY(10px); transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
+.tl-ready .tl-panel.is-on .tl-info { transform: none; }
 .tl-ready .tl-step[aria-selected="true"] .tl-pic { transform: translateY(-4px) scale(1.06); }
-.tl.is-playing .tl-step[aria-selected="true"] .tl-dot { animation: tl-pulse 1s ease-out infinite; }
-@keyframes tl-fade { from { opacity: 0; } to { opacity: 1; } }
-/* Dashes only during the animation (paths have pathLength="1"), so lines end solid. */
-@keyframes tl-draw { from { stroke-dasharray: 1 1; stroke-dashoffset: 1; } to { stroke-dasharray: 1 1; stroke-dashoffset: 0; } }
-@keyframes tl-pop { from { opacity: 0; transform: scale(0); } to { opacity: 1; transform: none; } }
-@keyframes tl-slide { from { opacity: 0; transform: translateX(32px); } to { opacity: 1; transform: none; } }
+.tl.is-playing .tl-step[aria-selected="true"] .tl-dot { animation: tl-pulse 1.8s ease-out infinite; }
 @keyframes tl-pulse { from { box-shadow: 0 0 0 0 var(--plum); } to { box-shadow: 0 0 0 10px transparent; } }
 @media (prefers-reduced-motion: reduce) {
-  .tl-track::after, .tl-track.is-running::after, .tl-pic, .tl-dot { transition: none; }
-  .tl-ready .tl-panel.is-on, .tl-ready .tl-panel.is-on .tl-art *, .tl-ready .tl-panel.is-on .tl-info > *,
+  .tl-track::after, .tl-track.is-running::after, .tl-pic, .tl-dot,
+  .tl-ready .tl-panel, .tl-ready .tl-panel.is-on, .tl-ready .tl-panel .tl-info { transition: none; }
+  .tl-ready .tl-panel .tl-info { transform: none; }
   .tl.is-playing .tl-step[aria-selected="true"] .tl-dot { animation: none; }
   .tl-ready .tl-step[aria-selected="true"] .tl-pic { transform: none; }
 }
@@ -751,9 +747,10 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   .methods { padding: 64px 0; }
   .tl-panel { grid-template-columns: minmax(0, 1fr); padding: 24px; }
   .tl-art { max-width: 420px; padding: 20px 28px; }
-  /* One column: panel heights differ a lot, so each takes its own height. */
-  .tl-ready .tl-panels { display: block; }
-  .tl-ready .tl-panel:not(.is-on) { display: none; }
+  /* Track first, so it stays still while the panel below changes. */
+  .tl { display: flex; flex-direction: column; }
+  .tl-scroll { order: -1; margin-bottom: 16px; }
+  .tl-panel { margin-bottom: 0; align-content: start; }
   /* Switch stays top right next to the lab name; links take the second row. */
   .theme-toggle { order: 1; margin-left: auto; }
   .nav-links { order: 2; flex-basis: 100%; margin-left: 0; }
@@ -774,6 +771,8 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   .tl-panel { padding: 20px; }
   .tl-panel h3 { font-size: 22px; }
   .tl-bigyear { font-size: 48px; }
+  .tl-art { padding: 14px 20px; }
+  .tl-art svg { max-width: 220px; }
   .container { padding-left: 20px; padding-right: 20px; }
   .brand { font-size: 21px; }
   .nav { gap: 4px 20px; padding-top: 10px; padding-bottom: 6px; }
