@@ -391,7 +391,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 /* ---------- Home: methods timeline ---------- */
 /* A track of steps (one per method) with a line through the dots; the line
    fills up to the selected step. --n = number of steps (set in the layout),
-   --k = selected step (set by assets/js/timeline.js). */
+   the line is placed and run by assets/js/timeline.js. */
 .methods { padding: 88px 0; }
 .methods-side { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; max-width: 440px; }
 .methods-intro { margin: 0; color: var(--text); line-height: 1.56; }
@@ -413,24 +413,26 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 @media (hover: hover) { .tl-play:hover { border-color: var(--plum); color: var(--plum); } }
 .tl-scroll { margin: -10px -8px 0; padding: 14px 8px 4px; }
 .tl-track { --dot-y: 87px; position: relative; display: flex; }
-.tl-track::before, .tl-track::after {
-  content: "";
+/* The rail through the dots and its plum fill up to the selected year. The
+   script sets the rail's exact position from the dots and scales the fill;
+   before that, the rail spans from the first to the last dot. */
+.tl-rail {
   position: absolute;
   top: calc(var(--dot-y) - 1.5px);
   left: calc(50% / var(--n));
+  right: calc(50% / var(--n));
   height: 3px;
   border-radius: 2px;
+  background: var(--line-strong);
 }
-.tl-track::before { right: calc(50% / var(--n)); background: var(--line-strong); }
-/* Once the script has measured the dots, the line uses their exact pixel positions. */
-.tl-ready .tl-track::before, .tl-ready .tl-track::after { left: var(--tl-left); right: auto; width: var(--tl-full); }
-.tl-ready .tl-track::after { transform: scaleX(var(--tl-ratio, 0)); }
-.tl-track::after {
-  right: calc(50% / var(--n));
+.tl-fill {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
   background: var(--plum);
   transform-origin: left center;
-  transform: scaleX(calc(var(--k, 0) / (var(--n) - 1)));
-  transition: transform .6s cubic-bezier(.4, 0, .2, 1);
+  transform: scaleX(0);
+  transition: transform .6s cubic-bezier(.4, 0, .2, 1); /* settling; while playing the script runs it linearly */
   will-change: transform;
 }
 .tl-step {
@@ -484,8 +486,11 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .tl-label { margin-top: 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; line-height: 1.3; text-transform: uppercase; color: var(--muted); }
 .tl-step.is-past .tl-dot { border-color: var(--plum); background: var(--plum); }
 .tl-step[aria-selected="true"] .tl-dot { border-color: var(--plum); background: var(--plum); box-shadow: 0 0 0 4px var(--tint); }
-/* The selected dot fills as the line reaches it (the line takes .6s). */
-.tl-ready .tl-step[aria-selected="true"] .tl-dot { transition-delay: .45s; }
+/* The selected dot fills as the line reaches it: half a step after the year
+   changes while playing (3 s steps), or as the line settles when stopped. */
+.tl-ready .tl-step[aria-selected="true"] .tl-dot { transition-delay: .4s; }
+.tl.is-playing .tl-step[aria-selected="true"] .tl-dot { transition-delay: 1.5s; }
+.tl.is-playing .tl-step:first-of-type[aria-selected="true"] .tl-dot { transition-delay: 0s; }
 .tl-ready .tl-step[aria-selected="true"] .tl-pic { border-color: var(--plum); box-shadow: 0 0 0 4px var(--tint); }
 .tl-ready .tl-step[aria-selected="true"] .tl-year { color: var(--plum); }
 @media (hover: hover) { .tl-step:hover .tl-pic { border-color: var(--plum); transform: translateY(-2px); } }
@@ -525,7 +530,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .tl.is-playing .tl-step[aria-selected="true"] .tl-dot { animation: tl-pulse 1.8s ease-out infinite; }
 @keyframes tl-pulse { from { box-shadow: 0 0 0 0 var(--plum); } to { box-shadow: 0 0 0 10px transparent; } }
 @media (prefers-reduced-motion: reduce) {
-  .tl-track::after, .tl-pic, .tl-dot,
+  .tl-fill, .tl-pic, .tl-dot,
   .tl-ready .tl-panel, .tl-ready .tl-panel.is-on, .tl-ready .tl-panel > * { transition: none; }
   .tl-ready .tl-panel > * { transform: none; }
   .tl.is-playing .tl-step[aria-selected="true"] .tl-dot { animation: none; }

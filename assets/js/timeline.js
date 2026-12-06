@@ -29,18 +29,30 @@
   var timer = null;
   var hoverTimer = null;
 
-  // The line under the dots reaches the selected year's dot. Its position is
-  // measured from the dots in pixels, so it lands exactly on them in every browser.
+  // The line under the dots. While playing it runs at a steady speed and the
+  // year changes when its tip is halfway between two dots, so the year shown is
+  // always the dot the line is passing. When stopped it settles on the selected
+  // dot. The rail is placed from the dots' measured positions and the fill is
+  // scaled directly, so the line lands exactly on the dots in every browser.
+  var rail = track.querySelector('.tl-rail');
+  var fill = track.querySelector('.tl-fill');
   var dots = tabs.map(function (tab) { return tab.querySelector('.tl-dot'); });
   function dotCenter(k) { return dots[k].offsetLeft + dots[k].offsetWidth / 2; }
   function measure() {
-    track.style.setProperty('--tl-left', dotCenter(0) + 'px');
-    track.style.setProperty('--tl-full', (dotCenter(dots.length - 1) - dotCenter(0)) + 'px');
+    rail.style.left = dotCenter(0) + 'px';
+    rail.style.right = 'auto';
+    rail.style.width = (dotCenter(dots.length - 1) - dotCenter(0)) + 'px';
   }
-  function setLine(k) {
+  function position(x) { // x = dot index, may be fractional
+    var a = Math.floor(x);
+    var b = Math.min(a + 1, dots.length - 1);
+    return dotCenter(a) + (dotCenter(b) - dotCenter(a)) * (x - a);
+  }
+  function setLine(x, running) {
     var full = dotCenter(dots.length - 1) - dotCenter(0);
-    track.style.setProperty('--k', k);
-    track.style.setProperty('--tl-ratio', full > 0 ? (dotCenter(k) - dotCenter(0)) / full : 0);
+    var ratio = full > 0 ? (position(x) - dotCenter(0)) / full : 0;
+    fill.style.transition = running ? 'transform ' + STEP_MS + 'ms linear' : '';
+    fill.style.transform = 'scaleX(' + ratio + ')';
   }
 
   function center(i) {
@@ -57,7 +69,6 @@
       tab.classList.toggle('is-past', j < i);
       panels[j].classList.toggle('is-on', j === i);
     });
-    setLine(i);
     if (focus) tabs[i].focus({ preventScroll: true });
     center(i);
   }
@@ -69,12 +80,24 @@
   function schedule() {
     clearTimeout(timer);
     root.classList.toggle('is-playing', playing());
-    if (!playing()) return;
+    if (!playing()) {
+      setLine(current, false); // settle on the selected dot
+      return;
+    }
+    // Run on to halfway towards the next dot while this year is shown.
+    setLine(Math.min(current + 0.5, tabs.length - 1), true);
     timer = setTimeout(advance, STEP_MS);
   }
 
   function advance() {
-    show((current + 1) % tabs.length, false);
+    var next = (current + 1) % tabs.length;
+    if (next === 0) {
+      // Back to the start: reset the line without running it backwards.
+      fill.style.transition = 'none';
+      fill.style.transform = 'scaleX(0)';
+      void fill.offsetWidth;
+    }
+    show(next, false);
     schedule();
   }
 
@@ -129,7 +152,7 @@
   document.addEventListener('visibilitychange', schedule);
 
   measure();
-  window.addEventListener('resize', function () { measure(); setLine(current); });
+  window.addEventListener('resize', function () { measure(); schedule(); });
   root.classList.add('tl-ready');
   button.hidden = false;
   show(0, false);
