@@ -1,6 +1,6 @@
 // Home page methods timeline (ARIA tabs) that plays on its own.
-// - Every STEP_MS the next year crossfades in (CSS in site.css) while the line
-//   on the track runs on to the next dot.
+// - Every STEP_MS the next year fades in (CSS in site.css) and, at the same
+//   moment, the line on the track moves on to its dot.
 // - Pointing at a year selects it; the timeline waits while the pointer or the
 //   keyboard focus is on it, and plays on when they leave.
 // - Clicking, tapping or using the keyboard on a year stops it; the Play/Pause
@@ -29,9 +29,18 @@
   var timer = null;
   var hoverTimer = null;
 
-  function setLine(k, running) {
-    track.classList.toggle('is-running', running);
+  // The line under the dots reaches the selected year's dot. Its position is
+  // measured from the dots in pixels, so it lands exactly on them in every browser.
+  var dots = tabs.map(function (tab) { return tab.querySelector('.tl-dot'); });
+  function dotCenter(k) { return dots[k].offsetLeft + dots[k].offsetWidth / 2; }
+  function measure() {
+    track.style.setProperty('--tl-left', dotCenter(0) + 'px');
+    track.style.setProperty('--tl-full', (dotCenter(dots.length - 1) - dotCenter(0)) + 'px');
+  }
+  function setLine(k) {
+    var full = dotCenter(dots.length - 1) - dotCenter(0);
     track.style.setProperty('--k', k);
+    track.style.setProperty('--tl-ratio', full > 0 ? (dotCenter(k) - dotCenter(0)) / full : 0);
   }
 
   function center(i) {
@@ -48,7 +57,7 @@
       tab.classList.toggle('is-past', j < i);
       panels[j].classList.toggle('is-on', j === i);
     });
-    setLine(i, false);
+    setLine(i);
     if (focus) tabs[i].focus({ preventScroll: true });
     center(i);
   }
@@ -60,28 +69,12 @@
   function schedule() {
     clearTimeout(timer);
     root.classList.toggle('is-playing', playing());
-    if (!playing()) {
-      setLine(current, false);
-      return;
-    }
-    if (current < tabs.length - 1) {
-      // Let the line run to the next dot while this year is shown.
-      requestAnimationFrame(function () { setLine(current + 1, true); });
-    }
+    if (!playing()) return;
     timer = setTimeout(advance, STEP_MS);
   }
 
   function advance() {
-    var next = (current + 1) % tabs.length;
-    if (next === 0) {
-      // Back to the start without running the line backwards.
-      track.classList.add('no-anim');
-      show(0, false);
-      void track.offsetWidth;
-      track.classList.remove('no-anim');
-    } else {
-      show(next, false);
-    }
+    show((current + 1) % tabs.length, false);
     schedule();
   }
 
@@ -135,7 +128,8 @@
   }
   document.addEventListener('visibilitychange', schedule);
 
-  track.style.setProperty('--step-ms', STEP_MS + 'ms');
+  measure();
+  window.addEventListener('resize', function () { measure(); setLine(current); });
   root.classList.add('tl-ready');
   button.hidden = false;
   show(0, false);
