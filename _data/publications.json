@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-08",
  "source": "Google Scholar (via the UC Davis Scholar feed)",
  "count": 148,
  "publications": [
@@ -97,7 +97,7 @@
     "Traits and domestication",
     "Genomes and evolution"
    ],
-   "citations": 1,
+   "citations": 2,
    "link": "https://doi.org/10.64898/2026.08.24.746882",
    "authors_all": "S Sharma, Y Lupo, J Munoz, N Cochetel, V Nunez, A Gaspar, E Torres-Lomas, D Cantu, L Diaz-Garcia",
    "cantu_first_or_last": false
@@ -625,7 +625,7 @@
    "topic_labels": [
     "Traits and domestication"
    ],
-   "citations": 4,
+   "citations": 5,
    "link": "https://doi.org/10.1101/2025.02.28.640828",
    "authors_all": "S Sharma, N Cochetel, J Munoz, H Banayad, Y Lupo, V Nunez, A Gaspar, C Chen, K Bhattarai, D Cantu, L Diaz-Garcia",
    "cantu_first_or_last": false
@@ -827,7 +827,7 @@
     "Reviews",
     "Genomes and evolution"
    ],
-   "citations": 28,
+   "citations": 29,
    "link": "https://doi.org/10.1016/j.tig.2024.04.014",
    "authors_all": "D Cantu, M Massonnet, N Cochetel",
    "cantu_first_or_last": true
@@ -903,7 +903,7 @@
    "topic_labels": [
     "Genomes and evolution"
    ],
-   "citations": 133,
+   "citations": 134,
    "link": "https://doi.org/10.1186/s13059-023-03133-2",
    "authors_all": "N Cochetel, A Minio, A Guarracino, JF Garcia, R Figueroa-Balderas, M Massonnet, T Kasuga, JP Londo, E Garrison, BS Gaut, D Cantu",
    "cantu_first_or_last": true
@@ -964,7 +964,7 @@
     "Pathogens, pests and microbiomes",
     "Genomes and evolution"
    ],
-   "citations": 22,
+   "citations": 23,
    "link": "https://doi.org/10.1093/plphys/kiad494",
    "authors_all": "C Zou, S Sapkota, R Figueroa-Balderas, J Glaubitz, D Cantu, BF Kingham, Q Sun, L Cadle-Davidson",
    "cantu_first_or_last": false
@@ -1078,7 +1078,7 @@
    "topic_labels": [
     "Pathogens, pests and microbiomes"
    ],
-   "citations": 51,
+   "citations": 52,
    "link": "https://doi.org/10.1038/s42003-023-04938-4",
    "authors_all": "A Morales-Cruz, J Aguirre-Liguori, M Massonnet, A Minio, M Zaccheo, N Cochetel, A Walker, S Riaz, Y Zhou, D Cantu, BS Gaut",
    "cantu_first_or_last": false
@@ -1116,7 +1116,7 @@
    "topic_labels": [
     "Traits and domestication"
    ],
-   "citations": 42,
+   "citations": 43,
    "link": "https://doi.org/10.1093/g3journal/jkac323",
    "authors_all": "E Solares, A Morales-Cruz, RF Balderas, E Focht, VETM Ashworth, S Wyant, A Minio, D Cantu, ML Arpaia, BS Gaut",
    "cantu_first_or_last": false
@@ -1278,7 +1278,7 @@
     "Pathogens, pests and microbiomes",
     "Genomes and evolution"
    ],
-   "citations": 70,
+   "citations": 71,
    "link": "https://doi.org/10.1093/jxb/erac032",
    "authors_all": "L Nerva, JF Garcia, F Favaretto, G Giudice, L Moffa, M Sandrini, D Cantu, A Zanzotto, M Gardiman, R Velasco, G Gambino, W Chitarra",
    "cantu_first_or_last": false
@@ -1335,7 +1335,7 @@
    "topic_labels": [
     "Genomes and evolution"
    ],
-   "citations": 83,
+   "citations": 84,
    "link": "https://doi.org/10.1186/s13059-021-02467-z",
    "authors_all": "A Morales-Cruz, JA Aguirre-Liguori, Y Zhou, A Minio, S Riaz, AM Walker, D Cantu, BS Gaut",
    "cantu_first_or_last": false
@@ -1396,7 +1396,7 @@
     "Genomes and evolution",
     "Reviews"
    ],
-   "citations": 143,
+   "citations": 144,
    "link": "https://doi.org/10.3389/fmicb.2021.673810",
    "authors_all": "RG Griggs, KL Steenwerth, DA Mills, D Cantu, NA Bokulich",
    "cantu_first_or_last": false
@@ -1533,7 +1533,7 @@
    "topic_labels": [
     "Pathogens, pests and microbiomes"
    ],
-   "citations": 37,
+   "citations": 38,
    "link": "https://doi.org/10.1038/s41438-020-00348-3",
    "authors_all": "C Pagliarani, G Gambino, A Ferrandino, W Chitarra, U Vrhovsek, D Cantu, S Palmano, C Marzachì, A Schubert",
    "cantu_first_or_last": false
@@ -1773,7 +1773,7 @@
     "Traits and domestication",
     "Genomes and evolution"
    ],
-   "citations": 354,
+   "citations": 355,
    "link": "https://doi.org/10.1038/s41477-019-0507-8",
    "authors_all": "Y Zhou, A Minio, M Massonnet, E Solares, Y Lv, T Beridze, D Cantu, BS Gaut",
    "cantu_first_or_last": false
@@ -1891,7 +1891,7 @@
    "topic_labels": [
     "Traits and domestication"
    ],
-   "citations": 133,
+   "citations": 134,
    "link": "https://doi.org/10.3389/fpls.2018.00323",
    "authors_all": "R Koyama, SR Roberto, RT de Souza, WFS Borges, M Anderson, AL Waterhouse, D Cantu, MW Fidelibus, B Blanco-Ulate",
    "cantu_first_or_last": false
@@ -1950,7 +1950,7 @@
     "Pathogens, pests and microbiomes",
     "Genomes and evolution"
    ],
-   "citations": 75,
+   "citations": 76,
    "link": "https://doi.org/10.1111/mpp.12491",
    "authors_all": "M Massonnet, A Morales‐Cruz, R Figueroa‐Balderas, DP Lawrence, K Baumgartner, D Cantu",
    "cantu_first_or_last": true
@@ -1992,7 +1992,7 @@
     "Pathogens, pests and microbiomes",
     "Reviews"
    ],
-   "citations": 241,
+   "citations": 242,
    "link": "https://doi.org/10.1111/mpp.12585",
    "authors_all": "J Rapicavoli, B Ingel, B Blanco‐Ulate, D Cantu, C Roper",
    "cantu_first_or_last": false
@@ -2112,7 +2112,7 @@
    "topic_labels": [
     "Pathogens, pests and microbiomes"
    ],
-   "citations": 93,
+   "citations": 94,
    "link": "https://doi.org/10.1094/mpmi-10-16-0207-r",
    "authors_all": "X Wang, B Yang, K Li, Z Kang, D Cantu, J Dubcovsky",
    "cantu_first_or_last": false
@@ -2169,7 +2169,7 @@
    "topic_labels": [
     "Genomes and evolution"
    ],
-   "citations": 2169,
+   "citations": 2172,
    "link": "https://doi.org/10.1038/nmeth.4035",
    "authors_all": "CS Chin, P Peluso, FJ Sedlazeck, M Nattestad, GT Concepcion, A Clum, C Dunn, R O'Malley, R Figueroa-Balderas, A Morales-Cruz, GR Cramer, M Delledonne, C Luo, JR Ecker, D Cantu, DR Rank, MC Schatz",
    "cantu_first_or_last": false
@@ -2350,7 +2350,7 @@
    "topic_labels": [
     "Pathogens, pests and microbiomes"
    ],
-   "citations": 181,
+   "citations": 183,
    "link": "https://doi.org/10.1105/tpc.114.134296",
    "authors_all": "JY Gou, K Li, K Wu, X Wang, H Lin, D Cantu, C Uauy, A Dobon-Alonso, T Midorikawa, K Inoue, J Sánchez, D Fu, A Blechl, E Wallington, T Fahima, M Meeta, L Epstein, J Dubcovsky",
    "cantu_first_or_last": false
@@ -2411,7 +2411,7 @@
     "Pathogens, pests and microbiomes",
     "Genomes and evolution"
    ],
-   "citations": 393,
+   "citations": 394,
    "link": "https://doi.org/10.1534/g3.114.014563",
    "authors_all": "M Maccaferri, J Zhang, P Bulli, Z Abate, S Chao, D Cantu, E Bossolini, X Chen, M Pumphrey, J Dubcovsky",
    "cantu_first_or_last": false
@@ -2472,7 +2472,7 @@
     "Pathogens, pests and microbiomes",
     "Genomes and evolution"
    ],
-   "citations": 244,
+   "citations": 245,
    "link": "https://doi.org/10.1186/1471-2164-15-1081",
    "authors_all": "L Jones, S Riaz, A Morales-Cruz, KC Amrine, B McGuire, WD Gubler, MA Walker, D Cantu",
    "cantu_first_or_last": true
@@ -2678,7 +2678,7 @@
     "Pathogens, pests and microbiomes",
     "Genomes and evolution"
    ],
-   "citations": 259,
+   "citations": 260,
    "link": "https://doi.org/10.1186/1471-2164-14-270",
    "authors_all": "D Cantu, V Segovia, D MacLean, R Bayles, X Chen, S Kamoun, J Dubcovsky, DG Saunders, C Uauy",
    "cantu_first_or_last": true
@@ -2720,7 +2720,7 @@
    "topic_labels": [
     "Pathogens, pests and microbiomes"
    ],
-   "citations": 70,
+   "citations": 71,
    "link": "https://doi.org/10.1186/1471-2164-14-166",
    "authors_all": "D Cantu, B Yang, R Ruan, K Li, V Menzo, D Fu, M Chern, PC Ronald, J Dubcovsky",
    "cantu_first_or_last": true
